@@ -1,7 +1,7 @@
 // Ya Sence? - Üst Kat. Metinler burada: tr = Türkçe, en = İngilizce. Satır başındaki [k=d]: yalnız k. kararda d seçildiyse görünür.
 const BAS='G1';
 // İngilizce yazılı hali çizilmiş resimlerin numaraları. Dosyalar en/NN.jpg. Boşsa Türkçe resim görünür.
-const EN_RESIM=[];
+const EN_RESIM=[0,4,5,6,16,35,40,44,52,53,55,70,71,76,80];
 const HIKAYE={
  "tr": {
   "ad": "Üst Kat",
