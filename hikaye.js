@@ -1,0 +1,1976 @@
+// Ya Sence? - Üst Kat. Metinler burada: tr = Türkçe, en = İngilizce. Satır başındaki [k=d]: yalnız k. kararda d seçildiyse görünür.
+const BAS='G1';
+// İngilizce yazılı hali çizilmiş resimlerin numaraları. Dosyalar en/NN.jpg. Boşsa Türkçe resim görünür.
+const EN_RESIM=[];
+const HIKAYE={
+ "tr": {
+  "ad": "Üst Kat",
+  "ipucu": {
+   "A": "Defterde tek satır vardı: “Onu ittiğini gördüm.” O satır kime yazılmıştı?",
+   "B": "Nihat Bey sabah yedide bulundu. Asansörcü gece dörtte arandı. Arayan bunu nereden biliyordu?",
+   "C": "Biriniz saati sağa takıyor, biriniz sola. Nihat Bey’in notu hanginizi anlatıyordu?",
+   "D": "Anahtarı geri verdin. Peki o ev en başta kimindi?"
+  },
+  "evren": {
+   "A": "Bu evrende yukarı çıktın. Şimdi arayan sensin.",
+   "B": "Bu evrende kapıyı bırakmadın. Ev sende kaldı. Sır da.",
+   "C": "Bu evrende zinciri çözdün. Artık iki kişisiniz.",
+   "D": "Bu evrende anahtarı geri verdin. Sen de evine döndün."
+  },
+  "gercek": [
+   "Bir yıl önce, gece üç. Altıncı kattan biri indi ve 9 numaranın kapısını çaldı. Yüzü ev sahibinin yüzüydü. Yalnız saati sağ kolundaydı.",
+   "Ev sahibi kapıyı açtı ve kendini dışarıda buldu. Yedek anahtarı almak için asansöre bindi, yukarı çıktı.",
+   "Nihat Bey sesleri duyup beşinci kata koştu. Ev sahibi inebilsin diye asansörün kapısını tuttu. Dörde bir dakika vardı.",
+   "9 numaranın kapısı açıldı. İçerideki, Nihat Bey’i itti. Saat dört oldu, asansör yok oldu, geriye yalnız boşluk kaldı.",
+   "Dördü altı geçe asansörcüyü aradı, adını vermedi. Sonra hepsini unuttu. Halit Bey imzasız tutanağı sakladı. Herkes kaza dedi.",
+   "Ev sahibi bir yıl boyunca tavanda yürüdü.",
+   "Onu iten ise az önce bu hikâyeyi senin gözünden anlattı."
+  ],
+  "sahne": {
+   "G1": {
+    "ad": "Bir yıl önce bu gece",
+    "k": [
+     [
+      [
+       51,
+       "23.05",
+       "Yağmurda eve dönüyorsun. Sokağın başından Nar Apartmanı görünüyor. Bütün pencereler karanlık, biri hariç.\nBeşinci kat. Senin evin.\nSen bakarken ışık sönüyor."
+      ]
+     ],
+     [
+      [
+       52,
+       "23.11",
+       "Asansörün kapısında “BOZUK” yazıyor, üç haftadır. Önünde kırmızı bir karanfil var.\nSaatçi Nihat Bey tam bir yıl önce bu gece boşluğa düştü. Herkes kaza dedi."
+      ]
+     ],
+     [
+      [
+       53,
+       "23.12",
+       "Posta kutularını boya için sökmüşler. Seninkinin arkasında, duvarda bir zarf sıkışıp kalmış.\nTozlu. Hiç açılmamış. Üstünde “9 numara” yazıyor."
+      ]
+     ],
+     [
+      [
+       54,
+       "23.13",
+       "İçinde Nihat Bey’in el yazısı:\n“Saati sağ kolunda olana kapıyı açma. Başıma bir şey gelirse kaza değildir.”"
+      ]
+     ],
+     [
+      [
+       55,
+       "23.14",
+       "Bodrum kapısı gıcırdıyor. Yönetici Halit Bey çıkıyor. Elleri ıslak, belinde bütün dairelerin anahtarları.\n“Geç kaldın,” diyor. “O elindeki ne?”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Notu göster",
+      "G2"
+     ],
+     [
+      "Cebine sakla",
+      "G2"
+     ]
+    ]
+   },
+   "G2": {
+    "ad": "Dördüncü kat",
+    "k": [
+     [
+      [
+       56,
+       "23.15",
+       "Okuyor. Yüzünün rengi gidiyor.\n“Eski kağıt bu, atarım,” diyor. Buruşturup kendi cebine koyuyor.\nSonra bir an senin bileğine bakıyor."
+      ],
+      [
+       57,
+       "23.15",
+       "“Fatura,” diyorsun.\nHalit Bey cebindeki kabarıklığa bakıyor. Sonra bileğine.\n“Bu gece kapını kilitle,” diyor."
+      ]
+     ],
+     [
+      [
+       58,
+       "23.18",
+       "Merdivenden çıkıyorsun. Aşağıdan onun adımları geliyor.\nBir ayağını sürüyor.\nTak, sürt. Tak, sürt."
+      ]
+     ],
+     [
+      [
+       59,
+       "23.20",
+       "Dördüncü kat, yedi numara. Nihat Bey’in evi. Bir yıldır boş, bir yıldır kilitli.\nİçeriden saat sesi geliyor. Bir saat değil. Onlarca."
+      ]
+     ],
+     [
+      [
+       60,
+       "23.21",
+       "Kapıya dokunuyorsun. Açık.\nDuvarlar saat dolu. Hepsi çalışıyor. Hepsi dördü gösteriyor. Hiçbiri ilerlemiyor."
+      ]
+     ],
+     [
+      [
+       61,
+       "23.22",
+       "Tezgâhın lambası yanıyor. Altında açık bir defter.\nTozun üstünde taze parmak izleri var.\nBiri bu gece buradaydı."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "İçeri gir, deftere bak",
+      "G3"
+     ],
+     [
+      "Kapıyı çek, yukarı çık",
+      "G3"
+     ]
+    ]
+   },
+   "G3": {
+    "ad": "Senin evin",
+    "k": [
+     [
+      [
+       62,
+       "23.24",
+       "Son yazı bir yıl öncesinden:\n“9 numara. Kayış değişti. Sol bilek.”\nSonraki sayfa koparılmış."
+      ],
+      [
+       63,
+       "23.24",
+       "Kapıyı çekiyorsun.\nİçerideki bütün saatler aynı anda susuyor.\nSanki biri nefesini tuttu."
+      ]
+     ],
+     [
+      [
+       64,
+       "23.30",
+       "Kendi kapın kilitli. Açıyorsun.\nİçerisi zifiri karanlık.\nIşığı söndüren her kimse, artık burada değil."
+      ]
+     ],
+     [
+      [
+       65,
+       "23.32",
+       "Mutfakta bütün çekmeceler çekilmiş. Hiçbir şey eksik değil.\nBiri bir şey aramış. Bulamamış."
+      ]
+     ],
+     [
+      [
+       66,
+       "23.34",
+       "Yerde ıslak ayak izleri. Kapıdan mutfağa, mutfaktan kapıya.\nSağ ayak hep sürünmüş."
+      ]
+     ],
+     [
+      [
+       67,
+       "23.40",
+       "Kapı vuruluyor. Delikten bakıyorsun.\nHalit Bey. Elinde fener. Gülümsüyor ama gözü kilitte.\n“Işığını gördüm. İyi misin?”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Evime biri girmiş” de",
+      "G4"
+     ],
+     [
+      "Sus, evde yokmuş gibi yap",
+      "G4"
+     ]
+    ]
+   },
+   "G4": {
+    "ad": "Varil",
+    "k": [
+     [
+      [
+       68,
+       "23.42",
+       "“Olamaz,” diyor. “Bu binada her kapının anahtarı yalnız bende var.”\nNe söylediğini ikiniz de aynı anda fark ediyorsunuz."
+      ],
+      [
+       69,
+       "23.42",
+       "Nefesini tutuyorsun.\nKilitte bir anahtar yavaşça dönüyor. Duruyor. Geri çekiliyor.\nTak, sürt. Tak, sürt. Gidiyor."
+      ]
+     ],
+     [
+      [
+       70,
+       "23.50",
+       "Paspasta bir kağıt düşürmüş. Asansörün bakım tutanağı.\nTarih, Nihat Bey’in öldüğü gün. İmza yeri boş.\nAsansöre o gün kimse bakmamış."
+      ]
+     ],
+     [
+      [
+       71,
+       "00.20",
+       "Eski haberi buluyorsun: “Asansör boşluğunda ölüm.”\nCesedi sabah yedide bulmuşlar. Ama asansörcüye gece dörtte haber verilmiş.\nArayan adını söylememiş."
+      ]
+     ],
+     [
+      [
+       72,
+       "00.35",
+       "Avluda ateş var. Halit Bey bir varilde kağıt yakıyor.\nGecenin bu saatinde. Yağmurda."
+      ]
+     ],
+     [
+      [
+       73,
+       "00.36",
+       "Başını kaldırıyor. Seni görüyor. El sallıyor.\nSaati sağ kolunda."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Polisi ara",
+      "G5"
+     ],
+     [
+      "Kapıyı zincirle, sabahı bekle",
+      "G5"
+     ]
+    ]
+   },
+   "G5": {
+    "ad": "Saat üç",
+    "k": [
+     [
+      [
+       1,
+       "03.00",
+       "“Nar Apartmanı, dokuz numara mı?” diyor hattaki kadın. “Az önce de siz aradınız.”\nKapatıyorsun. Uyuyakalıyorsun.\nGözünü açtığında oda karanlık. Neden uyandığını bilmiyorsun."
+      ],
+      [
+       74,
+       "03.00",
+       "Zinciri taktın, iki kere baktın. Uyuyakalmışsın.\nGözünü açtığında oda karanlık. Neden uyandığını bilmiyorsun."
+      ]
+     ],
+     [
+      [
+       2,
+       "03.00",
+       "Bileğindeki saate bakıyorsun. Tam üç.\nBeşinci kat binanın en üstü. Asansör bozuk. Bu saatte buraya kimse çıkmaz."
+      ]
+     ],
+     [
+      [
+       3,
+       "03.01",
+       "Sonra tavandan ayak sesi geliyor.\nAğır ağır, bir uçtan öbür uca. Hiç sürünmeden.\nSenin üstünde kat yok."
+      ]
+     ],
+     [
+      [
+       4,
+       "03.02",
+       "Adımlar tam yatağının üstünde duruyor.\nTelefonun çalmaya başlıyor."
+      ]
+     ],
+     [
+      [
+       5,
+       "03.02",
+       "Arayan numaraya bakıyorsun. Bir daha bakıyorsun.\nArayan numara seninki."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Aç",
+      "2"
+     ],
+     [
+      "Açma",
+      "3"
+     ]
+    ]
+   },
+   "2": {
+    "ad": "Telefonu açtın",
+    "k": [
+     [
+      [
+       6,
+       "03.02",
+       "Önce nefes sesi.\nSonra biri konuşuyor. Kelimeleri tane tane, senin sesinle:\n“Sakın kapıyı açma.”"
+      ]
+     ],
+     [
+      [
+       7,
+       "03.03",
+       "“Kimsin?”\n“Kapının zinciri çözük. Git tak.”\n[4=0]Hole çıkıyorsun. Zincir gerçekten çözük, boşta sallanıyor.\n[4=1]Hole çıkıyorsun. Kendi elinle taktığın zincir çözük, boşta sallanıyor."
+      ]
+     ],
+     [
+      [
+       8,
+       "03.04",
+       "Zinciri takıyorsun. Parmakların titriyor.\n“Şimdi çalacak,” diyor ses. “Üç kere.”"
+      ]
+     ],
+     [
+      [
+       9,
+       "03.05",
+       "Tak.\nTak.\nTak."
+      ]
+     ],
+     [
+      [
+       10,
+       "03.06",
+       "Gözetleme deliğinden bakıyorsun. Koridor bomboş. Paspasın üstünde ışığı yanan bir telefon duruyor.\n“Baktın, değil mi?” diyor ses. Sonra susuyor. Hat hâlâ açık."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’i kim öldürdü?” de",
+      "2b"
+     ],
+     [
+      "Sus, hattı dinle",
+      "2b"
+     ]
+    ]
+   },
+   "2b": {
+    "ad": "Fener",
+    "k": [
+     [
+      [
+       75,
+       "03.06",
+       "Hat uzun uzun susuyor.\n“Onu öldüren,” diyor ses, “şu an o kapının önünde duruyor.”"
+      ],
+      [
+       76,
+       "03.06",
+       "Nefesi seninkiyle aynı anda duruyor, aynı anda başlıyor.\nArkasında saat sesleri var. Onlarca."
+      ]
+     ],
+     [
+      [
+       77,
+       "03.07",
+       "Merdivende bir ışık. Tak, sürt. Tak, sürt.\nHalit Bey elinde fenerle katına çıkıyor.\n[3=0]“Evime girdiler demiştin,” diye sesleniyor. “Bakmaya geldim.”\n[3=1]“Evde olduğunu biliyorum,” diye sesleniyor."
+      ]
+     ],
+     [
+      [
+       78,
+       "03.07",
+       "Feneri asansöre çeviriyor. Üç haftadır bozuk asansörün ışığı yanıyor.\nHalit Bey’in eli ağzına gidiyor. Titriyor.\nKatiller böyle korkar mı?"
+      ]
+     ],
+     [
+      [
+       79,
+       "03.07",
+       "“Geçen yıl da böyle geldi!” diye bağırıyor. “Nihat sesi duyup yukarı çıktı. Sakın açma!”\nFener elinden düşüyor. Kaçıyor."
+      ]
+     ],
+     [
+      [
+       80,
+       "03.08",
+       "“Duydun,” diyor telefondaki. “Herkes sana açma diyor.”\nSesinde küçük bir gülümseme var.\nElin çoktan zincire gitmiş."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Kapıyı aç, bak",
+      "4"
+     ],
+     [
+      "Açma, kapının dibinde bekle",
+      "5"
+     ]
+    ]
+   },
+   "3": {
+    "ad": "Telefonu açmadın",
+    "k": [
+     [
+      [
+       11,
+       "03.03",
+       "Açmıyorsun. Yedi kere çalıyor, susuyor.\nAynı anda tavandaki adımlar yeniden başlıyor. Bu kez acelesi var."
+      ]
+     ],
+     [
+      [
+       12,
+       "03.04",
+       "Adımlar kapıya doğru gidiyor. Üstte bir kapı açılıyor, bir kapı kapanıyor.\nArdından bir uğultu. Üç haftadır bozuk olan asansör çalışıyor."
+      ]
+     ],
+     [
+      [
+       13,
+       "03.05",
+       "Asansör senin katında duruyor.\n[4=0]Zinciri takıyorsun. Tam o anda kapı çalıyor.\n[4=1]Akşam taktığın zincir çözülmüş. Yeniden takıyorsun. Tam o anda kapı çalıyor."
+      ]
+     ],
+     [
+      [
+       14,
+       "03.06",
+       "“Benim,” diyor dışarıdaki. “Aç.”\nSes senin sesin."
+      ]
+     ],
+     [
+      [
+       15,
+       "03.07",
+       "Omzun duvardaki çerçeveye çarpıyor. Taşındığın gün çekilmiş fotoğrafın.\nFotoğrafta saat sol bileğinde.\n[2=0]Nihat Bey’in defterinde de sol yazıyordu.\nSen saati hep sağına takarsın."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Adını söyle” de",
+      "3b"
+     ],
+     [
+      "Kapının altından bak",
+      "3b"
+     ]
+    ]
+   },
+   "3b": {
+    "ad": "Ense",
+    "k": [
+     [
+      [
+       81,
+       "03.08",
+       "Adını söylüyor. Soyadını, doğduğun sokağı.\n“Şimdi ben sorayım,” diyor. “Çocukken köpeğinin adı neydi?”\nAğzını açıyorsun. Aklına hiçbir şey gelmiyor."
+      ],
+      [
+       82,
+       "03.08",
+       "Yere yatıyorsun. Kapının altından iki ayakkabı görünüyor. Seninkilerin aynısı.\nAma senin hep sağ tekin aşınır.\nOnun sol teki aşınmış."
+      ]
+     ],
+     [
+      [
+       83,
+       "03.08",
+       "Delikten bakıyorsun. Bir ense. Merdivene dönmüş, dinliyor.\nKendi enseni ilk kez görüyorsun.\nAşağıdan bir ses yaklaşıyor: tak, sürt."
+      ]
+     ],
+     [
+      [
+       84,
+       "03.09",
+       "[3=0]“Evime girdiler dedin, geldim,” diyor Halit Bey.\n[3=1]“Evde yoksun sanıyordum,” diyor Halit Bey.\nSonra sesi titriyor: “Sen… içeride değil miydin?”\nFener yere düşüyor. Ayak sesleri aşağı kaçıyor."
+      ]
+     ],
+     [
+      [
+       85,
+       "03.09",
+       "“Ona dokunmam,” diyor kapıdaki. “Nihat Bey’e de ben dokunmadım.”\nKapının altından bir kağıt kayıyor.\n[2=0]Defterin koparılmış sayfası.\n[2=1]Bir defterden koparılmış."
+      ]
+     ],
+     [
+      [
+       86,
+       "03.09",
+       "Nihat Bey’in son yazısı: “Geçen yıl bu gece 9’un kapısında biri vardı. 9’un ta kendisi. Yalnız saati sağ kolunda.”\nKağıdı tutan eline bakıyorsun."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Kapıdakiyle konuş",
+      "5"
+     ],
+     [
+      "Fotoğrafı al, yakından bak",
+      "6"
+     ]
+    ]
+   },
+   "4": {
+    "ad": "Kapıyı açtın",
+    "k": [
+     [
+      [
+       16,
+       "03.08",
+       "Zinciri çözüyorsun, kapıyı açıyorsun.\nKoridorda kimse yok. Paspastaki telefon seninkinin aynısı. Ekranındaki çatlak bile aynı."
+      ]
+     ],
+     [
+      [
+       17,
+       "03.09",
+       "Eğilip alıyorsun. Bir adımın eşiğin dışında.\n“Açma demiştim,” diyor ses.\nTelefondan değil. Hemen arkandan."
+      ]
+     ],
+     [
+      [
+       18,
+       "03.09",
+       "Kapı kapanıyor. İçeride zincir takılıyor.\nSen dışarıdasın. O senin evinde."
+      ]
+     ],
+     [
+      [
+       19,
+       "03.11",
+       "“Açma dersem açacağını biliyordum,” diyor kapının ardından. “Geçen yıl ben de açmıştım.”\n“Saat dörtte asansör kapanır. Kapıyı bırakan yukarıda kalır, bir yıl daha.”"
+      ]
+     ],
+     [
+      [
+       20,
+       "03.51",
+       "Kırk dakikadır kapıdasın. Kolu içeriden sımsıkı tutuyor, sanki korkuyor.\n“Yedek anahtar yukarıda,” diyor. “Mutfak çekmecesinde. Asansör seni bekliyor.”\nAsansörde altıncı katın düğmesi yanıyor. Bina beş katlı."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’i sen mi ittin?” de",
+      "4b"
+     ],
+     [
+      "Halit Bey’e seslen",
+      "4b"
+     ]
+    ]
+   },
+   "4b": {
+    "ad": "Büyüteç",
+    "k": [
+     [
+      [
+       87,
+       "03.51",
+       "Kapının ardında uzun bir sessizlik.\n“Ben asansörün içindeydim,” diyor. “Onu iteni gördüm.”\nSonra yavaşça: “Sen de oradaydın.”"
+      ],
+      [
+       88,
+       "03.51",
+       "Merdiven boşluğuna sesleniyorsun. En dipte bir fener kıpırdıyor.\n“Geçen yıl da böyle seslenmiştin!” diye bağırıyor Halit Bey. “Nihat o sese çıktı!”"
+      ]
+     ],
+     [
+      [
+       89,
+       "03.52",
+       "Kabinin eşiğinde bir şey parlıyor. Bir saatçi büyüteci, camı çatlak.\nBir yıldır asansörle birlikte yukarıdaymış. Kimse bulamamış."
+      ]
+     ],
+     [
+      [
+       90,
+       "03.52",
+       "Büyüteci bileğine tutuyorsun. Saatin kayışında dört derin çizik var.\nTırnak izi.\nBiri bu bileğe sıkı sıkı tutunmuş."
+      ]
+     ],
+     [
+      [
+       91,
+       "03.53",
+       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu.\nSeni anlatıyordu."
+      ]
+     ],
+     [
+      [
+       92,
+       "03.53",
+       "“Vaktin azalıyor,” diyor kapının ardındaki.\nHalit Bey’den şüphelenmiştin. Onun sakladığı yalnız eksik bir imzaydı.\nAsansörün ışığı titremeye başlıyor."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Asansöre bin, anahtarı al",
+      "A"
+     ],
+     [
+      "Gitme, kapı kolunu bırakma",
+      "B"
+     ]
+    ]
+   },
+   "5": {
+    "ad": "Kapının iki yanı",
+    "k": [
+     [
+      [
+       21,
+       "03.10",
+       "Kapının iki yanındasınız. Arada üç parmak tahta, bir de zincir var.\nÖbür yandaki seninle aynı anda nefes alıyor."
+      ]
+     ],
+     [
+      [
+       22,
+       "03.14",
+       "Kilitte bir anahtar dönüyor. Onda da var.\nKapı zincir gerilene kadar açılıyor. Aralıktan bir göz sana bakıyor.\nSenin gözün."
+      ]
+     ],
+     [
+      [
+       23,
+       "03.20",
+       "“Bu binanın altıncı katı var,” diyor. “Yılda bir gece, bir saat. Orada ben oturuyorum.”\nDuruyor.\n“Yani sen.”"
+      ]
+     ],
+     [
+      [
+       24,
+       "03.35",
+       "“Saat dörtte asansör kapanır. Kapıyı bırakan yukarıda kalır, bir yıl daha.”\nParmakları aralıktan içeri uzanıyor. Buz gibi."
+      ]
+     ],
+     [
+      [
+       25,
+       "03.52",
+       "“Zinciri çözmezsen seni anlarım. Ben de çözmezdim.”\nSesi titriyor.\n“Ama ikimizin birden içeride kalmasını hiç denemedik.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’e ne oldu?” de",
+      "5b"
+     ],
+     [
+      "Parmaklarına dokun",
+      "5b"
+     ]
+    ]
+   },
+   "5b": {
+    "ad": "Tanık",
+    "k": [
+     [
+      [
+       93,
+       "03.52",
+       "Parmağı asansörü gösteriyor.\n“Nihat Bey kapısını tutuyordu, ben inebileyim diye. Dörde bir dakika vardı.”\n“Biri onu itti. Bu evden çıkan biri.”"
+      ],
+      [
+       94,
+       "03.52",
+       "Buz gibi. Ama nabzı seninkiyle aynı anda atıyor.\n“Onun eli de soğuktu,” diyor. “Nihat Bey’in. Bana uzanmıştı. Yetişemedim.”"
+      ]
+     ],
+     [
+      [
+       95,
+       "03.53",
+       "Aralıktan avucunu uzatıyor. İçinde bir saatçi büyüteci var, camı çatlak.\n“O gece asansöre düştü,” diyor. “Bir yıldır bende. Bileğine tut.”"
+      ]
+     ],
+     [
+      [
+       90,
+       "03.53",
+       "Büyüteci bileğine tutuyorsun. Saatin kayışında dört derin çizik var.\nTırnak izi.\nBiri bu bileğe sıkı sıkı tutunmuş."
+      ]
+     ],
+     [
+      [
+       91,
+       "03.53",
+       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu.\nSeni anlatıyordu."
+      ]
+     ],
+     [
+      [
+       96,
+       "03.54",
+       "Eşikten içeri bir karanfil itiyor.\n“Asansörün önündeydi. Halit Bey koymuş. Onun suçu eksik bir imza. Senin evinde de o tutanağın kopyasını aradı.”\n“Gerisini artık biliyorsun.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Zinciri çöz, içeri al",
+      "C"
+     ],
+     [
+      "Çözme, dörde kadar dayan",
+      "B"
+     ]
+    ]
+   },
+   "6": {
+    "ad": "Fotoğrafa baktın",
+    "k": [
+     [
+      [
+       26,
+       "03.10",
+       "Çerçeveyi lambanın altına tutuyorsun. Yüz senin yüzün.\nAma saçın öbür yana ayrılmış. Kaşındaki iz öbür kaşta."
+      ]
+     ],
+     [
+      [
+       27,
+       "03.16",
+       "Buzdolabındaki fotoğraflara koşuyorsun. Tatil, doğum günü, iş yemeği.\nHepsinde saat solda.\nHepsinde ters olan sensin."
+      ]
+     ],
+     [
+      [
+       28,
+       "03.24",
+       "Aynanın karşısına geçiyorsun. Aynadaki, fotoğraflardakinin ta kendisi.\nElini göğsüne koyuyorsun.\nKalbin sağda atıyor."
+      ]
+     ],
+     [
+      [
+       29,
+       "03.33",
+       "“Fark ettin demek,” diyor kapıdaki. “Geçen yıl, bu gece, o kapıyı sen çaldın.”\n“Ben açtım.”"
+      ]
+     ],
+     [
+      [
+       30,
+       "03.53",
+       "“Sen girdin, ben yukarıda kaldım. Sonra unuttun. Bir yıldır tavandan duyduğun bendim.”\nSaat dörtte asansör kapanacak.\nAnahtar avucunda. Bu ev senin değil."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’i ben mi ittim?” de",
+      "6b"
+     ],
+     [
+      "Aynaya dön, hatırla",
+      "6b"
+     ]
+    ]
+   },
+   "6b": {
+    "ad": "Kayış",
+    "k": [
+     [
+      [
+       97,
+       "03.53",
+       "Kapının ardındaki cevap vermiyor.\nCevap vermemesi yetiyor."
+      ],
+      [
+       98,
+       "03.53",
+       "Buğu çekiliyor. Aynadaki bu gece değil, o gece.\nArkanda yaşlı bir adam asansörün kapısını tutuyor.\n“Bırak insin,” diyor. “Sen o değilsin.”"
+      ]
+     ],
+     [
+      [
+       99,
+       "03.53",
+       "Saati çıkarıyorsun. Kayışında dört derin çizik var.\nTırnak izi.\nBiri bu bileğe sıkı sıkı tutunmuş."
+      ]
+     ],
+     [
+      [
+       91,
+       "03.53",
+       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu.\nSeni anlatıyordu."
+      ]
+     ],
+     [
+      [
+       96,
+       "03.54",
+       "Kapının altından içeri bir karanfil itiliyor.\n“Halit Bey koymuş. O bakımı atladığı için Nihat Bey’i kendi öldürdü sanıyor.”\n“Ona doğruyu kim söyleyecek?”"
+      ]
+     ],
+     [
+      [
+       100,
+       "03.54",
+       "Saati geri takıyorsun. Elin kendiliğinden sağa gidiyor.\nKapının altındaki ışık titremeye başlıyor.\nAltı dakikan var."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Kapıyı aç, ikiniz de kalın",
+      "C"
+     ],
+     [
+      "Anahtarı ona geri ver",
+      "D"
+     ]
+    ]
+   },
+   "A": {
+    "ad": "Arayan",
+    "k": [
+     [
+      [
+       31,
+       "03.54",
+       "Asansör altıncı katta duruyor. Aynı koridor, aynı paspas, aynı 9 numara.\nKapı aralık."
+      ]
+     ],
+     [
+      [
+       32,
+       "03.56",
+       "İçerisi senin evin. Çekmecede anahtar yok, yalnız bir defter var.\nSayfalar dolusu çizik. Sayıyorsun: üç yüz altmış beş.\nArka kapakta tek satır: “Onu ittiğini gördüm.”"
+      ]
+     ],
+     [
+      [
+       33,
+       "04.00",
+       "Asansörün kapısı kapanıyor. Koşuyorsun.\nAsansörün yerinde düz bir duvar var."
+      ]
+     ],
+     [
+      [
+       34,
+       "03.00",
+       "Perdeleri hiç açmıyorsun. Her gece bir çizik atıyorsun.\n[4=0]Bir kere polisi arıyorsun. “Nar Apartmanı, dokuz numara mı?” diyor kadın. “Bekleyin.” Kimse gelmiyor.\n[4=1]Aşağıda biri her gece zincirini takıyor, iki kere bakıyor.\nÜç yüz altmış beşinci gece, saat üç oluyor."
+      ]
+     ],
+     [
+      [
+       35,
+       "03.02",
+       "Telefonu alıyorsun. Kendi numaranı çeviriyorsun.\nUykulu bir nefes. Senin sesin.\nNe diyeceğini çok iyi biliyorsun:\n“Sakın kapıyı açma.”"
+      ]
+     ]
+    ],
+    "son": 1
+   },
+   "B": {
+    "ad": "Saat Dört",
+    "k": [
+     [
+      [
+       36,
+       "03.58",
+       "Kapı kolunu iki elinle tutuyorsun. Öbür yanda da biri tutuyor.\nİkiniz de aynı güçtesiniz."
+      ]
+     ],
+     [
+      [
+       37,
+       "03.59",
+       "“Bırak,” diyor senin sesinle. “Nihat Bey’i kimin ittiğini ikimiz de biliyoruz.”\nBırakmıyorsun."
+      ]
+     ],
+     [
+      [
+       38,
+       "04.00",
+       "Saat dört. Asansörün kapısı kapanıyor. Bütün ışıklar sönüyor.\n[2=0]Aşağıda, dördüncü katta bir defter kapanıyor.\n[2=1]Aşağıda, dördüncü katta bütün saatler çalmaya başlıyor.\nKolun öbür ucundaki ağırlık bir anda yok oluyor. Bir yıl daha yukarıda."
+      ]
+     ],
+     [
+      [
+       39,
+       "04.01",
+       "Işık geldiğinde evinin holündesin. Yalnızsın. Kapıyı bırakmadın.\nTavanı dinliyorsun.\nSes yok."
+      ]
+     ],
+     [
+      [
+       40,
+       "09.30",
+       "Sabah asansörcü defterini gösteriyor. “Geçen yıl da bozulmuş. Dördü altı geçe haber verilmiş.”\nArayan numara seninki.\nOysa Nihat Bey’i sabah yedide bulmuşlardı.\n[1=0]Halit Bey elinde buruşuk notla bileğine bakıyor.\n[1=1]Not hâlâ cebinde. Halit Bey bileğine bakıyor."
+      ]
+     ]
+    ],
+    "son": 1
+   },
+   "C": {
+    "ad": "İki Bardak Çay",
+    "k": [
+     [
+      [
+       41,
+       "03.55",
+       "Zincir düşüyor, kapı açılıyor.\nİçeri giriyor. Ayakkabılarını paspasta çıkarıyor, önce sağ tekini.\nSen önce solu çıkarırsın."
+      ]
+     ],
+     [
+      [
+       42,
+       "03.59",
+       "Mutfakta karşılıklı oturuyorsunuz. İki bardak çay.\nAynı anda uzanıyorsunuz. Aynı anda vazgeçiyorsunuz.\nNihat Bey’in adını ikiniz de anmıyorsunuz."
+      ]
+     ],
+     [
+      [
+       43,
+       "04.00",
+       "Asansörün kapısı kapanıyor. İkiniz de gözlerinizi yumuyorsunuz.\nAçtığında karşındaki sandalye hâlâ dolu.\nBu sırrı artık iki kişi taşıyor."
+      ]
+     ],
+     [
+      [
+       44,
+       "08.00",
+       "İşe bir gün sen gidiyorsun, bir gün o.\n[1=0]Halit Bey cebindeki nota dokunuyor ve soruyor:\n[1=1]Notu o gece birlikte yaktınız. Yalnız Halit Bey soruyor:\n“Sen bazı günler solak mısın? Ben solağım, anlarım.”"
+      ]
+     ],
+     [
+      [
+       45,
+       "03.00",
+       "Bir yıl sonra aynı anda uyanıyorsunuz. Tavandan ayak sesi geliyor. Bu kez iki kişilik.\n[2=0]Arada bir de tıkırtı var, kurulan bir saat gibi.\n[2=1]Aşağıdaki bütün saatler aynı anda susuyor.\nTelefon çalıyor. Birbirinize bakıyorsunuz: “Ya sence?”"
+      ]
+     ]
+    ],
+    "son": 1
+   },
+   "D": {
+    "ad": "Sol Bilek",
+    "k": [
+     [
+      [
+       46,
+       "03.55",
+       "Zinciri çözüyorsun. Kapıda sen varsın, saati sol bileğinde.\nAnahtarı avucuna bırakıyorsun.\nHiçbir şey söylemiyor. Eli titriyor."
+      ]
+     ],
+     [
+      [
+       47,
+       "03.57",
+       "Eşikte bir an yan yana duruyorsunuz.\n“Kızgın mısın?”\n“Uzun süre kızdım,” diyor. “Sonra ayak sesine alıştım.”\n“Peki Nihat Bey?” diyor. Susuyorsun."
+      ]
+     ],
+     [
+      [
+       48,
+       "03.59",
+       "Asansöre biniyorsun. Altıya basıyorsun. Evinde ışık yanıyor. Onun evinde.\nMasada bıraktığın kağıt duruyor:\n“Nihat Bey’i ben ittim. Halit Bey’in suçu yok.”"
+      ]
+     ],
+     [
+      [
+       49,
+       "04.00",
+       "Yukarıda da bir 9 numara var. Duvarda da aynı fotoğraf.\nBu fotoğrafta saat sağ bilekte.\nSeninki gibi."
+      ]
+     ],
+     [
+      [
+       50,
+       "06.40",
+       "Perdeyi açıyorsun. Şehir orada, ama tersten. Güneş hep battığı yerden doğuyor.\n[3=0]Aşağıda kapı çalıyor. Halit Bey yine bakmaya gelmiş.\n[3=1]Aşağıda kapı çalıyor. Bu kez Halit Bey’e açıyorlar.\nUnutmayacaksın. Ama evindesin."
+      ]
+     ]
+    ],
+    "son": 1
+   }
+  }
+ },
+ "en": {
+  "ad": "The Top Floor",
+  "ipucu": {
+   "A": "There was one line in the notebook: “I saw you push him.” Who was it written for?",
+   "B": "Mr. Nihat was found at seven. The elevator company got a call at four. How did the caller know?",
+   "C": "One of you wears the watch on the right, the other on the left. Which one was Mr. Nihat’s note about?",
+   "D": "You gave back the key. So whose home was it in the first place?"
+  },
+  "evren": {
+   "A": "In this universe you went up. Now you are the caller.",
+   "B": "In this universe you never let go of the door. You kept the home. And the secret.",
+   "C": "In this universe you took off the chain. Now there are two of you.",
+   "D": "In this universe you gave back the key. And you went home, too."
+  },
+  "gercek": [
+   "One year ago, three in the morning. Someone came down from the sixth floor and knocked at number nine. He had the owner’s face. Only his watch was on the right.",
+   "The owner opened the door and found himself locked out. He took the elevator up to get the spare key.",
+   "Mr. Nihat heard the voices and ran up to the fifth floor. He held the elevator open so the owner could get off. It was one minute to four.",
+   "The door of number nine opened. The one inside pushed Mr. Nihat. The clock struck four, the elevator vanished, and only the empty shaft was left.",
+   "At six past four he called the elevator company and gave no name. Then he forgot everything. Mr. Halit hid the unsigned record. Everyone called it an accident.",
+   "For a year, the owner walked across the ceiling.",
+   "And the one who pushed him has just told you this story through your own eyes."
+  ],
+  "sahne": {
+   "G1": {
+    "ad": "One year ago tonight",
+    "k": [
+     [
+      [
+       51,
+       "23:05",
+       "You’re walking home in the rain. From the end of the street you can see the Nar Building. Every window is dark except one.\nFifth floor. Your place.\nAs you watch, the light goes out."
+      ]
+     ],
+     [
+      [
+       52,
+       "23:11",
+       "The sign on the elevator says “OUT OF ORDER”. It has for three weeks. A red carnation lies in front of it.\nMr. Nihat, the watchmaker, fell down the shaft one year ago tonight. Everyone called it an accident."
+      ]
+     ],
+     [
+      [
+       53,
+       "23:12",
+       "They’ve taken the mailboxes down to paint. Behind yours, an envelope is stuck in the wall.\nDusty. Never opened. It says “No. 9”."
+      ]
+     ],
+     [
+      [
+       54,
+       "23:13",
+       "Inside, in Mr. Nihat’s handwriting:\n“Do not open the door to the one who wears his watch on the right. If anything happens to me, it was no accident.”"
+      ]
+     ],
+     [
+      [
+       55,
+       "23:14",
+       "The basement door creaks. Mr. Halit, the building manager, steps out. His hands are wet. The keys to every apartment hang from his belt.\n“You’re late,” he says. “What’s that in your hand?”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Show him the note",
+      "G2"
+     ],
+     [
+      "Hide it in your pocket",
+      "G2"
+     ]
+    ]
+   },
+   "G2": {
+    "ad": "The fourth floor",
+    "k": [
+     [
+      [
+       56,
+       "23:15",
+       "He reads it. The color leaves his face.\n“Just old paper. I’ll toss it,” he says, and crumples it into his own pocket.\nThen, for a second, he looks at your wrist."
+      ],
+      [
+       57,
+       "23:15",
+       "“Just a bill,” you say.\nMr. Halit looks at the bulge in your pocket. Then at your wrist.\n“Lock your door tonight,” he says."
+      ]
+     ],
+     [
+      [
+       58,
+       "23:18",
+       "You climb the stairs. His footsteps follow from below.\nHe drags one foot.\nStep, scrape. Step, scrape."
+      ]
+     ],
+     [
+      [
+       59,
+       "23:20",
+       "Fourth floor, number seven. Mr. Nihat’s place. Empty for a year, locked for a year.\nYou can hear a clock inside. Not one clock. Dozens."
+      ]
+     ],
+     [
+      [
+       60,
+       "23:21",
+       "You touch the door. It’s open.\nThe walls are covered in clocks. All of them are running. All of them say four. Not one of them moves on."
+      ]
+     ],
+     [
+      [
+       61,
+       "23:22",
+       "The lamp on the workbench is lit. Under it, an open ledger.\nThere are fresh fingerprints in the dust.\nSomeone was here tonight."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Go in, read the ledger",
+      "G3"
+     ],
+     [
+      "Pull the door shut, go upstairs",
+      "G3"
+     ]
+    ]
+   },
+   "G3": {
+    "ad": "Your place",
+    "k": [
+     [
+      [
+       62,
+       "23:24",
+       "The last entry is a year old:\n“Number nine. New strap. Left wrist.”\nThe next page has been torn out."
+      ],
+      [
+       63,
+       "23:24",
+       "You pull the door shut.\nInside, every clock stops at once.\nAs if someone were holding their breath."
+      ]
+     ],
+     [
+      [
+       64,
+       "23:30",
+       "Your own door is locked. You open it.\nPitch black inside.\nWhoever turned off that light isn’t here anymore."
+      ]
+     ],
+     [
+      [
+       65,
+       "23:32",
+       "In the kitchen every drawer has been pulled out. Nothing is missing.\nSomeone was looking for something. They didn’t find it."
+      ]
+     ],
+     [
+      [
+       66,
+       "23:34",
+       "Wet footprints on the floor. From the door to the kitchen, from the kitchen to the door.\nThe right foot always drags."
+      ]
+     ],
+     [
+      [
+       67,
+       "23:40",
+       "A knock. You look through the peephole.\nMr. Halit, holding a flashlight. He’s smiling, but his eyes are on your lock.\n“I saw your light. Are you all right?”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Someone’s been in here”",
+      "G4"
+     ],
+     [
+      "Stay quiet, pretend you’re out",
+      "G4"
+     ]
+    ]
+   },
+   "G4": {
+    "ad": "The barrel",
+    "k": [
+     [
+      [
+       68,
+       "23:42",
+       "“Impossible,” he says. “I’m the only one with a key to every door in this building.”\nYou both realize what he just said. At the same moment."
+      ],
+      [
+       69,
+       "23:42",
+       "You hold your breath.\nA key turns slowly in the lock. Stops. Slides back out.\nStep, scrape. Step, scrape. He’s leaving."
+      ]
+     ],
+     [
+      [
+       70,
+       "23:50",
+       "He dropped a paper on the doormat. An elevator maintenance record.\nIt’s dated the day Mr. Nihat died. The signature line is blank.\nNobody checked the elevator that day."
+      ]
+     ],
+     [
+      [
+       71,
+       "00:20",
+       "You find the old news story: “Death in elevator shaft.”\nThe body was found at seven in the morning. But the elevator company got a call at four.\nThe caller didn’t leave a name."
+      ]
+     ],
+     [
+      [
+       72,
+       "00:35",
+       "There’s a fire in the courtyard. Mr. Halit is burning papers in a barrel.\nAt this hour. In the rain."
+      ]
+     ],
+     [
+      [
+       73,
+       "00:36",
+       "He looks up. He sees you. He waves.\nHis watch is on his right wrist."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Call the police",
+      "G5"
+     ],
+     [
+      "Chain the door, wait for morning",
+      "G5"
+     ]
+    ]
+   },
+   "G5": {
+    "ad": "Three o’clock",
+    "k": [
+     [
+      [
+       1,
+       "03:00",
+       "“Nar Building, number nine?” says the woman on the line. “You called us just a moment ago.”\nYou hang up. You drift off.\nWhen you open your eyes the room is dark. You don’t know what woke you."
+      ],
+      [
+       74,
+       "03:00",
+       "You put the chain on and checked it twice. You must have dozed off.\nWhen you open your eyes the room is dark. You don’t know what woke you."
+      ]
+     ],
+     [
+      [
+       2,
+       "03:00",
+       "You look at the watch on your wrist. Three o’clock exactly.\nThe fifth floor is the top floor. The elevator is broken. No one comes up here at this hour."
+      ]
+     ],
+     [
+      [
+       3,
+       "03:01",
+       "Then you hear footsteps on the ceiling.\nSlow, from one end to the other. No dragging.\nThere is no floor above you."
+      ]
+     ],
+     [
+      [
+       4,
+       "03:02",
+       "The steps stop right above your bed.\nYour phone starts to ring."
+      ]
+     ],
+     [
+      [
+       5,
+       "03:02",
+       "You look at the caller’s number. You look again.\nIt’s your own."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Answer",
+      "2"
+     ],
+     [
+      "Don’t answer",
+      "3"
+     ]
+    ]
+   },
+   "2": {
+    "ad": "You answered",
+    "k": [
+     [
+      [
+       6,
+       "03:02",
+       "First, breathing.\nThen someone speaks. Word by word, in your voice:\n“Do not open the door.”"
+      ]
+     ],
+     [
+      [
+       7,
+       "03:03",
+       "“Who are you?”\n“The chain is off your door. Go and put it on.”\n[4=0]You step into the hall. The chain really is off, swinging loose.\n[4=1]You step into the hall. The chain you put on yourself is off, swinging loose."
+      ]
+     ],
+     [
+      [
+       8,
+       "03:04",
+       "You put the chain on. Your fingers are shaking.\n“Now there’ll be a knock,” says the voice. “Three times.”"
+      ]
+     ],
+     [
+      [
+       9,
+       "03:05",
+       "Knock.\nKnock.\nKnock."
+      ]
+     ],
+     [
+      [
+       10,
+       "03:06",
+       "You look through the peephole. The hallway is empty. On the doormat lies a phone, its screen lit.\n“You looked, didn’t you?” says the voice. Then silence. The line is still open."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Who killed Mr. Nihat?”",
+      "2b"
+     ],
+     [
+      "Stay quiet and listen",
+      "2b"
+     ]
+    ]
+   },
+   "2b": {
+    "ad": "The flashlight",
+    "k": [
+     [
+      [
+       75,
+       "03:06",
+       "A long, long silence on the line.\n“The one who killed him,” says the voice, “is standing at that door right now.”"
+      ],
+      [
+       76,
+       "03:06",
+       "The breathing stops when yours stops. It starts when yours starts.\nBehind it you can hear clocks. Dozens of them."
+      ]
+     ],
+     [
+      [
+       77,
+       "03:07",
+       "A light on the stairs. Step, scrape. Step, scrape.\nMr. Halit is coming up with his flashlight.\n[3=0]“You said someone broke in,” he calls. “I came to check.”\n[3=1]“I know you’re home,” he calls."
+      ]
+     ],
+     [
+      [
+       78,
+       "03:07",
+       "He turns the flashlight toward the elevator. Three weeks broken, and its light is on.\nMr. Halit’s hand goes to his mouth. He’s trembling.\nDo murderers get this scared?"
+      ]
+     ],
+     [
+      [
+       79,
+       "03:07",
+       "“It came like this last year too!” he shouts. “Nihat heard it and went up. Don’t open that door!”\nThe flashlight falls from his hand. He runs."
+      ]
+     ],
+     [
+      [
+       80,
+       "03:08",
+       "“You heard him,” says the voice on the phone. “Everyone’s telling you not to open it.”\nThere’s a small smile in that voice.\nYour hand is already on the chain."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Open the door and look",
+      "4"
+     ],
+     [
+      "Don’t open it, wait right behind it",
+      "5"
+     ]
+    ]
+   },
+   "3": {
+    "ad": "You didn’t answer",
+    "k": [
+     [
+      [
+       11,
+       "03:03",
+       "You don’t answer. It rings seven times and stops.\nAt that moment the footsteps on the ceiling start again. This time they’re in a hurry."
+      ]
+     ],
+     [
+      [
+       12,
+       "03:04",
+       "The steps move toward the door. Upstairs, a door opens. A door closes.\nThen a low hum. The elevator that’s been broken for three weeks is running."
+      ]
+     ],
+     [
+      [
+       13,
+       "03:05",
+       "The elevator stops on your floor.\n[4=0]You put the chain on. At that very moment, a knock.\n[4=1]The chain you put on last night is off. You put it back. At that very moment, a knock."
+      ]
+     ],
+     [
+      [
+       14,
+       "03:06",
+       "“It’s me,” says someone outside. “Open up.”\nIt’s your voice."
+      ]
+     ],
+     [
+      [
+       15,
+       "03:07",
+       "Your shoulder hits the frame on the wall. A photo of you, taken the day you moved in.\nIn the photo the watch is on your left wrist.\n[2=0]Mr. Nihat’s ledger said left, too.\nYou always wear it on the right."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Tell me your name”",
+      "3b"
+     ],
+     [
+      "Look under the door",
+      "3b"
+     ]
+    ]
+   },
+   "3b": {
+    "ad": "The back of a head",
+    "k": [
+     [
+      [
+       81,
+       "03:08",
+       "He says your name. Your last name, the street where you were born.\n“My turn,” he says. “What was your dog called when you were a kid?”\nYou open your mouth. Nothing comes."
+      ],
+      [
+       82,
+       "03:08",
+       "You lie down on the floor. Under the door you can see a pair of shoes. The same as yours.\nBut yours always wear out on the right.\nHis are worn on the left."
+      ]
+     ],
+     [
+      [
+       83,
+       "03:08",
+       "You look through the peephole. The back of a head. He’s turned to the stairs, listening.\nIt’s the first time you’ve seen the back of your own head.\nSomething is coming up from below: step, scrape."
+      ]
+     ],
+     [
+      [
+       84,
+       "03:09",
+       "[3=0]“You said someone broke in, so I came,” says Mr. Halit.\n[3=1]“I thought you were out,” says Mr. Halit.\nThen his voice shakes: “Weren’t you… inside?”\nThe flashlight hits the floor. Footsteps flee down the stairs."
+      ]
+     ],
+     [
+      [
+       85,
+       "03:09",
+       "“I won’t touch him,” says the one at the door. “I never touched Mr. Nihat either.”\nA sheet of paper slides under the door.\n[2=0]The missing page of the ledger.\n[2=1]Torn out of a ledger."
+      ]
+     ],
+     [
+      [
+       86,
+       "03:09",
+       "Mr. Nihat’s last entry: “A year ago tonight someone stood at number nine’s door. The very image of number nine. Only his watch was on the right.”\nYou look at the hand holding the page."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Talk to the one at the door",
+      "5"
+     ],
+     [
+      "Take the photo, look closely",
+      "6"
+     ]
+    ]
+   },
+   "4": {
+    "ad": "You opened the door",
+    "k": [
+     [
+      [
+       16,
+       "03:08",
+       "You take off the chain and open the door.\nNo one in the hallway. The phone on the doormat is just like yours. Even the crack in the screen is the same."
+      ]
+     ],
+     [
+      [
+       17,
+       "03:09",
+       "You bend down to pick it up. One foot outside.\n“I told you not to open it,” says the voice.\nNot from the phone. From right behind you."
+      ]
+     ],
+     [
+      [
+       18,
+       "03:09",
+       "The door closes. Inside, the chain slides on.\nYou are out here. He is in your home."
+      ]
+     ],
+     [
+      [
+       19,
+       "03:11",
+       "“I knew that if I said don’t, you would,” he says through the door. “Last year I opened it too.”\n“At four the elevator closes. Whoever lets go of the door stays up there, one more year.”"
+      ]
+     ],
+     [
+      [
+       20,
+       "03:51",
+       "You’ve been at the door for forty minutes. He’s gripping the handle from inside, as if he were afraid.\n“The spare key is upstairs,” he says. “In the kitchen drawer. The elevator is waiting for you.”\nIn the elevator, the button for six is lit. The building has five floors."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Did you push Mr. Nihat?”",
+      "4b"
+     ],
+     [
+      "Call out to Mr. Halit",
+      "4b"
+     ]
+    ]
+   },
+   "4b": {
+    "ad": "The loupe",
+    "k": [
+     [
+      [
+       87,
+       "03:51",
+       "A long silence behind the door.\n“I was in the elevator,” he says. “I saw who pushed him.”\nThen, slowly: “You were there too.”"
+      ],
+      [
+       88,
+       "03:51",
+       "You call down the stairwell. At the very bottom, a flashlight stirs.\n“You called out like that last year too!” shouts Mr. Halit. “That’s the voice Nihat went up for!”"
+      ]
+     ],
+     [
+      [
+       89,
+       "03:52",
+       "Something glints on the elevator’s threshold. A watchmaker’s loupe, its glass cracked.\nIt spent the year upstairs, with the elevator. No one ever found it."
+      ]
+     ],
+     [
+      [
+       90,
+       "03:52",
+       "You hold the loupe to your wrist. There are four deep scratches in the watch strap.\nFingernails.\nSomeone held on to this wrist with everything they had."
+      ]
+     ],
+     [
+      [
+       91,
+       "03:53",
+       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you.\nIt was describing you."
+      ]
+     ],
+     [
+      [
+       92,
+       "03:53",
+       "“You’re running out of time,” he says behind the door.\nYou suspected Mr. Halit. All he was hiding was a missing signature.\nThe elevator light begins to flicker."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Take the elevator, get the key",
+      "A"
+     ],
+     [
+      "Stay, don’t let go of the handle",
+      "B"
+     ]
+    ]
+   },
+   "5": {
+    "ad": "Both sides of the door",
+    "k": [
+     [
+      [
+       21,
+       "03:10",
+       "You are on two sides of one door. Between you, a few inches of wood and a chain.\nThe one on the other side breathes when you breathe."
+      ]
+     ],
+     [
+      [
+       22,
+       "03:14",
+       "A key turns in the lock. He has one too.\nThe door opens until the chain pulls tight. An eye looks at you through the gap.\nYour eye."
+      ]
+     ],
+     [
+      [
+       23,
+       "03:20",
+       "“This building has a sixth floor,” he says. “One night a year, for one hour. I live there.”\nHe pauses.\n“You do, I mean.”"
+      ]
+     ],
+     [
+      [
+       24,
+       "03:35",
+       "“At four the elevator closes. Whoever lets go of the door stays up there, one more year.”\nHis fingers reach in through the gap. Ice cold."
+      ]
+     ],
+     [
+      [
+       25,
+       "03:52",
+       "“If you don’t take off the chain, I’ll understand. I wouldn’t either.”\nHis voice trembles.\n“But we’ve never tried both of us staying inside.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “What happened to Mr. Nihat?”",
+      "5b"
+     ],
+     [
+      "Touch his fingers",
+      "5b"
+     ]
+    ]
+   },
+   "5b": {
+    "ad": "The witness",
+    "k": [
+     [
+      [
+       93,
+       "03:52",
+       "His finger points at the elevator.\n“Mr. Nihat was holding it open so I could get off. It was one minute to four.”\n“Someone pushed him. Someone who came out of this apartment.”"
+      ],
+      [
+       94,
+       "03:52",
+       "Ice cold. But the pulse beats exactly with yours.\n“His hand was cold too,” he says. “Mr. Nihat’s. He reached for me. I was too late.”"
+      ]
+     ],
+     [
+      [
+       95,
+       "03:53",
+       "He holds out his palm through the gap. In it, a watchmaker’s loupe, the glass cracked.\n“It fell into the elevator that night,” he says. “I’ve kept it for a year. Hold it to your wrist.”"
+      ]
+     ],
+     [
+      [
+       90,
+       "03:53",
+       "You hold the loupe to your wrist. There are four deep scratches in the watch strap.\nFingernails.\nSomeone held on to this wrist with everything they had."
+      ]
+     ],
+     [
+      [
+       91,
+       "03:53",
+       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you.\nIt was describing you."
+      ]
+     ],
+     [
+      [
+       96,
+       "03:54",
+       "He pushes a carnation in over the threshold.\n“It was by the elevator. Mr. Halit left it. All he’s guilty of is a missing signature. He searched your place for the other copy.”\n“The rest, you know by now.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Take off the chain, let him in",
+      "C"
+     ],
+     [
+      "Leave it on, hold out until four",
+      "B"
+     ]
+    ]
+   },
+   "6": {
+    "ad": "You looked at the photo",
+    "k": [
+     [
+      [
+       26,
+       "03:10",
+       "You hold the frame under the lamp. The face is your face.\nBut the hair is parted on the other side. The scar is on the other eyebrow."
+      ]
+     ],
+     [
+      [
+       27,
+       "03:16",
+       "You run to the photos on the fridge. A vacation, a birthday, an office dinner.\nIn every one, the watch is on the left.\nIn every one, you’re the one who’s backwards."
+      ]
+     ],
+     [
+      [
+       28,
+       "03:24",
+       "You stand in front of the mirror. The one in the mirror is exactly the one in the photos.\nYou put your hand on your chest.\nYour heart is beating on the right."
+      ]
+     ],
+     [
+      [
+       29,
+       "03:33",
+       "“So you’ve noticed,” says the one at the door. “A year ago tonight, you were the one who knocked.”\n“I opened.”"
+      ]
+     ],
+     [
+      [
+       30,
+       "03:53",
+       "“You went in and I was left upstairs. Then you forgot. For a year, the steps on your ceiling were mine.”\nAt four the elevator will close.\nThe key is in your palm. This home isn’t yours."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Did I push Mr. Nihat?”",
+      "6b"
+     ],
+     [
+      "Go back to the mirror, remember",
+      "6b"
+     ]
+    ]
+   },
+   "6b": {
+    "ad": "The strap",
+    "k": [
+     [
+      [
+       97,
+       "03:53",
+       "The one behind the door doesn’t answer.\nThat is answer enough."
+      ],
+      [
+       98,
+       "03:53",
+       "The fog clears. What’s in the mirror isn’t tonight. It’s that night.\nBehind you an old man is holding the elevator door.\n“Let him come down,” he says. “You are not him.”"
+      ]
+     ],
+     [
+      [
+       99,
+       "03:53",
+       "You take off your watch. There are four deep scratches in the strap.\nFingernails.\nSomeone held on to this wrist with everything they had."
+      ]
+     ],
+     [
+      [
+       91,
+       "03:53",
+       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you.\nIt was describing you."
+      ]
+     ],
+     [
+      [
+       96,
+       "03:54",
+       "A carnation is pushed in under the door.\n“Mr. Halit left it. He skipped the maintenance, so he thinks he killed Mr. Nihat himself.”\n“Who’s going to tell him the truth?”"
+      ]
+     ],
+     [
+      [
+       100,
+       "03:54",
+       "You put the watch back on. Your hand goes to the right all by itself.\nThe light under the door begins to flicker.\nYou have six minutes."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Open the door, both of you stay",
+      "C"
+     ],
+     [
+      "Give him back the key",
+      "D"
+     ]
+    ]
+   },
+   "A": {
+    "ad": "The Caller",
+    "k": [
+     [
+      [
+       31,
+       "03:54",
+       "The elevator stops at the sixth floor. The same hallway, the same doormat, the same number nine.\nThe door is ajar."
+      ]
+     ],
+     [
+      [
+       32,
+       "03:56",
+       "Inside, it’s your home. No key in the drawer, only a notebook.\nPages and pages of tally marks. You count them: three hundred and sixty-five.\nInside the back cover, a single line: “I saw you push him.”"
+      ]
+     ],
+     [
+      [
+       33,
+       "04:00",
+       "The elevator door is closing. You run.\nWhere the elevator was, there’s a plain wall."
+      ]
+     ],
+     [
+      [
+       34,
+       "03:00",
+       "You never open the curtains. Every night you make one mark.\n[4=0]Once, you call the police. “Nar Building, number nine?” says the woman. “Please wait.” No one comes.\n[4=1]Every night, someone below puts the chain on and checks it twice.\nOn the three hundred and sixty-fifth night, it’s three o’clock."
+      ]
+     ],
+     [
+      [
+       35,
+       "03:02",
+       "You pick up the phone. You dial your own number.\nA sleepy breath. Your voice.\nYou know exactly what you’re going to say:\n“Do not open the door.”"
+      ]
+     ]
+    ],
+    "son": 1
+   },
+   "B": {
+    "ad": "Four O’Clock",
+    "k": [
+     [
+      [
+       36,
+       "03:58",
+       "You’re holding the door handle with both hands. So is someone on the other side.\nYou are exactly as strong as each other."
+      ]
+     ],
+     [
+      [
+       37,
+       "03:59",
+       "“Let go,” he says in your voice. “We both know who pushed Mr. Nihat.”\nYou don’t let go."
+      ]
+     ],
+     [
+      [
+       38,
+       "04:00",
+       "Four o’clock. The elevator door closes. Every light goes out.\n[2=0]Below, on the fourth floor, a ledger falls shut.\n[2=1]Below, on the fourth floor, every clock begins to strike.\nThe weight on the other end of the handle is suddenly gone. Upstairs, one more year."
+      ]
+     ],
+     [
+      [
+       39,
+       "04:01",
+       "When the lights come back you’re in your own hall. Alone. You didn’t let go.\nYou listen to the ceiling.\nNot a sound."
+      ]
+     ],
+     [
+      [
+       40,
+       "09:30",
+       "In the morning the elevator man shows you his log. “Broke down last year too. Reported at six minutes past four.”\nThe caller’s number is yours.\nBut they didn’t find Mr. Nihat until seven.\n[1=0]Mr. Halit, the crumpled note in his hand, is looking at your wrist.\n[1=1]The note is still in your pocket. Mr. Halit is looking at your wrist."
+      ]
+     ]
+    ],
+    "son": 1
+   },
+   "C": {
+    "ad": "Two Glasses of Tea",
+    "k": [
+     [
+      [
+       41,
+       "03:55",
+       "The chain drops, the door opens.\nHe comes in. He takes off his shoes on the doormat, right one first.\nYou always start with the left."
+      ]
+     ],
+     [
+      [
+       42,
+       "03:59",
+       "You sit across from each other in the kitchen. Two glasses of tea.\nYou reach at the same time. You stop at the same time.\nNeither of you says Mr. Nihat’s name."
+      ]
+     ],
+     [
+      [
+       43,
+       "04:00",
+       "The elevator door is closing. You both shut your eyes.\nWhen you open them, the chair across from you is still taken.\nNow two people carry this secret."
+      ]
+     ],
+     [
+      [
+       44,
+       "08:00",
+       "One day you go to work, the next day he does.\n[1=0]Mr. Halit touches the note in his pocket and asks:\n[1=1]You burned the note together that night. Only Mr. Halit asks:\n“Are you left-handed on some days? I’m a lefty. I can tell.”"
+      ]
+     ],
+     [
+      [
+       45,
+       "03:00",
+       "A year later you both wake at the same moment. Footsteps on the ceiling. Two people’s, this time.\n[2=0]Now and then a ticking, like a clock being wound.\n[2=1]Downstairs, every clock stops at once.\nThe phone rings. You look at each other: “Your call?”"
+      ]
+     ]
+    ],
+    "son": 1
+   },
+   "D": {
+    "ad": "The Left Wrist",
+    "k": [
+     [
+      [
+       46,
+       "03:55",
+       "You take off the chain. At the door stands you, his watch on the left wrist.\nYou place the key in his palm.\nHe says nothing. His hand is shaking."
+      ]
+     ],
+     [
+      [
+       47,
+       "03:57",
+       "For a moment you stand side by side on the threshold.\n“Are you angry?”\n“I was, for a long time,” he says. “Then I got used to the footsteps.”\n“And Mr. Nihat?” he says. You don’t answer."
+      ]
+     ],
+     [
+      [
+       48,
+       "03:59",
+       "You step into the elevator and press six. The light is on in your home. In his home.\nThe paper you left is on the table:\n“I pushed Mr. Nihat. Mr. Halit is not to blame.”"
+      ]
+     ],
+     [
+      [
+       49,
+       "04:00",
+       "Upstairs there’s a number nine too. The same photo on the wall.\nIn this photo the watch is on the right wrist.\nLike yours."
+      ]
+     ],
+     [
+      [
+       50,
+       "06:40",
+       "You open the curtains. The city is there, but backwards. The sun is rising where it always sets.\n[3=0]Below, a knock at the door. Mr. Halit has come to check again.\n[3=1]Below, a knock at the door. This time they open it for Mr. Halit.\nYou won’t forget. But you are home."
+      ]
+     ]
+    ],
+    "son": 1
+   }
+  }
+ }
+};
