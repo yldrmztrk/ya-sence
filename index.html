@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="tr"><head><meta charset="utf-8"><title>Ya Sence? Üst Kat</title>
+<html lang="tr"><head><meta charset="utf-8"><title>Ya Sence?</title>
 <meta name="claude:search" content="Türkçe ve İngilizce, seçimli ve resimli kısa gerilim hikâyesi. Okuyan karanlık çizgi roman kareleri arasında kendi gözünden ilerler, kararlar verir ve dört evrenden birinde bitirir. Gördüğü evrenler telefonunda birikir, arkadaşıyla karşılaştırabilir. Interactive fiction, branching comic, thriller.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#050d0f">
-<meta name="description" content="Gece üç. Telefonun çalıyor. Arayan sensin.">
-<meta property="og:type" content="website"><meta property="og:title" content="Ya Sence? Üst Kat"><meta property="og:description" content="Gece üç. Telefonun çalıyor. Arayan sensin. Kader senin ellerinde.">
+<meta name="description" content="Kararları sen veriyorsun. Kader senin ellerinde.">
+<meta property="og:type" content="website"><meta property="og:title" content="Ya Sence?"><meta property="og:description" content="Kararları sen veriyorsun. Kader senin ellerinde.">
 <meta property="og:url" content="https://yldrmztrk.github.io/ya-sence/"><meta property="og:image" content="https://yldrmztrk.github.io/ya-sence/kapak.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="ikon.png"><link rel="apple-touch-icon" href="ikon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@500;600;700&family=Archivo:wdth,wght@75,800&display=swap">
@@ -31,7 +31,27 @@ main{max-width:600px;margin:auto}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
 
-<main id="cover">
+<main id="ana">
+<style>
+#ana{min-height:100%;display:flex;flex-direction:column;gap:18px;padding:22px 18px 16px}
+#ana .ad{position:static}#ana #dil{position:static}#ana .kader{margin-top:4px}
+#raf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#raf button{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;aspect-ratio:5/8;padding:14px 12px;text-align:left;color:var(--ink);border:2px solid var(--cer);box-shadow:0 0 0 3px #030606,0 10px 26px #000a;background:#0a1c1f center/cover;overflow:hidden}
+#raf b{font:800 28px/1 Archivo,"Arial Narrow",Arial,sans-serif;font-stretch:75%;color:var(--lit);text-shadow:0 2px 8px #000}
+#raf small{font-size:16px;font-weight:600;text-shadow:0 1px 5px #000}
+#raf #h1{background:linear-gradient(#0000 48%,#050d0f 74%) 0 0/100% 100% no-repeat,url(00.jpg) 60% 100%/auto 100% no-repeat,#050d0f;background-position:0 0,60% -74px}
+#h2{opacity:1!important;border-color:#3b6a6b!important;background:radial-gradient(90% 26% at 25% 46%,#6f8d8a55,#0000),radial-gradient(80% 20% at 85% 34%,#6f8d8a44,#0000),linear-gradient(#07171a,#12302f 48%,#050d0f 86%)!important}
+#h2 i{position:absolute;top:12px;left:12px;font-style:normal;font-size:16px;padding:4px 10px;border-radius:4px;background:#050d0f;color:var(--soft);box-shadow:inset 0 0 0 1px #3b6a6b}
+</style>
+<div class="ad"><img src="ikon.png" alt=""><h1>Ya Sence?</h1></div>
+<div id="dil" role="group" aria-label="Dil / Language"><button id="dtr" lang="tr">Türkçe</button><button id="den" lang="en">English</button></div>
+<p class="kader t" data-t="kader"></p>
+<div id="raf"><button id="h1"><b data-ad></b><small data-t="ozet1"></small></button><button id="h2" disabled><i data-t="yakinda"></i><b data-t="ad2"></b><small data-t="ozet2"></small></button></div>
+<div class="row"><button id="toArs" class="q" data-t="sonlarim"></button><button id="toPay" class="q" data-t="oner"></button></div>
+<p class="ver" data-t="surum"></p>
+</main>
+
+<main id="cover" hidden>
 <style>
 #cover{min-height:100%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:0 18px 16px}
 #cover>.pic{position:absolute;inset:0 0 auto;width:100%;aspect-ratio:4/5;object-fit:cover;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
@@ -44,15 +64,13 @@ main{max-width:600px;margin:auto}
 .cagri{padding:12px 14px;font-weight:600}.kader{font-size:clamp(30px,8.6vw,46px);color:var(--lit)}
 </style>
 <img class="pic" id="kpic" src="00.jpg" alt="">
-<div class="ad"><img src="ikon.png" alt=""><div><h1>Ya Sence?</h1><h2 data-ad></h2></div></div>
-<div id="dil" role="group" aria-label="Dil / Language"><button id="dtr" lang="tr">Türkçe</button><button id="den" lang="en">English</button></div>
+<div class="ad"><h1 data-ad></h1></div>
 <div class="alt">
 <p class="kutu cagri" id="cagri" hidden></p>
 <p><span data-t="k1"></span><br><span data-t="k2"></span></p><p class="kader t" data-t="kader"></p>
 <button id="go" data-t="basla"></button>
 <button id="cont" class="q" data-t="devamet" hidden></button>
-<div class="row"><button id="toArs" class="q" data-t="sonlarim"></button><button id="toPay" class="q" data-t="oner"></button></div>
-<p class="ver" data-t="surum"></p>
+<button id="toAna" class="q" data-t="hikayeler"></button>
 </div></main>
 
 <main id="read" hidden>
@@ -128,7 +146,7 @@ main{max-width:600px;margin:auto}
 <div class="raf"><img src="00.jpg" alt=""><div><h2 data-ad></h2><p id="aCnt"></p><p class="ver" data-t="yolda"></p></div></div>
 <p id="bos" data-t="bos"></p><ul id="liste"></ul>
 <button id="yedek" class="q" data-t="yedek"></button><p id="yDurum" role="status"></p><p class="ver" data-t="yedekacik"></p>
-<button id="aHome" data-t="kapak"></button><button id="wipe" class="q"></button></main>
+<button id="aHome" data-t="hikayeler"></button><button id="wipe" class="q"></button></main>
 
 <main id="pay" class="sayfa" hidden>
 <style>#pay label{display:grid;gap:6px;font-weight:600}.mesaj{padding:14px}#pay .qr svg{width:220px;height:220px}#pay .qr{justify-self:center}</style>
@@ -138,39 +156,39 @@ main{max-width:600px;margin:auto}
 <div class="kutu mesaj" id="mesaj"></div><div class="qr" id="qrP"></div>
 <div class="row"><button id="yolla" data-t="gonder"></button><button id="kopya" class="q" data-t="kopyala"></button></div>
 <p id="durum" role="status"></p>
-<button id="pHome" class="q" data-t="kapak"></button></main>
+<button id="pHome" class="q" data-t="hikayeler"></button></main>
 
 <script src="qr.js"></script><script src="hikaye.js"></script>
 <script>
 {
-const SURUM='0.9.2',SITE='https://yldrmztrk.github.io/ya-sence/',KEY='sence-ust-kat-9';
+const SURUM='0.9.5',SITE='https://yldrmztrk.github.io/ya-sence/',KEY='sence-ust-kat-9';
 const EKI=['','1’ini','2’sini','3’ünü'];
 const T={
-tr:{k1:'Gece üç. Telefonun çalıyor.',k2:'Arayan sensin.',kader:'Kader senin ellerinde.',basla:'Başla',devamet:'Kaldığım yerden devam et',sonlarim:'Sonlarım',oner:'Arkadaşına öner',surum:'Sürüm '+SURUM,geri:'Geri',devam:'Devam',kapak:'Kapak',yasence:'Ya Sence?',sonkare:'Son kareye dön',
+tr:{ozet1:'Gece üç. Telefonun çalıyor. Arayan sensin.',hikayeler:'Hikâyeler',yakinda:'Yakında',ad2:'Son Vapur',ozet2:'Üç yolcu bindi. Sen dört kişi sayıyorsun.',k1:'Gece üç. Telefonun çalıyor.',k2:'Arayan sensin.',kader:'Kader senin ellerinde.',basla:'Başla',devamet:'Kaldığım yerden devam et',sonlarim:'Sonlarım',oner:'Arkadaşına öner',surum:'Sürüm '+SURUM,geri:'Geri',devam:'Devam',kapak:'Kapak',yasence:'Ya Sence?',sonkare:'Son kareye dön',
 bitti:'Hikâyen böyle bitti:',belki:'Belki de kader senin ellerindeydi.',aklinda:'Aklında kalsın',tekrar:'Hikâyeyi tekrar başlat',sonkarar:'Son karara dön',sfa:'İşletmenize özel iPhone uygulamaları',tani:'Bizi tanı',
 kutuK:'Kutu kapalı. 4 evreni de görünce açılır',kutuA:'Kutuyu aç',kutu1:'Kutuyu açtın',kutu2:'Açana kadar kedi hem ölüydü hem diri. Sen de hem kapıyı açtın hem açmadın.',kutu3:'Dördü de oldu. Hiçbiri öbüründen daha gerçek değil.',kutu4:'Dört evrende de değişmeyen tek gece',kutu5:'Geleceği sen seçtin. Bir yıl öncesini kimse seçemedi.',getiren:x=>`Seni buraya getiren son karar: “${x}”`,
 yolda:'Yeni hikâyeler yolda.',bos:'Henüz bir son bulmadın. Hikâyeyi bitirince burada birikecek.',yedek:'Yedek linkini kopyala',yedekacik:'Kayıtların yalnız bu telefonda durur. Yedek linkini kendine gönder. Kayıtların silinirse ya da telefonun değişirse o linki açman yeter.',yedekok:'Yedek linki kopyalandı.',
 sil:'Kayıtlarımı sil',eminmi:'Emin misin? Silmek için bir daha dokun',rumuz:'Rumuzun ya da adın (istersen boş bırak)',rph:'Rumuz',payacik:'Arkadaşın önce kendi oynar. Bitirince ikinizin sonucu yan yana çıkar. Sonunu ona önceden söylemeyiz.',gonder:'Gönder',kopyala:'Mesajı kopyala',kopyaok:'Mesaj kopyalandı.',kopyayok:'Kopyalanamadı.',
 karar:n=>`${n}. karar`,son1:'✓ Geçen sefer bunu seçtin',son2:'✓ Bunu daha önce seçtin',yokk:'Henüz bulunmadı',goster:'Kararlarını göster',ark:'Arkadaşın',
 cagri:a=>`${a} bu hikâyeyi bitirdi. Önce sen oyna, sonra karşılaştıralım.`,
-sayi:n=>n===4?'4 evrenin hepsini gördün.':n?`4 evrenden ${EKI[n]} gördün.`:'4 evren seni bekliyor.',obur:' Öbürlerinde ne oldu?',
-mesaj:n=>n===4?'“Üst Kat”ta 4 evreni de gördüm. Ya sence?':n?`“Üst Kat”ta 4 evrenden ${EKI[n]} gördüm. Ya sence?`:'Gece üçte telefonun çalıyor, arayan sensin. Açar mısın? Ya sence?',
+sayi:n=>n===4?'4 evrenin hepsini gördün.':n?`4 evrenden ${EKI[n]} gördün.`:'4 farklı son seni bekliyor.',obur:' Öbürlerinde ne oldu?',
+mesaj:n=>n===4?'“Üst Kat”ta 4 evreni de gördüm. Ya sence?':n?`“Üst Kat”ta 4 evrenden ${EKI[n]} gördüm. Ya sence?`:'Bu hikâyede kararları sen veriyorsun, sonunu da sen. Ya sence?',
 senve:a=>`Sen ve ${a}`,sen:'Sen',ayni:'Bütün kararlarda aynı yolu seçtiniz. İkiniz bir olmayasınız?',ayri:(n,x,a,y)=>`Yollarınız ${n}. kararda ayrıldı. Sen “${x}” dedin, ${a} “${y}” dedi.`,
 kalt:'Yağmurlu gece. Karanlık apartmanda tek pencere yanıyor, elindeki telefonda Ben arıyor yazıyor.'},
-en:{k1:'Three in the morning. Your phone rings.',k2:'The caller is you.',kader:'Fate is in your hands.',basla:'Start',devamet:'Continue where I left off',sonlarim:'My endings',oner:'Tell a friend',surum:'Version '+SURUM,geri:'Back',devam:'Next',kapak:'Cover',yasence:'Your call?',sonkare:'Back to the last panel',
+en:{ozet1:'Three a.m. Your phone rings. The caller is you.',hikayeler:'Stories',yakinda:'Coming soon',ad2:'The Last Ferry',ozet2:'Three passengers boarded. You count four.',k1:'Three in the morning. Your phone rings.',k2:'The caller is you.',kader:'Fate is in your hands.',basla:'Start',devamet:'Continue where I left off',sonlarim:'My endings',oner:'Tell a friend',surum:'Version '+SURUM,geri:'Back',devam:'Next',kapak:'Cover',yasence:'Your call?',sonkare:'Back to the last panel',
 bitti:'This is how your story ended:',belki:'Maybe fate was in your hands.',aklinda:'Keep this in mind',tekrar:'Start the story again',sonkarar:'Back to the last choice',sfa:'Custom iPhone apps for your business',tani:'Meet us',
 kutuK:'The box is closed. See all 4 universes to open it',kutuA:'Open the box',kutu1:'You opened the box',kutu2:'Until you did, the cat was both dead and alive. You had both opened the door and left it shut.',kutu3:'All four happened. None is more real than the others.',kutu4:'The one night that never changes',kutu5:'You chose the future. No one got to choose what happened a year ago.',getiren:x=>`The last choice that brought you here: “${x}”`,
 yolda:'New stories are on the way.',bos:'You haven’t found an ending yet. Finish the story and it will show up here.',yedek:'Copy my backup link',yedekacik:'Your endings are stored only on this phone. Send the backup link to yourself. If they are ever lost, or you change phones, just open that link.',yedekok:'Backup link copied.',
 sil:'Delete my endings',eminmi:'Are you sure? Tap again to delete',rumuz:'Your name or nickname (optional)',rph:'Nickname',payacik:'Your friend plays first. When they finish, your results appear side by side. We won’t give away your ending.',gonder:'Send',kopyala:'Copy message',kopyaok:'Message copied.',kopyayok:'Couldn’t copy.',
 karar:n=>`Choice ${n}`,son1:'✓ You chose this last time',son2:'✓ You’ve chosen this before',yokk:'Not found yet',goster:'Show my choices',ark:'Your friend',
 cagri:a=>`${a} has finished this story. Play it yourself first, then we’ll compare.`,
-sayi:n=>n===4?'You’ve seen all 4 universes.':n?`You’ve seen ${n} of 4 universes.`:'4 universes are waiting for you.',obur:' What happened in the others?',
-mesaj:n=>n===4?'I’ve seen all 4 universes in “The Top Floor”. Your call?':n?`I’ve seen ${n} of 4 universes in “The Top Floor”. Your call?`:'Three in the morning. Your phone rings. The caller is you. Do you answer?',
+sayi:n=>n===4?'You’ve seen all 4 universes.':n?`You’ve seen ${n} of 4 universes.`:'4 different endings are waiting for you.',obur:' What happened in the others?',
+mesaj:n=>n===4?'I’ve seen all 4 universes in “The Top Floor”. Your call?':n?`I’ve seen ${n} of 4 universes in “The Top Floor”. Your call?`:'In this story you make every choice, and the ending is up to you. Your call?',
 senve:a=>`You and ${a}`,sen:'You',ayni:'You made the same choice every single time. Are you two the same person?',ayri:(n,x,a,y)=>`Your paths split at choice ${n}. You said “${x}”, ${a} said “${y}”.`,
 kalt:'A rainy night. One window is lit in a dark building. The phone in your hand is ringing, and the caller is you.'}};
-const $=i=>document.getElementById(i),AG=HIKAYE.tr.sahne,EK=['cover','read','ask','end','ars','pay','kutu'];
+const $=i=>document.getElementById(i),AG=HIKAYE.tr.sahne,EK=['ana','cover','read','ask','end','ars','pay','kutu'];
 const ENDS=Object.keys(AG).filter(k=>AG[k].son);
-let st={v:'cover',yol:'',i:0,found:[],runs:[],nick:'',ark:null,sec:{},dil:/^tr/i.test(navigator.language||'tr')?'tr':'en'};
+let st={v:'ana',yol:'',i:0,found:[],runs:[],nick:'',ark:null,sec:{},dil:/^tr/i.test(navigator.language||'tr')?'tr':'en'};
 let t=T.tr,H=HIKAYE.tr,S=H.sahne;
 // yol: her karar bir hane (0 ya da 1). Yoldan sahneler yeniden bulunur.
 const gez=y=>{const r=[BAS];for(const c of y){const o=AG[r.at(-1)].s?.[c];if(!o)return null;r.push(o[1])}return r};
@@ -186,11 +204,11 @@ const secTop=o=>{const e={},ek=(k,j)=>{if(AG[k]?.s?.[j]){const x=e[k]||(e[k]={h:
   for(const r of [...(o.runs||[])].reverse()){const g=gez(r.y);[...r.y].forEach((c,i)=>ek(g[i],+c))}
   for(const k in o.sec||{}){for(const j of [].concat(o.sec[k]?.h||[]))ek(k,+j);ek(k,+o.sec[k]?.s)}return e};
 const duzelt=o=>{if(!o||typeof o!=='object')return;
-  const y=typeof o.yol==='string'&&/^[01]*$/.test(o.yol)&&gez(o.yol)?o.yol:'',s=gez(y).at(-1),d={v:EK.includes(o.v)?o.v:'cover',yol:y,i:AG[s].k[o.i]?o.i:0,
+  const y=typeof o.yol==='string'&&/^[01]*$/.test(o.yol)&&gez(o.yol)?o.yol:'',s=gez(y).at(-1),d={v:EK.includes(o.v)?o.v:'ana',yol:y,i:AG[s].k[o.i]?o.i:0,
   found:(Array.isArray(o.found)?o.found:[]).filter(e=>ENDS.includes(e)),runs:(Array.isArray(o.runs)?o.runs:[]).filter(r=>r&&tam(r.y)).slice(0,60),nick:String(o.nick||'').slice(0,20),
   sec:o.sec&&typeof o.sec==='object'?o.sec:{},ark:o.ark&&tam(o.ark.y)?{ad:String(o.ark.ad||'').slice(0,20),y:o.ark.y}:null,dil:T[o.dil]?o.dil:st.dil};
   d.sec=secTop(d);return d};
-try{const o=duzelt(JSON.parse(localStorage.getItem(KEY)));if(o)st={...o,v:'cover'}}catch{}
+try{const o=duzelt(JSON.parse(localStorage.getItem(KEY)));if(o)st={...o,v:'ana'}}catch{}
 // linkler: #a-<rumuz>-<yol> arkadaş, #y-<rumuz>-<yol>.<yol>... yedek
 const hex=s=>[...new TextEncoder().encode(s)].map(b=>b.toString(16).padStart(2,'0')).join('');
 const unhex=h=>{try{return new TextDecoder().decode(Uint8Array.from(h.match(/../g)||[],x=>parseInt(x,16)))}catch{return''}};
@@ -205,7 +223,7 @@ const qr=(e,x)=>{const q=qrcode(0,'M');q.addData(x);q.make();e.innerHTML=q.creat
 const on=s=>{if(s){const g=new Image;g.src=s}};
 let yazilan='';
 function dilYaz(){t=T[st.dil];H=HIKAYE[st.dil];S=H.sahne;if(yazilan===st.dil)return;yazilan=st.dil;
-  document.documentElement.lang=st.dil;document.title='Ya Sence? '+H.ad;
+  document.documentElement.lang=st.dil;document.title='Ya Sence?';
   for(const e of document.querySelectorAll('[data-t]'))e.textContent=t[e.dataset.t];
   for(const e of document.querySelectorAll('[data-ad]'))e.textContent=H.ad;
   $('kpic').src=resim(0);$('kpic').alt=t.kalt;$('nick').placeholder=t.rph;$('wipe').textContent=t.sil;delete $('wipe').dataset.e;
@@ -257,7 +275,7 @@ const pick=j=>{const k=cur(),m=st.sec[k]||{h:[]};st.sec={...st.sec,[k]:{h:[...ne
 $('dtr').onclick=()=>go({dil:'tr'});$('den').onclick=()=>go({dil:'en'});
 $('go').onclick=$('again').onclick=start;$('cont').onclick=()=>go({v:AG[cur()].son&&st.i===4?'end':'read'});
 $('next').onclick=$('sahne').onclick=$('yazi').onclick=next;$('back').onclick=$('askback').onclick=back;
-for(const i of['home','ehome','aHome','pHome','gHome'])$(i).onclick=v('cover');
+for(const i of['home','ehome','gHome','h1'])$(i).onclick=v('cover');for(const i of['aHome','pHome','toAna'])$(i).onclick=v('ana');
 $('toArs').onclick=$('eArs').onclick=$('gBack').onclick=v('ars');$('toPay').onclick=$('ePay').onclick=v('pay');$('kutuB').onclick=v('kutu');
 $('o0').onclick=()=>pick(0);$('o1').onclick=()=>pick(1);
 $('redo').onclick=()=>go({v:'ask',yol:st.yol.slice(0,-1),i:4});
