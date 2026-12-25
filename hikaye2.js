@@ -16,9 +16,9 @@ const HIKAYE2={
   },
   "evren": {
    "A": "Bu evrende paltonu verdin. O indi. Sen kaldın.",
-   "B": "Bu evrende pazarlık ettin. Çaycı vapurda kaldı. Bir anne hâlâ bekliyor.",
-   "C": "Bu evrende paltoyu denize attın. Sır gitti sandın. Palto döndü.",
-   "D": "Bu evrende bir kapıyı açtın. Üç yıllık yolculuk bitti."
+   "B": "Bu evrende pazarlık ettin. Çaycı vapurda kaldı. Bir anne, oğlunun indiğini hiç bilmeyecek.",
+   "C": "Bu evrende paltoyu denize attın. Sır gitti sandın. Palto döndü. Seneye sen de döneceksin.",
+   "D": "Bu evrende bir kapıyı açtın. Üç yıllık yolculuk bitti. Anne de oğlu da artık beklemiyor."
   },
   "gercek": [
    "Üç yıl önce, yılın son gecesi. Son vapurda radyo büyük ikramiyenin numarasını okudu. Bilet Tarık’taydı.",
@@ -860,7 +860,7 @@ const HIKAYE2={
       [
        83,
        "22.52",
-       "Bir yıl sonra. Sis. Turnike üçü gösteriyor.\nArka güvertedesin, üstünde yalnız gömleğin var.\nCamdan bir yolcu bakıyor. Parmaklarıyla sayıyor.\nDörtte duruyor."
+       "Bir yıl sonra. Sis. Turnike üçü gösteriyor.\nArka güvertedesin, üstünde yalnız gömleğin var.\nCamdan bir yolcu bakıyor. Parmaklarıyla sayıyor.\nDörtte duruyor. Dördüncü sensin."
       ]
      ]
     ],
@@ -888,14 +888,14 @@ const HIKAYE2={
       [
        86,
        "00.00",
-       "Vapur yanaşıyor. Bilet kesiliyor. Bir, iki, üç.\nDördüncü de gösteriyor biletini. Üç yıllık.\nÇaycı ceplerini arıyor. Hiç bilet almamış."
+       "Vapur yanaşıyor. Bilet kesiliyor. Bir, iki, üç.\nDördüncü de gösteriyor biletini. Üç yıllık.\nÇaycı ceplerini arıyor. Hiç bilet almamış.\nBileti olmayan vapurda kalır."
       ]
      ],
      [
       [
        87,
        "00.04",
-       "İskelede arkana dönüyorsun. Vapur sise giriyor.\nBir ses kalıyor. Tın. Tın.\n[2=0]Fikret ağzını açıyor, kapatıyor. Yine sustu.\n[2=1]Fikret boş avucuna bakıyor. Yine sustu.\nSen de susuyorsun."
+       "İskelede arkana dönüyorsun. Vapur çaycıyla birlikte sise giriyor. Tın. Tın.\n“Anne,” diyor genç, yaşlı kadına. Kadının cihazı kapalı. Duymuyor.\n[2=0]Fikret ağzını açıyor, kapatıyor. Yine sustu.\n[2=1]Fikret boş avucuna bakıyor. Yine sustu.\nSen de susuyorsun."
       ]
      ],
      [
@@ -944,7 +944,7 @@ const HIKAYE2={
       [
        93,
        "00.40",
-       "Evine giriyorsun. Işığı yakıyorsun.\nPalto askıda. Altında su birikmiş.\nCebinde bir bilet var. Tarihi gelecek yılın.\n31 Aralık. Son sefer."
+       "Evine giriyorsun. Işığı yakıyorsun.\nPalto askıda. Altında su birikmiş.\nCebinde bir bilet var. Tarihi gelecek yılın.\n31 Aralık. Son sefer. Seneye yine bineceksin."
       ]
      ]
     ],
@@ -986,7 +986,7 @@ const HIKAYE2={
       [
        98,
        "00.10",
-       "Ana oğul kol kola siste yürüyor. Islak yerde tek kişilik ayak izi var.\nVapurun penceresinde yaşlı bir kadın uyuyor. Örgüsü dizinden düşmüş.\n[3=0]Yanındaki boş yer ıslak.\n[3=1]Camın buğusunda iki el izi yan yana.\nSayaç yine üçü gösteriyor."
+       "Ana oğul kol kola siste yürüyor. Islak yerde tek kişilik ayak izi var. Seninki.\nDönüp vapura bakıyorsun. Mualla Hanım hâlâ pencerenin yanında. Örgüsü dizinden düşmüş.\n[3=0]Yanındaki boş yer ıslak.\n[3=1]Camın buğusunda iki el izi yan yana.\nBir daha uyanmayacak. Ama artık beklemiyor."
       ]
      ]
     ],
@@ -1010,9 +1010,9 @@ const HIKAYE2={
   },
   "evren": {
    "A": "In this universe you gave away your coat. He got off. You stayed.",
-   "B": "In this universe you made a deal. The tea man stayed on the ferry. A mother is still waiting.",
-   "C": "In this universe you threw the coat into the sea. You thought the secret was gone. The coat came back.",
-   "D": "In this universe you opened a door. A three-year journey came to an end."
+   "B": "In this universe you made a deal. The tea man stayed on the ferry. A mother will never know that her son got off.",
+   "C": "In this universe you threw the coat into the sea. You thought the secret was gone. The coat came back. Next year, so will you.",
+   "D": "In this universe you opened a door. A three-year journey came to an end. Mother and son are no longer waiting."
   },
   "gercek": [
    "Three years ago, the last night of the year. On the last ferry, the radio read out the jackpot number. Tarık had the ticket.",
@@ -1854,7 +1854,7 @@ const HIKAYE2={
       [
        83,
        "22:52",
-       "A year later. Fog. The turnstile says three.\nYou’re on the aft deck, in nothing but your shirt.\nA passenger looks out through the glass, counting on their fingers.\nThey stop at four."
+       "A year later. Fog. The turnstile says three.\nYou’re on the aft deck, in nothing but your shirt.\nA passenger looks out through the glass, counting on their fingers.\nThey stop at four. The fourth is you."
       ]
      ]
     ],
@@ -1882,14 +1882,14 @@ const HIKAYE2={
       [
        86,
        "00:00",
-       "The ferry docks. Tickets are torn. One, two, three.\nThe fourth passenger shows his, too. It’s three years old.\nThe tea man searches his pockets. He never bought a ticket."
+       "The ferry docks. Tickets are torn. One, two, three.\nThe fourth passenger shows his, too. It’s three years old.\nThe tea man searches his pockets. He never bought a ticket.\nAnyone without a ticket stays on the ferry."
       ]
      ],
      [
       [
        87,
        "00:04",
-       "On the pier you look back. The ferry slips into the fog.\nOne sound is left. Clink. Clink.\n[2=0]Fikret opens his mouth and closes it. Silent again.\n[2=1]Fikret looks at his empty palm. Silent again.\nYou are silent, too."
+       "On the pier you look back. The ferry slips into the fog, and the tea man with it. Clink. Clink.\n“Mom,” the young man says to the old woman. Her hearing aid is off. She doesn’t hear.\n[2=0]Fikret opens his mouth and closes it. Silent again.\n[2=1]Fikret looks at his empty palm. Silent again.\nYou are silent, too."
       ]
      ],
      [
@@ -1938,7 +1938,7 @@ const HIKAYE2={
       [
        93,
        "00:40",
-       "You get home. You turn on the light.\nThe coat is on its hook. There’s a pool of water under it.\nThere’s a ticket in the pocket. It’s for next year.\nDecember 31. Last ferry."
+       "You get home. You turn on the light.\nThe coat is on its hook. There’s a pool of water under it.\nThere’s a ticket in the pocket. It’s for next year.\nDecember 31. Last ferry. Next year you’ll be on it again."
       ]
      ]
     ],
@@ -1980,7 +1980,7 @@ const HIKAYE2={
       [
        98,
        "00:10",
-       "Mother and son walk arm in arm into the fog. On the wet ground there’s only one set of footprints.\nIn the ferry window an old woman is asleep. Her knitting has slipped from her lap.\n[3=0]The empty seat beside her is wet.\n[3=1]Two handprints, side by side, in the mist on the glass.\nThe counter still says three."
+       "Mother and son walk arm in arm into the fog. On the wet ground there’s only one set of footprints. Yours.\nYou look back at the ferry. Mrs. Mualla is still there by the window. Her knitting has slipped from her lap.\n[3=0]The empty seat beside her is wet.\n[3=1]Two handprints, side by side, in the mist on the glass.\nShe won’t wake up again. But she isn’t waiting anymore."
       ]
      ]
     ],

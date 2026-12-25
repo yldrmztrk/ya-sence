@@ -105,7 +105,7 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 <style>
 #end{position:relative}#eson{position:absolute;inset:0 0 auto;width:100%;aspect-ratio:4/5;object-fit:cover;opacity:.62;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}
 #end>*:not(#eson){position:relative}
-.bitti{display:grid;gap:8px;padding-top:min(62vw,370px);text-shadow:0 2px 10px #000,0 0 3px #000}.belki{font-size:24px}
+.bitti{display:grid;gap:8px;padding-top:min(62vw,370px);text-shadow:0 2px 10px #000,0 0 3px #000}.belki{font-size:24px}#eoz{font-size:20px;font-weight:600;max-width:40ch}
 .aklinda{padding:14px 16px}.aklinda b{display:block;color:var(--lit)}
 .ends{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .ends div{background:var(--deep);border-radius:5px;padding:14px;min-height:104px;display:flex;align-items:center;color:var(--soft)}
@@ -115,7 +115,7 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 .sfa img{width:72px}.sfa .t{font-size:25px}.sfa .qr{grid-column:1/-1;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.sfa .qr>.btn{flex:1 1 170px;background:#6b3f12;color:#fff}
 .qr svg{display:block;width:132px;height:132px;background:#fff;border-radius:4px}
 </style>
-<img id="eson" alt=""><div class="bitti"><p data-t="bitti"></p><h1 id="ename"></h1><p class="t belki" data-t="belki"></p></div>
+<img id="eson" alt=""><div class="bitti"><p data-t="bitti"></p><h1 id="ename"></h1><p id="eoz"></p><p class="t belki" data-t="belki"></p></div>
 <p class="kutu aklinda"><b data-t="aklinda"></b><span id="ipucu"></span></p>
 <div class="kutu kars" id="kars" hidden></div>
 <p id="cnt"></p><div class="ends" id="ends"></div>
@@ -160,7 +160,7 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 <script src="qr.js"></script><script src="hikaye.js"></script><script src="hikaye2.js"></script>
 <script>
 {
-const SURUM='0.9.8',SITE='https://yldrmztrk.github.io/ya-sence/';
+const SURUM='0.9.9',SITE='https://yldrmztrk.github.io/ya-sence/';
 // Her hikâyenin kaydı ayrı anahtarda durur. Üst Kat'ın anahtarı değişmedi, eski kayıtlar açılır. on: arkadaş linkinin başı.
 const HK={ust:{key:'sence-ust-kat-9',m:HIKAYE,en:EN_RESIM,yer:'',on:'a'},vapur:{key:'sence-son-vapur',m:HIKAYE2,en:EN_RESIM2,yer:'v/',on:'b'}},HS=Object.keys(HK),ORTAK='sence-ortak';
 const EKI=['','1’ini','2’sini','3’ünü'];
@@ -263,7 +263,7 @@ function draw(){
   if(st.v==='ask'){$('kac').textContent=t.karar(st.yol.length+1);$('askbg').src=res(k,4);const m=st.sec[k];
     c.s.forEach((o,j)=>{const b=$('o'+j);b.replaceChildren(el('span',o[0]));if(m?.h.includes(j))b.append(el('small',m.s===j?t.son1:t.son2))})}
   if(st.v==='end'){
-    $('ename').textContent=c.ad;$('eson').src=sonRes(k);$('ipucu').textContent=H.ipucu[k];$('cnt').textContent=t.sayi(n)+(n<4?t.obur:'');
+    $('ename').textContent=c.ad;$('eoz').textContent=H.evren[k];$('eson').src=sonRes(k);$('ipucu').textContent=H.ipucu[k];$('cnt').textContent=t.sayi(n)+(n<4?t.obur:'');
     $('kutuB').textContent=n===4?t.kutuA:t.kutuK;$('kutuB').disabled=n<4;$('kutuB').className=n===4?'':'q';
     $('ends').replaceChildren(...ENDS.map(e=>{if(!st.found.includes(e))return el('div',t.yokk);const d=el('div',S[e].ad,'f');d.style.backgroundImage=`linear-gradient(#0000 20%,#000c),url(${sonRes(e)})`;return d}));
     const a=st.ark;$('kars').hidden=!a;
