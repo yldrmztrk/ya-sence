@@ -95,11 +95,12 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 <style>
 #ask{min-height:100%;position:relative;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:24px 18px}
 #askbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}#ask>*:not(#askbg){position:relative}
+#kisa{font-size:20px;line-height:1.4;font-weight:600;color:var(--ink);text-wrap:pretty}#kisa b{color:var(--lit)}
 #ask h1{font-size:clamp(60px,18vw,110px);color:var(--lit)}
 #ask .o{min-height:86px;font-size:24px;text-align:left;padding:18px 20px;background:#0a1c1fee;color:var(--ink);border:2px solid var(--cer);box-shadow:0 0 0 3px #030606,0 10px 26px #000a}
 #ask .o span,#ask .o small{display:block}#ask .o small{margin-top:6px;font-size:17px;font-weight:600;color:var(--lit)}
 </style>
-<img id="askbg" alt=""><p id="kac"></p><h1 data-t="yasence"></h1>
+<img id="askbg" alt=""><p id="kac"></p><p id="kisa"></p><h1 data-t="yasence"></h1>
 <button class="o" id="o0"></button><button class="o" id="o1"></button><button id="askback" class="q" data-t="sonkare"></button></main>
 
 <main id="end" class="sayfa" hidden>
@@ -201,12 +202,12 @@ body.menulu :is(#ana,#cover,#end,#kutu,#ars,#ayar,#pay,#hak){padding-bottom:calc
 <script src="qr.js"></script><script src="hikaye.js"></script><script src="hikaye2.js"></script><script src="ses.js"></script>
 <script>
 {
-const SURUM='0.9.14',SITE='https://yldrmztrk.github.io/ya-sence/';
+const SURUM='0.9.15',SITE='https://yldrmztrk.github.io/ya-sence/';
 // Her hikâyenin kaydı ayrı anahtarda durur. Üst Kat'ın anahtarı değişmedi, eski kayıtlar açılır. pay: sonucunu bilerek paylaşanın linki. on: 0.9.13 ve öncesinin linki, artık yalnız hikâyeyi açar, sonucu göstermez.
 const HK={ust:{key:'sence-ust-kat-9',m:HIKAYE,en:EN_RESIM,yer:'',on:'a',pay:'p'},vapur:{key:'sence-son-vapur',m:HIKAYE2,en:EN_RESIM2,yer:'v/',on:'b',pay:'r'}},HS=Object.keys(HK),ORTAK='sence-ortak';
 const EKI=['','1’ini','2’sini','3’ünü'];
 const T={
-tr:{ozet1:'Gece üç. Telefonun çalıyor. Arayan sensin.',hikayeler:'Hikâyeler',kOku:'Oku',kDinle:'Dinle',kIzle:'İzle',sesDur:'Sesi durdur',sesCal:'Sesi başlat',ozet2:'Üç yolcu bindi. Sen dört kişi sayıyorsun.',kader:'Kader senin ellerinde.',basla:'Başla',devamet:'Kaldığım yerden devam et',sonlarim:'Sonlarım',ayarlar:'Ayarlar',neoldu:'Ne oldu?',hak:'Hakkımızda',hak1:'Ya Sence? okuyanın kararlarıyla değişen, resimli gerilim hikâyeleridir. Kahraman sensin, her şeyi kendi gözünden görürsün.',hak2:'Tek bir gerçek son yok. Her karar seni başka bir evrene götürür.',dil:'Dil',dilad:'Türkçe',merhaba:a=>`Merhaba, ${a}`,adinne:'Merhaba, adın ne?',oner:'Arkadaşına öner',surum:'Sürüm '+SURUM,geri:'Geri',devam:'Devam',kapak:'Kapak',yasence:'Ya Sence?',sonkare:'Son kareye dön',
+tr:{ozet1:'Gece üç. Telefonun çalıyor. Arayan sensin.',hikayeler:'Hikâyeler',kOku:'Oku',kDinle:'Dinle',kIzle:'İzle',sesDur:'Sesi durdur',sesCal:'Sesi başlat',ozet2:'Üç yolcu bindi. Sen dört kişi sayıyorsun.',kader:'Kader senin ellerinde.',basla:'Başla',devamet:'Kaldığım yerden devam et',sonlarim:'Sonlarım',ayarlar:'Ayarlar',neoldu:'Ne oldu?',hak:'Hakkımızda',hak1:'Ya Sence? okuyanın kararlarıyla değişen, resimli gerilim hikâyeleridir. Kahraman sensin, her şeyi kendi gözünden görürsün.',hak2:'Tek bir gerçek son yok. Her karar seni başka bir evrene götürür.',dil:'Dil',dilad:'Türkçe',merhaba:a=>`Merhaba, ${a}`,adinne:'Merhaba, adın ne?',oner:'Arkadaşına öner',surum:'Sürüm '+SURUM,geri:'Geri',devam:'Devam',kapak:'Kapak',kisa:'Şu ana kadar:',yasence:'Ya Sence?',sonkare:'Son kareye dön',
 bitti:'Hikâyen böyle bitti:',belki:'Belki de kader senin ellerindeydi.',aklinda:'Aklında kalsın:',tekrar:'Hikâyeyi tekrar başlat',sonkarar:'Son karara dön',sfa:'İşletmenize özel iPhone uygulamaları',tani:'Bizi tanı',
 kutuK:'Kutu kapalı. 4 evreni de görünce açılır',kutuA:'Kutuyu aç',kutu1:'Kutuyu açtın',kutu3:'Dördü de oldu. Hiçbiri öbüründen daha gerçek değil.',kutu4:'Dört evrende de değişmeyen tek gece',getiren:x=>`Seni buraya getiren son karar: “${x}”`,
 yolda:'Yeni hikâyeler yolda.',bos:'Henüz bir son bulmadın. Hikâyeyi bitirince burada birikecek.',yedek:'Yedek linkini kopyala',yedekacik:'Kayıtların yalnız bu telefonda durur. Yedek linkini kendine gönder. Kayıtların silinirse ya da telefonun değişirse o linki açman yeter.',yedekok:'Yedek linki kopyalandı.',
@@ -218,7 +219,7 @@ mesaj:(n,h)=>n===4?`“${h==='ust'?'Üst Kat”ta':'Son Vapur”da'} 4 evreni de
 senve:a=>`Sen ve ${a}`,sen:'Sen',ayni:'Bütün kararlarda aynı yolu seçtiniz. İkiniz bir olmayasınız?',ayri:(n,x,a,y)=>`Yollarınız ${n}. kararda ayrıldı. Sen “${x}” dedin, ${a} “${y}” dedi.`,
 h:{ust:{k1:'Gece üç. Telefonun çalıyor.',k2:'Arayan sensin.',kutu2:'Açana kadar kedi hem ölüydü hem diri. Sen de hem kapıyı açtın hem açmadın.',kutu5:'Geleceği sen seçtin. Bir yıl öncesini kimse seçemedi.',kalt:'Yağmurlu gece. Karanlık apartmanda tek pencere yanıyor, elindeki telefonda Ben arıyor yazıyor.'},
 vapur:{k1:'Yılın son vapuru. Üç yolcu bindi.',k2:'Sen dört kişi sayıyorsun.',kutu2:'Açana kadar kedi hem ölüydü hem diri. Sen de hem iskeleye indin hem vapurda kaldın.',kutu5:'Bu geceyi sen seçtin. Üç yıl öncesini kimse seçemedi.',kalt:'Sisli gece. Pencereleri ışıklı eski bir vapur, arka güvertesinde tek başına bir karaltı.'}}},
-en:{ozet1:'Three a.m. Your phone rings. The caller is you.',hikayeler:'Stories',kOku:'Read',kDinle:'Listen',kIzle:'Watch',sesDur:'Pause sound',sesCal:'Play sound',ozet2:'Three passengers boarded. You count four.',kader:'Fate is in your hands.',basla:'Start',devamet:'Continue where I left off',sonlarim:'My endings',ayarlar:'Settings',neoldu:'What happened?',hak:'About us',hak1:'Ya Sence? is a collection of illustrated thrillers that change with your choices. You are the main character and see everything through your own eyes.',hak2:'There is no single true ending. Every choice takes you to another universe.',dil:'Language',dilad:'English',merhaba:a=>`Hello, ${a}`,adinne:'Hello, your name?',oner:'Tell a friend',surum:'Version '+SURUM,geri:'Back',devam:'Next',kapak:'Cover',yasence:'Your call?',sonkare:'Back to the last panel',
+en:{ozet1:'Three a.m. Your phone rings. The caller is you.',hikayeler:'Stories',kOku:'Read',kDinle:'Listen',kIzle:'Watch',sesDur:'Pause sound',sesCal:'Play sound',ozet2:'Three passengers boarded. You count four.',kader:'Fate is in your hands.',basla:'Start',devamet:'Continue where I left off',sonlarim:'My endings',ayarlar:'Settings',neoldu:'What happened?',hak:'About us',hak1:'Ya Sence? is a collection of illustrated thrillers that change with your choices. You are the main character and see everything through your own eyes.',hak2:'There is no single true ending. Every choice takes you to another universe.',dil:'Language',dilad:'English',merhaba:a=>`Hello, ${a}`,adinne:'Hello, your name?',oner:'Tell a friend',surum:'Version '+SURUM,geri:'Back',devam:'Next',kapak:'Cover',kisa:'So far:',yasence:'Your call?',sonkare:'Back to the last panel',
 bitti:'This is how your story ended:',belki:'Maybe fate was in your hands.',aklinda:'Keep this in mind:',tekrar:'Start the story again',sonkarar:'Back to the last choice',sfa:'Custom iPhone apps for your business',tani:'Meet us',
 kutuK:'The box is closed. See all 4 universes to open it',kutuA:'Open the box',kutu1:'You opened the box',kutu3:'All four happened. None is more real than the others.',kutu4:'The one night that never changes',getiren:x=>`The last choice that brought you here: “${x}”`,
 yolda:'New stories are on the way.',bos:'You haven’t found an ending yet. Finish the story and it will show up here.',yedek:'Copy my backup link',yedekacik:'Your endings are stored only on this phone. Send the backup link to yourself. If they are ever lost, or you change phones, just open that link.',yedekok:'Backup link copied.',
@@ -292,7 +293,7 @@ const sus=()=>{tur++;clearTimeout(zaman);surdur=null;ses.onended=ses.onerror=nul
 function cal(k,c){
   const ne=['read','ask','end'].includes(st.v)&&kip()!=='oku'?[st.v,st.h,st.yol,st.i,st.dil,st.kip].join():'';
   if(!ne){calinan='';sesUI();return sus()}if(ne===calinan)return;calinan=ne;sus();duruyor=false;sesUI();
-  const L=st.v==='read'?satir(kare(k,st.i)[2],st.yol):st.v==='ask'?[t.yasence,...c.s.map(o=>o[0])]:H.ozet[k],P=st.v==='read'?[...$('yazi').children]:[],b=tur,izle=st.v==='read'&&kip()==='izle';let i=0;
+  const L=st.v==='read'?satir(kare(k,st.i)[2],st.yol):st.v==='ask'?[...(H.kisa[k]?[H.kisa[k]]:[]),t.yasence,...c.s.map(o=>o[0])]:H.ozet[k],P=st.v==='read'?[...$('yazi').children]:[],b=tur,izle=st.v==='read'&&kip()==='izle';let i=0;
   const bekle=(ms,f)=>{const g=()=>{zaman=setTimeout(()=>{if(b===tur){surdur=null;f()}},ms)};surdur=g;g()};
   const adim=()=>{if(b!==tur)return;P.forEach((p,j)=>{if(izle)p.hidden=j!==Math.min(i,L.length-1);else p.classList.toggle('sus',i<L.length&&j!==i)});
     if(i>=L.length){if(izle)bekle(700,next);return}
@@ -329,7 +330,7 @@ function draw(){
     if(st.i<4)on(res(k,st.i+1));else c.s?.forEach((o,j)=>on(res(o[1],0,st.yol+j)));
   }
   cal(k,c);
-  if(st.v==='ask'){$('kac').textContent=t.karar(st.yol.length+1);$('askbg').src=res(k,4);const m=st.sec[k];
+  if(st.v==='ask'){$('kac').textContent=t.karar(st.yol.length+1);$('askbg').src=res(k,4);$('kisa').hidden=!H.kisa[k];$('kisa').replaceChildren(el('b',t.kisa+' '),H.kisa[k]||'');const m=st.sec[k];
     c.s.forEach((o,j)=>{const b=$('o'+j);b.replaceChildren(el('span',o[0]));if(m?.h.includes(j))b.append(el('small',m.s===j?t.son1:t.son2))})}
   if(st.v==='end'){
     $('ename').textContent=c.ad;$('eoz').replaceChildren(...H.ozet[k].map(x=>el('p',x)));$('eson').src=sonRes(k);$('ipucu').textContent=H.ipucu[k];$('cnt').textContent=t.sayi(n)+(n<4?t.obur:'');
