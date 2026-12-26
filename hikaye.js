@@ -179,7 +179,7 @@ const HIKAYE={
       [
        20,
        "03.51",
-       "Kırk dakikadır kapıdasın. Kolu içeriden sımsıkı tutuyor.\n{İçerideki}“Yedek anahtar yukarıda, mutfak çekmecesinde. Asansör seni bekliyor.”\nAsansörde altıncı katın düğmesi yanıyor. Bina beş katlı."
+       "Kırk dakikadır kapıyı açmaya çalışıyorsun. İçerideki, kolu bırakmıyor.\n{İçerideki}“Yedek anahtar yukarıda, mutfak çekmecesinde. Asansör seni bekliyor.”\nAsansörde altıncı katın düğmesi yanıyor. Bina beş katlı."
       ]
      ]
     ],
@@ -351,7 +351,7 @@ const HIKAYE={
       [
        56,
        "23.15",
-       "Halit Bey okuyor. Yüzünün rengi gidiyor.\n{Yönetici Halit Bey}“Eski kağıt bu, atarım.”\nBuruşturup kendi cebine koyuyor. Sonra bir an senin bileğine bakıyor."
+       "Halit Bey okuyor. Yüzünün rengi atıyor.\n{Yönetici Halit Bey}“Eski kağıt bu, atarım.”\nBuruşturup kendi cebine koyuyor. Sonra bir an senin bileğine bakıyor."
       ],
       [
        57,
@@ -363,7 +363,7 @@ const HIKAYE={
       [
        58,
        "23.18",
-       "Merdivenden çıkıyorsun. Aşağıdan onun adımları geliyor.\nBir ayağını sürüyor.\nTak, sürt. Tak, sürt."
+       "Merdivenden çıkıyorsun. Aşağıdan Halit Bey’in adımları geliyor.\nBir ayağını sürüyerek yürüyor. Onu sesinden tanırsın."
       ]
      ],
      [
@@ -377,7 +377,7 @@ const HIKAYE={
       [
        60,
        "23.21",
-       "Kapıya dokunuyorsun. Açık.\nDuvarlar saat dolu. Hepsi çalışıyor. Hepsi dördü gösteriyor. Hiçbiri ilerlemiyor."
+       "Kapıya dokunuyorsun. Açık.\nDuvarlar saat dolu. Hepsi tıkırdıyor ama hiçbiri ilerlemiyor. Hepsi dördü gösteriyor."
       ]
      ],
      [
@@ -432,7 +432,7 @@ const HIKAYE={
       [
        66,
        "23.34",
-       "Yerde ıslak ayak izleri. Kapıdan mutfağa, mutfaktan kapıya.\nSağ ayak hep sürünmüş."
+       "Yerde ıslak ayak izleri. Kapıdan mutfağa, mutfaktan kapıya.\nGelen kişi sağ ayağını sürümüş."
       ]
      ],
      [
@@ -461,19 +461,19 @@ const HIKAYE={
       [
        68,
        "23.42",
-       "{Sen}“Evime biri girmiş.”\n{Yönetici Halit Bey}“Olamaz. Bu binada her kapının anahtarı yalnız bende var.”\nNe söylediğini ikiniz de aynı anda fark ediyorsunuz."
+       "{Sen}“Evime biri girmiş.”\n{Yönetici Halit Bey}“Olamaz. Bu binada her kapının anahtarı yalnız bende var.”\nBunu duyunca ikiniz de susuyorsunuz. O zaman evine kim girdi?"
       ],
       [
        69,
        "23.42",
-       "Nefesini tutuyorsun.\nKilitte bir anahtar yavaşça dönüyor. Duruyor. Geri çekiliyor.\nTak, sürt. Tak, sürt. Gidiyor."
+       "Nefesini tutuyorsun.\nKilitte bir anahtar yavaşça dönüyor. Duruyor. Geri çekiliyor.\nBiri ayağını sürüyerek uzaklaşıyor."
       ]
      ],
      [
       [
        70,
        "23.50",
-       "Paspasta bir kağıt düşürmüş. Asansörün bakım tutanağı.\nTarih, Nihat Bey’in öldüğü gün. İmza yeri boş.\nAsansöre o gün kimse bakmamış."
+       "Paspasa bir kağıt düşürmüş. Asansörün bakım tutanağı.\nÜstündeki tarih, Nihat Bey’in öldüğü gün. İmza yeri boş.\nDemek o gün asansöre kimse bakmamış."
       ]
      ],
      [
@@ -516,7 +516,7 @@ const HIKAYE={
       [
        1,
        "03.00",
-       "{Polis}“Nar Apartmanı, dokuz numara mı? Az önce de siz aradınız.”\nKapatıyorsun. Uyuyakalıyorsun.\nGözünü açtığında oda karanlık. Neden uyandığını bilmiyorsun."
+       "Polisi arıyorsun.\n{Polis}“Nar Apartmanı, dokuz numara mı? Az önce de siz aradınız.”\nOysa sen aramadın. Kapatıyorsun, uyuyakalıyorsun.\nGözünü açtığında oda karanlık."
       ],
       [
        74,
@@ -583,7 +583,7 @@ const HIKAYE={
       [
        77,
        "03.07",
-       "Merdivende bir ışık. Tak, sürt. Tak, sürt.\nHalit Bey elinde fenerle katına çıkıyor.\n[3=0]{Yönetici Halit Bey}“Evime girdiler demiştin. Bakmaya geldim.”\n[3=1]{Yönetici Halit Bey}“Evde olduğunu biliyorum.”"
+       "Merdivende bir ışık beliriyor. Sürünen bir ayak sesi yaklaşıyor.\nHalit Bey elinde fenerle katına çıkıyor.\n[3=0]{Yönetici Halit Bey}“Evime girdiler demiştin. Bakmaya geldim.”\n[3=1]{Yönetici Halit Bey}“Evde olduğunu biliyorum.”"
       ]
      ],
      [
@@ -638,7 +638,7 @@ const HIKAYE={
       [
        83,
        "03.08",
-       "Delikten bakıyorsun. Bir ense. Merdivene dönmüş, dinliyor.\nKendi enseni ilk kez görüyorsun.\nAşağıdan bir ses yaklaşıyor: tak, sürt."
+       "Delikten bakıyorsun. Bir ense. Merdivene dönmüş, dinliyor.\nKendi enseni ilk kez görüyorsun.\nAşağıdan ayağını sürüyen biri yaklaşıyor."
       ]
      ],
      [
@@ -707,7 +707,7 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
+       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
       ]
      ],
      [
@@ -762,7 +762,7 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
+       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
       ]
      ],
      [
@@ -810,7 +810,7 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
+       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
       ]
      ],
      [
@@ -1203,7 +1203,7 @@ const HIKAYE={
       [
        20,
        "03:51",
-       "You’ve been at the door for forty minutes. He’s gripping the handle from inside.\n{Inside}“The spare key is upstairs, in the kitchen drawer. The elevator is waiting for you.”\nIn the elevator, the button for six is lit. The building has five floors."
+       "You’ve been trying to open the door for forty minutes. The one inside won’t let go of the handle.\n{Inside}“The spare key is upstairs, in the kitchen drawer. The elevator is waiting for you.”\nIn the elevator, the button for six is lit. The building has five floors."
       ]
      ]
     ],
@@ -1387,7 +1387,7 @@ const HIKAYE={
       [
        58,
        "23:18",
-       "You climb the stairs. His footsteps follow from below.\nHe drags one foot.\nStep, scrape. Step, scrape."
+       "You climb the stairs. Mr. Halit’s footsteps follow from below.\nHe drags one foot when he walks. You’d know the sound anywhere."
       ]
      ],
      [
@@ -1401,7 +1401,7 @@ const HIKAYE={
       [
        60,
        "23:21",
-       "You touch the door. It’s open.\nThe walls are covered in clocks. All of them are running. All of them say four. Not one of them moves on."
+       "You touch the door. It’s open.\nThe walls are covered in clocks. They are all ticking, but not one of them moves on. They all say four."
       ]
      ],
      [
@@ -1456,7 +1456,7 @@ const HIKAYE={
       [
        66,
        "23:34",
-       "Wet footprints on the floor. From the door to the kitchen, from the kitchen to the door.\nThe right foot always drags."
+       "Wet footprints on the floor. From the door to the kitchen, from the kitchen to the door.\nWhoever it was drags the right foot."
       ]
      ],
      [
@@ -1485,12 +1485,12 @@ const HIKAYE={
       [
        68,
        "23:42",
-       "{You}“Someone’s been in here.”\n{Mr. Halit, manager}“Impossible. I’m the only one with a key to every door in this building.”\nYou both realize what he just said. At the same moment."
+       "{You}“Someone’s been in here.”\n{Mr. Halit, manager}“Impossible. I’m the only one with a key to every door in this building.”\nYou both go quiet. Then who was in your home?"
       ],
       [
        69,
        "23:42",
-       "You hold your breath.\nA key turns slowly in the lock. Stops. Slides back out.\nStep, scrape. Step, scrape. He’s leaving."
+       "You hold your breath.\nA key turns slowly in the lock. Stops. Slides back out.\nSomeone walks away, dragging one foot."
       ]
      ],
      [
@@ -1540,7 +1540,7 @@ const HIKAYE={
       [
        1,
        "03:00",
-       "{Police}“Nar Building, number nine? You called us just a moment ago.”\nYou hang up. You drift off.\nWhen you open your eyes the room is dark. You don’t know what woke you."
+       "You call the police.\n{Police}“Nar Building, number nine? You called us just a moment ago.”\nBut you didn’t. You hang up and drift off.\nWhen you open your eyes, the room is dark."
       ],
       [
        74,
@@ -1607,7 +1607,7 @@ const HIKAYE={
       [
        77,
        "03:07",
-       "A light on the stairs. Step, scrape. Step, scrape.\nMr. Halit is coming up with his flashlight.\n[3=0]{Mr. Halit, manager}“You said someone broke in. I came to check.”\n[3=1]{Mr. Halit, manager}“I know you’re home.”"
+       "A light appears on the stairs. A dragging footstep comes closer.\nMr. Halit is coming up with his flashlight.\n[3=0]{Mr. Halit, manager}“You said someone broke in. I came to check.”\n[3=1]{Mr. Halit, manager}“I know you’re home.”"
       ]
      ],
      [
@@ -1662,7 +1662,7 @@ const HIKAYE={
       [
        83,
        "03:08",
-       "You look through the peephole. The back of a head. He’s turned to the stairs, listening.\nIt’s the first time you’ve seen the back of your own head.\nSomething is coming up from below: step, scrape."
+       "You look through the peephole. The back of a head. He’s turned to the stairs, listening.\nIt’s the first time you’ve seen the back of your own head.\nSomeone is coming up from below, dragging one foot."
       ]
      ],
      [
@@ -1731,7 +1731,7 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
+       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
       ]
      ],
      [
@@ -1786,7 +1786,7 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
+       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
       ]
      ],
      [
@@ -1834,7 +1834,7 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
+       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
       ]
      ],
      [
