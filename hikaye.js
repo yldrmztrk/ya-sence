@@ -1,4 +1,4 @@
-// Ya Sence? - Üst Kat. Metinler burada: tr = Türkçe, en = İngilizce. Satır başındaki [k=d]: yalnız k. kararda d seçildiyse görünür.
+// Ya Sence? - Üst Kat. Metinler burada: tr = Türkçe, en = İngilizce. Satır başındaki [k=d]: yalnız k. kararda d seçildiyse görünür. {Ad}: o satırı kim söylüyor.
 const BAS='G1';
 // İngilizce yazılı hali çizilmiş resimlerin numaraları. Dosyalar en/NN.jpg. Boşsa Türkçe resim görünür.
 const EN_RESIM=[0,4,5,6,16,35,40,44,52,53,55,70,71,76,80];
@@ -6,10 +6,10 @@ const HIKAYE={
  "tr": {
   "ad": "Üst Kat",
   "ipucu": {
-   "A": "Defterde tek satır vardı: “Onu ittiğini gördüm.” O satır kime yazılmıştı?",
-   "B": "Nihat Bey sabah yedide bulundu. Asansörcü gece dörtte arandı. Arayan bunu nereden biliyordu?",
-   "C": "Biriniz saati sağa takıyor, biriniz sola. Nihat Bey’in notu hanginizi anlatıyordu?",
-   "D": "Anahtarı geri verdin. Peki o ev en başta kimindi?"
+   "A": "Ya o asansöre hiç binmeseydin?",
+   "B": "Ya onu içeri alsaydın?",
+   "C": "Ya anahtarı geri verseydin?",
+   "D": "Ya kapıyı hiç açmasaydın?"
   },
   "evren": {
    "A": "Bu evrende yukarı çıktın. Şimdi arayan sensin.",
@@ -27,6 +27,256 @@ const HIKAYE={
    "Onu iten ise az önce bu hikâyeyi senin gözünden anlattı."
   ],
   "sahne": {
+   "2": {
+    "ad": "Telefonu açtın",
+    "k": [
+     [
+      [
+       6,
+       "03.02",
+       "Önce nefes sesi. Sonra biri tane tane konuşuyor. Ses senin sesin.\n{Telefondaki ses}“Sakın kapıyı açma.”"
+      ]
+     ],
+     [
+      [
+       7,
+       "03.03",
+       "{Sen}“Kimsin?”\n{Telefondaki ses}“Kapının zinciri çözük. Git tak.”\n[4=0]Hole çıkıyorsun. Zincir gerçekten çözük, boşta sallanıyor.\n[4=1]Hole çıkıyorsun. Kendi elinle taktığın zincir çözük, boşta sallanıyor."
+      ]
+     ],
+     [
+      [
+       8,
+       "03.04",
+       "Zinciri takıyorsun. Parmakların titriyor.\n{Telefondaki ses}“Şimdi çalacak. Üç kere.”"
+      ]
+     ],
+     [
+      [
+       9,
+       "03.05",
+       "Tak.\nTak.\nTak."
+      ]
+     ],
+     [
+      [
+       10,
+       "03.06",
+       "Gözetleme deliğinden bakıyorsun. Koridor bomboş. Paspasın üstünde ışığı yanan bir telefon duruyor.\n{Telefondaki ses}“Baktın, değil mi?”\nSonra susuyor. Hat hâlâ açık."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’i kim öldürdü?” de",
+      "2b"
+     ],
+     [
+      "Sus, hattı dinle",
+      "2b"
+     ]
+    ]
+   },
+   "3": {
+    "ad": "Telefonu açmadın",
+    "k": [
+     [
+      [
+       11,
+       "03.03",
+       "Açmıyorsun. Yedi kere çalıyor, susuyor.\nAynı anda tavandaki adımlar yeniden başlıyor. Bu kez acelesi var."
+      ]
+     ],
+     [
+      [
+       12,
+       "03.04",
+       "Adımlar kapıya doğru gidiyor. Üstte bir kapı açılıyor, bir kapı kapanıyor.\nArdından bir uğultu. Üç haftadır bozuk olan asansör çalışıyor."
+      ]
+     ],
+     [
+      [
+       13,
+       "03.05",
+       "Asansör senin katında duruyor.\n[4=0]Zinciri takıyorsun. Tam o anda kapı çalıyor.\n[4=1]Akşam taktığın zincir çözülmüş. Yeniden takıyorsun. Tam o anda kapı çalıyor."
+      ]
+     ],
+     [
+      [
+       14,
+       "03.06",
+       "{Kapıdaki}“Benim. Aç.”\nSes senin sesin."
+      ]
+     ],
+     [
+      [
+       15,
+       "03.07",
+       "Omzun duvardaki çerçeveye çarpıyor. Taşındığın gün çekilmiş fotoğrafın.\nFotoğrafta saat sol bileğinde.\n[2=0]Nihat Bey’in defterinde de sol yazıyordu.\nSen saati hep sağına takarsın."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Adını söyle” de",
+      "3b"
+     ],
+     [
+      "Kapının altından bak",
+      "3b"
+     ]
+    ]
+   },
+   "4": {
+    "ad": "Kapıyı açtın",
+    "k": [
+     [
+      [
+       16,
+       "03.08",
+       "Zinciri çözüyorsun, kapıyı açıyorsun.\nKoridorda kimse yok. Paspastaki telefon seninkinin aynısı. Ekranındaki çatlak bile aynı."
+      ]
+     ],
+     [
+      [
+       17,
+       "03.09",
+       "Eğilip alıyorsun. Bir adımın eşiğin dışında.\n{İçerideki}“Açma demiştim.”\nSes telefondan gelmiyor. Hemen arkandan geliyor."
+      ]
+     ],
+     [
+      [
+       18,
+       "03.09",
+       "Kapı kapanıyor. İçeride zincir takılıyor.\nSen dışarıdasın. O senin evinde."
+      ]
+     ],
+     [
+      [
+       19,
+       "03.11",
+       "{İçerideki}“Açma dersem açacağını biliyordum. Geçen yıl ben de açmıştım.”\n{İçerideki}“Saat dörtte asansör kapanır. Kapıyı bırakan yukarıda kalır, bir yıl daha.”"
+      ]
+     ],
+     [
+      [
+       20,
+       "03.51",
+       "Kırk dakikadır kapıdasın. Kolu içeriden sımsıkı tutuyor, sanki korkuyor.\n{İçerideki}“Yedek anahtar yukarıda, mutfak çekmecesinde. Asansör seni bekliyor.”\nAsansörde altıncı katın düğmesi yanıyor. Bina beş katlı."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’i sen mi ittin?” de",
+      "4b"
+     ],
+     [
+      "Halit Bey’e seslen",
+      "4b"
+     ]
+    ]
+   },
+   "5": {
+    "ad": "Kapının iki yanı",
+    "k": [
+     [
+      [
+       21,
+       "03.10",
+       "Kapının iki yanındasınız. Arada üç parmak tahta, bir de zincir var.\nÖbür yandaki seninle aynı anda nefes alıyor."
+      ]
+     ],
+     [
+      [
+       22,
+       "03.14",
+       "Kilitte bir anahtar dönüyor. Onda da var.\nKapı zincir gerilene kadar açılıyor. Aralıktan bir göz sana bakıyor.\nSenin gözün."
+      ]
+     ],
+     [
+      [
+       23,
+       "03.20",
+       "{Kapıdaki}“Bu binanın altıncı katı var. Yılda bir gece, bir saat. Orada ben oturuyorum.”\nDuruyor.\n{Kapıdaki}“Yani sen.”"
+      ]
+     ],
+     [
+      [
+       24,
+       "03.35",
+       "{Kapıdaki}“Saat dörtte asansör kapanır. Kapıyı bırakan yukarıda kalır, bir yıl daha.”\nParmakları aralıktan içeri uzanıyor. Buz gibi."
+      ]
+     ],
+     [
+      [
+       25,
+       "03.52",
+       "{Kapıdaki}“Zinciri çözmezsen seni anlarım. Ben de çözmezdim.”\nSesi titriyor.\n{Kapıdaki}“Ama ikimizin birden içeride kalmasını hiç denemedik.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’e ne oldu?” de",
+      "5b"
+     ],
+     [
+      "Parmaklarına dokun",
+      "5b"
+     ]
+    ]
+   },
+   "6": {
+    "ad": "Fotoğrafa baktın",
+    "k": [
+     [
+      [
+       26,
+       "03.10",
+       "Çerçeveyi lambanın altına tutuyorsun. Yüz senin yüzün.\nAma saçın öbür yana ayrılmış. Kaşındaki iz öbür kaşta."
+      ]
+     ],
+     [
+      [
+       27,
+       "03.16",
+       "Buzdolabındaki fotoğraflara koşuyorsun. Tatil, doğum günü, iş yemeği.\nHepsinde saat solda.\nHepsinde ters olan sensin."
+      ]
+     ],
+     [
+      [
+       28,
+       "03.24",
+       "Aynanın karşısına geçiyorsun. Aynadaki, fotoğraflardakinin ta kendisi.\nElini göğsüne koyuyorsun.\nKalbin sağda atıyor."
+      ]
+     ],
+     [
+      [
+       29,
+       "03.33",
+       "{Kapıdaki}“Fark ettin demek. Geçen yıl, bu gece, o kapıyı sen çaldın. Ben açtım.”"
+      ]
+     ],
+     [
+      [
+       30,
+       "03.53",
+       "{Kapıdaki}“Sen girdin, ben yukarıda kaldım. Sonra unuttun. Bir yıldır tavandan duyduğun bendim.”\nSaat dörtte asansör kapanacak.\nAnahtar avucunda. Bu ev senin değil."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Nihat Bey’i ben mi ittim?” de",
+      "6b"
+     ],
+     [
+      "Aynaya dön, hatırla",
+      "6b"
+     ]
+    ]
+   },
    "G1": {
     "ad": "Bir yıl önce bu gece",
     "k": [
@@ -55,14 +305,14 @@ const HIKAYE={
       [
        54,
        "23.13",
-       "İçinde Nihat Bey’in el yazısı:\n“Saati sağ kolunda olana kapıyı açma. Başıma bir şey gelirse kaza değildir.”"
+       "Zarfın içinde bir not var.\n{Nihat Bey’in notu}“Saati sağ kolunda olana kapıyı açma. Başıma bir şey gelirse kaza değildir.”"
       ]
      ],
      [
       [
        55,
        "23.14",
-       "Bodrum kapısı gıcırdıyor. Yönetici Halit Bey çıkıyor. Elleri ıslak, belinde bütün dairelerin anahtarları.\n“Geç kaldın,” diyor. “O elindeki ne?”"
+       "Bodrum kapısı gıcırdıyor. Yönetici Halit Bey çıkıyor. Elleri ıslak, belinde bütün dairelerin anahtarları.\n{Yönetici Halit Bey}“Geç kaldın. O elindeki ne?”"
       ]
      ]
     ],
@@ -84,12 +334,12 @@ const HIKAYE={
       [
        56,
        "23.15",
-       "Okuyor. Yüzünün rengi gidiyor.\n“Eski kağıt bu, atarım,” diyor. Buruşturup kendi cebine koyuyor.\nSonra bir an senin bileğine bakıyor."
+       "Halit Bey okuyor. Yüzünün rengi gidiyor.\n{Yönetici Halit Bey}“Eski kağıt bu, atarım.”\nBuruşturup kendi cebine koyuyor. Sonra bir an senin bileğine bakıyor."
       ],
       [
        57,
        "23.15",
-       "“Fatura,” diyorsun.\nHalit Bey cebindeki kabarıklığa bakıyor. Sonra bileğine.\n“Bu gece kapını kilitle,” diyor."
+       "{Sen}“Fatura.”\nHalit Bey cebindeki kabarıklığa bakıyor. Sonra bileğine.\n{Yönetici Halit Bey}“Bu gece kapını kilitle.”"
       ]
      ],
      [
@@ -139,7 +389,7 @@ const HIKAYE={
       [
        62,
        "23.24",
-       "Son yazı bir yıl öncesinden:\n“9 numara. Kayış değişti. Sol bilek.”\nSonraki sayfa koparılmış."
+       "Son yazı bir yıl öncesinden.\n{Nihat Bey’in defteri}“9 numara. Kayış değişti. Sol bilek.”\nSonraki sayfa koparılmış."
       ],
       [
        63,
@@ -172,7 +422,7 @@ const HIKAYE={
       [
        67,
        "23.40",
-       "Kapı vuruluyor. Delikten bakıyorsun.\nHalit Bey. Elinde fener. Gülümsüyor ama gözü kilitte.\n“Işığını gördüm. İyi misin?”"
+       "Kapı vuruluyor. Delikten bakıyorsun. Halit Bey, elinde fener. Gülümsüyor ama gözü kilitte.\n{Yönetici Halit Bey}“Işığını gördüm. İyi misin?”"
       ]
      ]
     ],
@@ -194,7 +444,7 @@ const HIKAYE={
       [
        68,
        "23.42",
-       "“Olamaz,” diyor. “Bu binada her kapının anahtarı yalnız bende var.”\nNe söylediğini ikiniz de aynı anda fark ediyorsunuz."
+       "{Sen}“Evime biri girmiş.”\n{Yönetici Halit Bey}“Olamaz. Bu binada her kapının anahtarı yalnız bende var.”\nNe söylediğini ikiniz de aynı anda fark ediyorsunuz."
       ],
       [
        69,
@@ -249,7 +499,7 @@ const HIKAYE={
       [
        1,
        "03.00",
-       "“Nar Apartmanı, dokuz numara mı?” diyor hattaki kadın. “Az önce de siz aradınız.”\nKapatıyorsun. Uyuyakalıyorsun.\nGözünü açtığında oda karanlık. Neden uyandığını bilmiyorsun."
+       "{Polis}“Nar Apartmanı, dokuz numara mı? Az önce de siz aradınız.”\nKapatıyorsun. Uyuyakalıyorsun.\nGözünü açtığında oda karanlık. Neden uyandığını bilmiyorsun."
       ],
       [
        74,
@@ -297,56 +547,6 @@ const HIKAYE={
      ]
     ]
    },
-   "2": {
-    "ad": "Telefonu açtın",
-    "k": [
-     [
-      [
-       6,
-       "03.02",
-       "Önce nefes sesi.\nSonra biri konuşuyor. Kelimeleri tane tane, senin sesinle:\n“Sakın kapıyı açma.”"
-      ]
-     ],
-     [
-      [
-       7,
-       "03.03",
-       "“Kimsin?”\n“Kapının zinciri çözük. Git tak.”\n[4=0]Hole çıkıyorsun. Zincir gerçekten çözük, boşta sallanıyor.\n[4=1]Hole çıkıyorsun. Kendi elinle taktığın zincir çözük, boşta sallanıyor."
-      ]
-     ],
-     [
-      [
-       8,
-       "03.04",
-       "Zinciri takıyorsun. Parmakların titriyor.\n“Şimdi çalacak,” diyor ses. “Üç kere.”"
-      ]
-     ],
-     [
-      [
-       9,
-       "03.05",
-       "Tak.\nTak.\nTak."
-      ]
-     ],
-     [
-      [
-       10,
-       "03.06",
-       "Gözetleme deliğinden bakıyorsun. Koridor bomboş. Paspasın üstünde ışığı yanan bir telefon duruyor.\n“Baktın, değil mi?” diyor ses. Sonra susuyor. Hat hâlâ açık."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Nihat Bey’i kim öldürdü?” de",
-      "2b"
-     ],
-     [
-      "Sus, hattı dinle",
-      "2b"
-     ]
-    ]
-   },
    "2b": {
     "ad": "Fener",
     "k": [
@@ -354,7 +554,7 @@ const HIKAYE={
       [
        75,
        "03.06",
-       "Hat uzun uzun susuyor.\n“Onu öldüren,” diyor ses, “şu an o kapının önünde duruyor.”"
+       "{Sen}“Nihat Bey’i kim öldürdü?”\nHat uzun uzun susuyor.\n{Telefondaki ses}“Onu öldüren şu an o kapının önünde duruyor.”"
       ],
       [
        76,
@@ -366,7 +566,7 @@ const HIKAYE={
       [
        77,
        "03.07",
-       "Merdivende bir ışık. Tak, sürt. Tak, sürt.\nHalit Bey elinde fenerle katına çıkıyor.\n[3=0]“Evime girdiler demiştin,” diye sesleniyor. “Bakmaya geldim.”\n[3=1]“Evde olduğunu biliyorum,” diye sesleniyor."
+       "Merdivende bir ışık. Tak, sürt. Tak, sürt.\nHalit Bey elinde fenerle katına çıkıyor.\n[3=0]{Yönetici Halit Bey}“Evime girdiler demiştin. Bakmaya geldim.”\n[3=1]{Yönetici Halit Bey}“Evde olduğunu biliyorum.”"
       ]
      ],
      [
@@ -380,14 +580,14 @@ const HIKAYE={
       [
        79,
        "03.07",
-       "“Geçen yıl da böyle geldi!” diye bağırıyor. “Nihat sesi duyup yukarı çıktı. Sakın açma!”\nFener elinden düşüyor. Kaçıyor."
+       "{Yönetici Halit Bey}“Geçen yıl da böyle geldi! Nihat sesi duyup yukarı çıktı. Sakın açma!”\nFener elinden düşüyor. Kaçıyor."
       ]
      ],
      [
       [
        80,
        "03.08",
-       "“Duydun,” diyor telefondaki. “Herkes sana açma diyor.”\nSesinde küçük bir gülümseme var.\nElin çoktan zincire gitmiş."
+       "{Telefondaki ses}“Duydun. Herkes sana açma diyor.”\nSesinde küçük bir gülümseme var.\nElin çoktan zincire gitmiş."
       ]
      ]
     ],
@@ -402,56 +602,6 @@ const HIKAYE={
      ]
     ]
    },
-   "3": {
-    "ad": "Telefonu açmadın",
-    "k": [
-     [
-      [
-       11,
-       "03.03",
-       "Açmıyorsun. Yedi kere çalıyor, susuyor.\nAynı anda tavandaki adımlar yeniden başlıyor. Bu kez acelesi var."
-      ]
-     ],
-     [
-      [
-       12,
-       "03.04",
-       "Adımlar kapıya doğru gidiyor. Üstte bir kapı açılıyor, bir kapı kapanıyor.\nArdından bir uğultu. Üç haftadır bozuk olan asansör çalışıyor."
-      ]
-     ],
-     [
-      [
-       13,
-       "03.05",
-       "Asansör senin katında duruyor.\n[4=0]Zinciri takıyorsun. Tam o anda kapı çalıyor.\n[4=1]Akşam taktığın zincir çözülmüş. Yeniden takıyorsun. Tam o anda kapı çalıyor."
-      ]
-     ],
-     [
-      [
-       14,
-       "03.06",
-       "“Benim,” diyor dışarıdaki. “Aç.”\nSes senin sesin."
-      ]
-     ],
-     [
-      [
-       15,
-       "03.07",
-       "Omzun duvardaki çerçeveye çarpıyor. Taşındığın gün çekilmiş fotoğrafın.\nFotoğrafta saat sol bileğinde.\n[2=0]Nihat Bey’in defterinde de sol yazıyordu.\nSen saati hep sağına takarsın."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Adını söyle” de",
-      "3b"
-     ],
-     [
-      "Kapının altından bak",
-      "3b"
-     ]
-    ]
-   },
    "3b": {
     "ad": "Ense",
     "k": [
@@ -459,7 +609,7 @@ const HIKAYE={
       [
        81,
        "03.08",
-       "Adını söylüyor. Soyadını, doğduğun sokağı.\n“Şimdi ben sorayım,” diyor. “Çocukken köpeğinin adı neydi?”\nAğzını açıyorsun. Aklına hiçbir şey gelmiyor."
+       "Adını söylüyor. Soyadını, doğduğun sokağı.\n{Kapıdaki}“Şimdi ben sorayım. Çocukken köpeğinin adı neydi?”\nAğzını açıyorsun. Aklına hiçbir şey gelmiyor."
       ],
       [
        82,
@@ -478,21 +628,21 @@ const HIKAYE={
       [
        84,
        "03.09",
-       "[3=0]“Evime girdiler dedin, geldim,” diyor Halit Bey.\n[3=1]“Evde yoksun sanıyordum,” diyor Halit Bey.\nSonra sesi titriyor: “Sen… içeride değil miydin?”\nFener yere düşüyor. Ayak sesleri aşağı kaçıyor."
+       "[3=0]{Yönetici Halit Bey}“Evime girdiler dedin, geldim.”\n[3=1]{Yönetici Halit Bey}“Evde yoksun sanıyordum.”\nKapıdakini görüyor. Sesi titriyor.\n{Yönetici Halit Bey}“Sen… içeride değil miydin?”\nFener yere düşüyor. Ayak sesleri aşağı kaçıyor."
       ]
      ],
      [
       [
        85,
        "03.09",
-       "“Ona dokunmam,” diyor kapıdaki. “Nihat Bey’e de ben dokunmadım.”\nKapının altından bir kağıt kayıyor.\n[2=0]Defterin koparılmış sayfası.\n[2=1]Bir defterden koparılmış."
+       "{Kapıdaki}“Ona dokunmam. Nihat Bey’e de ben dokunmadım.”\nKapının altından bir kağıt kayıyor.\n[2=0]Defterin koparılmış sayfası.\n[2=1]Bir defterden koparılmış."
       ]
      ],
      [
       [
        86,
        "03.09",
-       "Nihat Bey’in son yazısı: “Geçen yıl bu gece 9’un kapısında biri vardı. 9’un ta kendisi. Yalnız saati sağ kolunda.”\nKağıdı tutan eline bakıyorsun."
+       "{Nihat Bey’in defteri}“Geçen yıl bu gece 9’un kapısında biri vardı. 9’un ta kendisi. Yalnız saati sağ kolunda.”\nKağıdı tutan eline bakıyorsun."
       ]
      ]
     ],
@@ -507,56 +657,6 @@ const HIKAYE={
      ]
     ]
    },
-   "4": {
-    "ad": "Kapıyı açtın",
-    "k": [
-     [
-      [
-       16,
-       "03.08",
-       "Zinciri çözüyorsun, kapıyı açıyorsun.\nKoridorda kimse yok. Paspastaki telefon seninkinin aynısı. Ekranındaki çatlak bile aynı."
-      ]
-     ],
-     [
-      [
-       17,
-       "03.09",
-       "Eğilip alıyorsun. Bir adımın eşiğin dışında.\n“Açma demiştim,” diyor ses.\nTelefondan değil. Hemen arkandan."
-      ]
-     ],
-     [
-      [
-       18,
-       "03.09",
-       "Kapı kapanıyor. İçeride zincir takılıyor.\nSen dışarıdasın. O senin evinde."
-      ]
-     ],
-     [
-      [
-       19,
-       "03.11",
-       "“Açma dersem açacağını biliyordum,” diyor kapının ardından. “Geçen yıl ben de açmıştım.”\n“Saat dörtte asansör kapanır. Kapıyı bırakan yukarıda kalır, bir yıl daha.”"
-      ]
-     ],
-     [
-      [
-       20,
-       "03.51",
-       "Kırk dakikadır kapıdasın. Kolu içeriden sımsıkı tutuyor, sanki korkuyor.\n“Yedek anahtar yukarıda,” diyor. “Mutfak çekmecesinde. Asansör seni bekliyor.”\nAsansörde altıncı katın düğmesi yanıyor. Bina beş katlı."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Nihat Bey’i sen mi ittin?” de",
-      "4b"
-     ],
-     [
-      "Halit Bey’e seslen",
-      "4b"
-     ]
-    ]
-   },
    "4b": {
     "ad": "Büyüteç",
     "k": [
@@ -564,12 +664,12 @@ const HIKAYE={
       [
        87,
        "03.51",
-       "Kapının ardında uzun bir sessizlik.\n“Ben asansörün içindeydim,” diyor. “Onu iteni gördüm.”\nSonra yavaşça: “Sen de oradaydın.”"
+       "{Sen}“Nihat Bey’i sen mi ittin?”\nUzun bir sessizlik.\n{İçerideki}“Ben asansörün içindeydim. Onu iteni gördüm. Sen de oradaydın.”"
       ],
       [
        88,
        "03.51",
-       "Merdiven boşluğuna sesleniyorsun. En dipte bir fener kıpırdıyor.\n“Geçen yıl da böyle seslenmiştin!” diye bağırıyor Halit Bey. “Nihat o sese çıktı!”"
+       "Merdiven boşluğuna sesleniyorsun. En dipte bir fener kıpırdıyor.\n{Yönetici Halit Bey}“Geçen yıl da böyle seslenmiştin! Nihat o sese çıktı!”"
       ]
      ],
      [
@@ -590,14 +690,14 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu.\nSeni anlatıyordu."
+       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
       ]
      ],
      [
       [
        92,
        "03.53",
-       "“Vaktin azalıyor,” diyor kapının ardındaki.\nHalit Bey’den şüphelenmiştin. Onun sakladığı yalnız eksik bir imzaydı.\nAsansörün ışığı titremeye başlıyor."
+       "{İçerideki}“Vaktin azalıyor.”\nHalit Bey’den şüphelenmiştin. Onun sakladığı yalnız eksik bir imzaydı.\nAsansörün ışığı titremeye başlıyor."
       ]
      ]
     ],
@@ -612,56 +712,6 @@ const HIKAYE={
      ]
     ]
    },
-   "5": {
-    "ad": "Kapının iki yanı",
-    "k": [
-     [
-      [
-       21,
-       "03.10",
-       "Kapının iki yanındasınız. Arada üç parmak tahta, bir de zincir var.\nÖbür yandaki seninle aynı anda nefes alıyor."
-      ]
-     ],
-     [
-      [
-       22,
-       "03.14",
-       "Kilitte bir anahtar dönüyor. Onda da var.\nKapı zincir gerilene kadar açılıyor. Aralıktan bir göz sana bakıyor.\nSenin gözün."
-      ]
-     ],
-     [
-      [
-       23,
-       "03.20",
-       "“Bu binanın altıncı katı var,” diyor. “Yılda bir gece, bir saat. Orada ben oturuyorum.”\nDuruyor.\n“Yani sen.”"
-      ]
-     ],
-     [
-      [
-       24,
-       "03.35",
-       "“Saat dörtte asansör kapanır. Kapıyı bırakan yukarıda kalır, bir yıl daha.”\nParmakları aralıktan içeri uzanıyor. Buz gibi."
-      ]
-     ],
-     [
-      [
-       25,
-       "03.52",
-       "“Zinciri çözmezsen seni anlarım. Ben de çözmezdim.”\nSesi titriyor.\n“Ama ikimizin birden içeride kalmasını hiç denemedik.”"
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Nihat Bey’e ne oldu?” de",
-      "5b"
-     ],
-     [
-      "Parmaklarına dokun",
-      "5b"
-     ]
-    ]
-   },
    "5b": {
     "ad": "Tanık",
     "k": [
@@ -669,19 +719,19 @@ const HIKAYE={
       [
        93,
        "03.52",
-       "Parmağı asansörü gösteriyor.\n“Nihat Bey kapısını tutuyordu, ben inebileyim diye. Dörde bir dakika vardı.”\n“Biri onu itti. Bu evden çıkan biri.”"
+       "{Sen}“Nihat Bey’e ne oldu?”\nParmağı asansörü gösteriyor.\n{Kapıdaki}“Kapısını tutuyordu, ben inebileyim diye. Dörde bir dakika vardı. Biri onu itti. Bu evden çıkan biri.”"
       ],
       [
        94,
        "03.52",
-       "Buz gibi. Ama nabzı seninkiyle aynı anda atıyor.\n“Onun eli de soğuktu,” diyor. “Nihat Bey’in. Bana uzanmıştı. Yetişemedim.”"
+       "Buz gibi. Ama nabzı seninkiyle aynı anda atıyor.\n{Kapıdaki}“Nihat Bey’in eli de soğuktu. Bana uzanmıştı. Yetişemedim.”"
       ]
      ],
      [
       [
        95,
        "03.53",
-       "Aralıktan avucunu uzatıyor. İçinde bir saatçi büyüteci var, camı çatlak.\n“O gece asansöre düştü,” diyor. “Bir yıldır bende. Bileğine tut.”"
+       "Aralıktan avucunu uzatıyor. İçinde bir saatçi büyüteci var, camı çatlak.\n{Kapıdaki}“O gece asansöre düştü. Bir yıldır bende. Bileğine tut.”"
       ]
      ],
      [
@@ -695,14 +745,14 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu.\nSeni anlatıyordu."
+       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
       ]
      ],
      [
       [
        96,
        "03.54",
-       "Eşikten içeri bir karanfil itiyor.\n“Asansörün önündeydi. Halit Bey koymuş. Onun suçu eksik bir imza. Senin evinde de o tutanağın kopyasını aradı.”\n“Gerisini artık biliyorsun.”"
+       "Eşikten içeri bir karanfil itiyor.\n{Kapıdaki}“Asansörün önündeydi. Halit Bey koymuş. Onun suçu eksik bir imza. Senin evinde de o tutanağın kopyasını aradı. Gerisini artık biliyorsun.”"
       ]
      ]
     ],
@@ -717,56 +767,6 @@ const HIKAYE={
      ]
     ]
    },
-   "6": {
-    "ad": "Fotoğrafa baktın",
-    "k": [
-     [
-      [
-       26,
-       "03.10",
-       "Çerçeveyi lambanın altına tutuyorsun. Yüz senin yüzün.\nAma saçın öbür yana ayrılmış. Kaşındaki iz öbür kaşta."
-      ]
-     ],
-     [
-      [
-       27,
-       "03.16",
-       "Buzdolabındaki fotoğraflara koşuyorsun. Tatil, doğum günü, iş yemeği.\nHepsinde saat solda.\nHepsinde ters olan sensin."
-      ]
-     ],
-     [
-      [
-       28,
-       "03.24",
-       "Aynanın karşısına geçiyorsun. Aynadaki, fotoğraflardakinin ta kendisi.\nElini göğsüne koyuyorsun.\nKalbin sağda atıyor."
-      ]
-     ],
-     [
-      [
-       29,
-       "03.33",
-       "“Fark ettin demek,” diyor kapıdaki. “Geçen yıl, bu gece, o kapıyı sen çaldın.”\n“Ben açtım.”"
-      ]
-     ],
-     [
-      [
-       30,
-       "03.53",
-       "“Sen girdin, ben yukarıda kaldım. Sonra unuttun. Bir yıldır tavandan duyduğun bendim.”\nSaat dörtte asansör kapanacak.\nAnahtar avucunda. Bu ev senin değil."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Nihat Bey’i ben mi ittim?” de",
-      "6b"
-     ],
-     [
-      "Aynaya dön, hatırla",
-      "6b"
-     ]
-    ]
-   },
    "6b": {
     "ad": "Kayış",
     "k": [
@@ -774,12 +774,12 @@ const HIKAYE={
       [
        97,
        "03.53",
-       "Kapının ardındaki cevap vermiyor.\nCevap vermemesi yetiyor."
+       "{Sen}“Nihat Bey’i ben mi ittim?”\nKapının ardındaki cevap vermiyor.\nCevap vermemesi yetiyor."
       ],
       [
        98,
        "03.53",
-       "Buğu çekiliyor. Aynadaki bu gece değil, o gece.\nArkanda yaşlı bir adam asansörün kapısını tutuyor.\n“Bırak insin,” diyor. “Sen o değilsin.”"
+       "Buğu çekiliyor. Aynadaki bu gece değil, o gece.\nArkanda yaşlı bir adam asansörün kapısını tutuyor.\n{Nihat Bey}“Bırak insin. Sen o değilsin.”"
       ]
      ],
      [
@@ -793,14 +793,14 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu.\nSeni anlatıyordu."
+       "Ellerin senden önce hatırlıyor. Yünlü bir palto. Yaşlı bir omuz. Sonra bir anda hafiflik.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
       ]
      ],
      [
       [
        96,
        "03.54",
-       "Kapının altından içeri bir karanfil itiliyor.\n“Halit Bey koymuş. O bakımı atladığı için Nihat Bey’i kendi öldürdü sanıyor.”\n“Ona doğruyu kim söyleyecek?”"
+       "Kapının altından içeri bir karanfil itiliyor.\n{Kapıdaki}“Halit Bey koymuş. O bakımı atladığı için Nihat Bey’i kendi öldürdü sanıyor. Ona doğruyu kim söyleyecek?”"
       ]
      ],
      [
@@ -850,14 +850,14 @@ const HIKAYE={
       [
        34,
        "03.00",
-       "Perdeleri hiç açmıyorsun. Her gece bir çizik atıyorsun.\n[4=0]Bir kere polisi arıyorsun. “Nar Apartmanı, dokuz numara mı?” diyor kadın. “Bekleyin.” Kimse gelmiyor.\n[4=1]Aşağıda biri her gece zincirini takıyor, iki kere bakıyor.\nÜç yüz altmış beşinci gece, saat üç oluyor."
+       "Perdeleri hiç açmıyorsun. Her gece bir çizik atıyorsun.\n[4=0]Bir kere polisi arıyorsun.\n[4=0]{Polis}“Nar Apartmanı, dokuz numara mı? Bekleyin.”\n[4=0]Kimse gelmiyor.\n[4=1]Aşağıda biri her gece zincirini takıyor, iki kere bakıyor.\nÜç yüz altmış beşinci gece, saat üç oluyor."
       ]
      ],
      [
       [
        35,
        "03.02",
-       "Telefonu alıyorsun. Kendi numaranı çeviriyorsun.\nUykulu bir nefes. Senin sesin.\nNe diyeceğini çok iyi biliyorsun:\n“Sakın kapıyı açma.”"
+       "Telefonu alıyorsun. Kendi numaranı çeviriyorsun.\nUykulu bir nefes. Senin sesin. Ne diyeceğini çok iyi biliyorsun.\n{Sen}“Sakın kapıyı açma.”"
       ]
      ]
     ],
@@ -877,7 +877,7 @@ const HIKAYE={
       [
        37,
        "03.59",
-       "“Bırak,” diyor senin sesinle. “Nihat Bey’i kimin ittiğini ikimiz de biliyoruz.”\nBırakmıyorsun."
+       "{Öbür yandaki}“Bırak. Nihat Bey’i kimin ittiğini ikimiz de biliyoruz.”\nSes senin sesin. Bırakmıyorsun."
       ]
      ],
      [
@@ -898,7 +898,7 @@ const HIKAYE={
       [
        40,
        "09.30",
-       "Sabah asansörcü defterini gösteriyor. “Geçen yıl da bozulmuş. Dördü altı geçe haber verilmiş.”\nArayan numara seninki.\nOysa Nihat Bey’i sabah yedide bulmuşlardı.\n[1=0]Halit Bey elinde buruşuk notla bileğine bakıyor.\n[1=1]Not hâlâ cebinde. Halit Bey bileğine bakıyor."
+       "Sabah asansörcü defterini gösteriyor.\n{Asansörcü}“Geçen yıl da bozulmuş. Dördü altı geçe haber verilmiş.”\nArayan numara seninki. Oysa Nihat Bey’i sabah yedide bulmuşlardı.\n[1=0]Halit Bey elinde buruşuk notla bileğine bakıyor.\n[1=1]Not hâlâ cebinde. Halit Bey bileğine bakıyor."
       ]
      ]
     ],
@@ -932,14 +932,14 @@ const HIKAYE={
       [
        44,
        "08.00",
-       "İşe bir gün sen gidiyorsun, bir gün o.\n[1=0]Halit Bey cebindeki nota dokunuyor ve soruyor:\n[1=1]Notu o gece birlikte yaktınız. Yalnız Halit Bey soruyor:\n“Sen bazı günler solak mısın? Ben solağım, anlarım.”"
+       "İşe bir gün sen gidiyorsun, bir gün o.\n[1=0]Halit Bey cebindeki nota dokunuyor.\n[1=1]Notu o gece birlikte yaktınız. Yine de Halit Bey soruyor.\n{Yönetici Halit Bey}“Sen bazı günler solak mısın? Ben solağım, anlarım.”"
       ]
      ],
      [
       [
        45,
        "03.00",
-       "Bir yıl sonra aynı anda uyanıyorsunuz. Tavandan ayak sesi geliyor. Bu kez iki kişilik.\n[2=0]Arada bir de tıkırtı var, kurulan bir saat gibi.\n[2=1]Aşağıdaki bütün saatler aynı anda susuyor.\nTelefon çalıyor. Birbirinize bakıyorsunuz: “Ya sence?”"
+       "Bir yıl sonra aynı anda uyanıyorsunuz. Tavandan ayak sesi geliyor. Bu kez iki kişilik.\n[2=0]Arada bir de tıkırtı var, kurulan bir saat gibi.\n[2=1]Aşağıdaki bütün saatler aynı anda susuyor.\nTelefon çalıyor. Birbirinize bakıyorsunuz.\n{İkiniz}“Ya sence?”"
       ]
      ]
     ],
@@ -959,14 +959,14 @@ const HIKAYE={
       [
        47,
        "03.57",
-       "Eşikte bir an yan yana duruyorsunuz.\n“Kızgın mısın?”\n“Uzun süre kızdım,” diyor. “Sonra ayak sesine alıştım.”\n“Peki Nihat Bey?” diyor. Susuyorsun."
+       "Eşikte bir an yan yana duruyorsunuz.\n{Sen}“Kızgın mısın?”\n{Kapıdaki}“Uzun süre kızdım. Sonra ayak sesine alıştım. Peki Nihat Bey?”\nSusuyorsun."
       ]
      ],
      [
       [
        48,
        "03.59",
-       "Asansöre biniyorsun. Altıya basıyorsun. Evinde ışık yanıyor. Onun evinde.\nMasada bıraktığın kağıt duruyor:\n“Nihat Bey’i ben ittim. Halit Bey’in suçu yok.”"
+       "Asansöre biniyorsun. Altıya basıyorsun. Evinde ışık yanıyor. Onun evinde.\nMasada bıraktığın kağıt duruyor.\n{Senin yazın}“Nihat Bey’i ben ittim. Halit Bey’in suçu yok.”"
       ]
      ],
      [
@@ -986,15 +986,37 @@ const HIKAYE={
     ],
     "son": 1
    }
+  },
+  "ozet": {
+   "A": [
+    "Bir yıl önce yukarıdan inip bu evin sahibinin yerine geçen sendin. Nihat Bey’i asansör boşluğuna iten de sendin. Sonra hepsini unuttun.",
+    "Bu gece asansöre bindin. Saat dörtte yol kapandı, yukarıda sen kaldın. Ev sahibi evine döndü.",
+    "Şimdi aşağıyı arayan sensin. Hikâyenin başındaki telefon buydu."
+   ],
+   "B": [
+    "Kapıdaki, evin gerçek sahibiydi. Bir yıl önce onun yerine geçen, Nihat Bey’i de asansör boşluğuna iten sendin.",
+    "Kapıyı ona bırakmadın. Saat dörtte bir yıl daha yukarıda kaldı.",
+    "Ev sende. Ama o gece asansörcüyü senin aradığın kayıtta çıktı. Halit Bey artık senden şüpheleniyor."
+   ],
+   "C": [
+    "Kapıdaki, evin gerçek sahibiydi. Bir yıl önce onun yerine geçen, Nihat Bey’i de asansör boşluğuna iten sendin.",
+    "Zinciri çözüp onu içeri aldın. Saat dörtte yol kapandı, ikiniz de bu evde kaldınız.",
+    "Dışarıya tek kişi gibi görünüyorsunuz. Suçu ikiniz de biliyor, ikiniz de susuyorsunuz."
+   ],
+   "D": [
+    "Bu ev senin değildi. Bir yıl önce yukarıdan inip sahibinin yerine geçmiştin. Nihat Bey’i asansör boşluğuna iten de sendin.",
+    "Anahtarı geri verdin. Suçunu bir kağıda yazıp bıraktın, Halit Bey aklandı.",
+    "O evine döndü, sen de altıncı kattaki kendi evine."
+   ]
   }
  },
  "en": {
   "ad": "The Top Floor",
   "ipucu": {
-   "A": "There was one line in the notebook: “I saw you push him.” Who was it written for?",
-   "B": "Mr. Nihat was found at seven. The elevator company got a call at four. How did the caller know?",
-   "C": "One of you wears the watch on the right, the other on the left. Which one was Mr. Nihat’s note about?",
-   "D": "You gave back the key. So whose home was it in the first place?"
+   "A": "What if you had never stepped into that elevator?",
+   "B": "What if you had let him in?",
+   "C": "What if you had given back the key?",
+   "D": "What if you had never opened the door?"
   },
   "evren": {
    "A": "In this universe you went up. Now you are the caller.",
@@ -1012,6 +1034,256 @@ const HIKAYE={
    "And the one who pushed him has just told you this story through your own eyes."
   ],
   "sahne": {
+   "2": {
+    "ad": "You answered",
+    "k": [
+     [
+      [
+       6,
+       "03:02",
+       "First, breathing. Then someone speaks, word by word. The voice is yours.\n{Voice on the phone}“Do not open the door.”"
+      ]
+     ],
+     [
+      [
+       7,
+       "03:03",
+       "{You}“Who are you?”\n{Voice on the phone}“The chain is off your door. Go and put it on.”\n[4=0]You step into the hall. The chain really is off, swinging loose.\n[4=1]You step into the hall. The chain you put on yourself is off, swinging loose."
+      ]
+     ],
+     [
+      [
+       8,
+       "03:04",
+       "You put the chain on. Your fingers are shaking.\n{Voice on the phone}“Now there’ll be a knock. Three times.”"
+      ]
+     ],
+     [
+      [
+       9,
+       "03:05",
+       "Knock.\nKnock.\nKnock."
+      ]
+     ],
+     [
+      [
+       10,
+       "03:06",
+       "You look through the peephole. The hallway is empty. On the doormat lies a phone, its screen lit.\n{Voice on the phone}“You looked, didn’t you?”\nThen silence. The line is still open."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Who killed Mr. Nihat?”",
+      "2b"
+     ],
+     [
+      "Stay quiet and listen",
+      "2b"
+     ]
+    ]
+   },
+   "3": {
+    "ad": "You didn’t answer",
+    "k": [
+     [
+      [
+       11,
+       "03:03",
+       "You don’t answer. It rings seven times and stops.\nAt that moment the footsteps on the ceiling start again. This time they’re in a hurry."
+      ]
+     ],
+     [
+      [
+       12,
+       "03:04",
+       "The steps move toward the door. Upstairs, a door opens. A door closes.\nThen a low hum. The elevator that’s been broken for three weeks is running."
+      ]
+     ],
+     [
+      [
+       13,
+       "03:05",
+       "The elevator stops on your floor.\n[4=0]You put the chain on. At that very moment, a knock.\n[4=1]The chain you put on last night is off. You put it back. At that very moment, a knock."
+      ]
+     ],
+     [
+      [
+       14,
+       "03:06",
+       "{At the door}“It’s me. Open up.”\nIt’s your voice."
+      ]
+     ],
+     [
+      [
+       15,
+       "03:07",
+       "Your shoulder hits the frame on the wall. A photo of you, taken the day you moved in.\nIn the photo the watch is on your left wrist.\n[2=0]Mr. Nihat’s ledger said left, too.\nYou always wear it on the right."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Tell me your name”",
+      "3b"
+     ],
+     [
+      "Look under the door",
+      "3b"
+     ]
+    ]
+   },
+   "4": {
+    "ad": "You opened the door",
+    "k": [
+     [
+      [
+       16,
+       "03:08",
+       "You take off the chain and open the door.\nNo one in the hallway. The phone on the doormat is just like yours. Even the crack in the screen is the same."
+      ]
+     ],
+     [
+      [
+       17,
+       "03:09",
+       "You bend down to pick it up. One foot outside.\n{Inside}“I told you not to open it.”\nThe voice isn’t coming from the phone. It’s right behind you."
+      ]
+     ],
+     [
+      [
+       18,
+       "03:09",
+       "The door closes. Inside, the chain slides on.\nYou are out here. He is in your home."
+      ]
+     ],
+     [
+      [
+       19,
+       "03:11",
+       "{Inside}“I knew that if I said don’t, you would. Last year I opened it too.”\n{Inside}“At four the elevator closes. Whoever lets go of the door stays up there, one more year.”"
+      ]
+     ],
+     [
+      [
+       20,
+       "03:51",
+       "You’ve been at the door for forty minutes. He’s gripping the handle from inside, as if he were afraid.\n{Inside}“The spare key is upstairs, in the kitchen drawer. The elevator is waiting for you.”\nIn the elevator, the button for six is lit. The building has five floors."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Did you push Mr. Nihat?”",
+      "4b"
+     ],
+     [
+      "Call out to Mr. Halit",
+      "4b"
+     ]
+    ]
+   },
+   "5": {
+    "ad": "Both sides of the door",
+    "k": [
+     [
+      [
+       21,
+       "03:10",
+       "You are on two sides of one door. Between you, a few inches of wood and a chain.\nThe one on the other side breathes when you breathe."
+      ]
+     ],
+     [
+      [
+       22,
+       "03:14",
+       "A key turns in the lock. He has one too.\nThe door opens until the chain pulls tight. An eye looks at you through the gap.\nYour eye."
+      ]
+     ],
+     [
+      [
+       23,
+       "03:20",
+       "{At the door}“This building has a sixth floor. One night a year, for one hour. I live there.”\nHe pauses.\n{At the door}“You do, I mean.”"
+      ]
+     ],
+     [
+      [
+       24,
+       "03:35",
+       "{At the door}“At four the elevator closes. Whoever lets go of the door stays up there, one more year.”\nHis fingers reach in through the gap. Ice cold."
+      ]
+     ],
+     [
+      [
+       25,
+       "03:52",
+       "{At the door}“If you don’t take off the chain, I’ll understand. I wouldn’t either.”\nHis voice trembles.\n{At the door}“But we’ve never tried both of us staying inside.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “What happened to Mr. Nihat?”",
+      "5b"
+     ],
+     [
+      "Touch his fingers",
+      "5b"
+     ]
+    ]
+   },
+   "6": {
+    "ad": "You looked at the photo",
+    "k": [
+     [
+      [
+       26,
+       "03:10",
+       "You hold the frame under the lamp. The face is your face.\nBut the hair is parted on the other side. The scar is on the other eyebrow."
+      ]
+     ],
+     [
+      [
+       27,
+       "03:16",
+       "You run to the photos on the fridge. A vacation, a birthday, an office dinner.\nIn every one, the watch is on the left.\nIn every one, you’re the one who’s backwards."
+      ]
+     ],
+     [
+      [
+       28,
+       "03:24",
+       "You stand in front of the mirror. The one in the mirror is exactly the one in the photos.\nYou put your hand on your chest.\nYour heart is beating on the right."
+      ]
+     ],
+     [
+      [
+       29,
+       "03:33",
+       "{At the door}“So you’ve noticed. A year ago tonight, you were the one who knocked. I opened.”"
+      ]
+     ],
+     [
+      [
+       30,
+       "03:53",
+       "{At the door}“You went in and I was left upstairs. Then you forgot. For a year, the steps on your ceiling were mine.”\nAt four the elevator will close.\nThe key is in your palm. This home isn’t yours."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Did I push Mr. Nihat?”",
+      "6b"
+     ],
+     [
+      "Go back to the mirror, remember",
+      "6b"
+     ]
+    ]
+   },
    "G1": {
     "ad": "One year ago tonight",
     "k": [
@@ -1040,14 +1312,14 @@ const HIKAYE={
       [
        54,
        "23:13",
-       "Inside, in Mr. Nihat’s handwriting:\n“Do not open the door to the one who wears his watch on the right. If anything happens to me, it was no accident.”"
+       "There’s a note inside the envelope.\n{Mr. Nihat’s note}“Do not open the door to the one who wears his watch on the right. If anything happens to me, it was no accident.”"
       ]
      ],
      [
       [
        55,
        "23:14",
-       "The basement door creaks. Mr. Halit, the building manager, steps out. His hands are wet. The keys to every apartment hang from his belt.\n“You’re late,” he says. “What’s that in your hand?”"
+       "The basement door creaks. Mr. Halit, the building manager, steps out. His hands are wet. The keys to every apartment hang from his belt.\n{Mr. Halit, manager}“You’re late. What’s that in your hand?”"
       ]
      ]
     ],
@@ -1069,12 +1341,12 @@ const HIKAYE={
       [
        56,
        "23:15",
-       "He reads it. The color leaves his face.\n“Just old paper. I’ll toss it,” he says, and crumples it into his own pocket.\nThen, for a second, he looks at your wrist."
+       "Mr. Halit reads it. The color leaves his face.\n{Mr. Halit, manager}“Just old paper. I’ll toss it.”\nHe crumples it into his own pocket. Then, for a second, he looks at your wrist."
       ],
       [
        57,
        "23:15",
-       "“Just a bill,” you say.\nMr. Halit looks at the bulge in your pocket. Then at your wrist.\n“Lock your door tonight,” he says."
+       "{You}“Just a bill.”\nMr. Halit looks at the bulge in your pocket. Then at your wrist.\n{Mr. Halit, manager}“Lock your door tonight.”"
       ]
      ],
      [
@@ -1124,7 +1396,7 @@ const HIKAYE={
       [
        62,
        "23:24",
-       "The last entry is a year old:\n“Number nine. New strap. Left wrist.”\nThe next page has been torn out."
+       "The last entry is a year old.\n{Mr. Nihat’s ledger}“Number nine. New strap. Left wrist.”\nThe next page has been torn out."
       ],
       [
        63,
@@ -1157,7 +1429,7 @@ const HIKAYE={
       [
        67,
        "23:40",
-       "A knock. You look through the peephole.\nMr. Halit, holding a flashlight. He’s smiling, but his eyes are on your lock.\n“I saw your light. Are you all right?”"
+       "A knock. You look through the peephole. Mr. Halit, holding a flashlight. He’s smiling, but his eyes are on your lock.\n{Mr. Halit, manager}“I saw your light. Are you all right?”"
       ]
      ]
     ],
@@ -1179,7 +1451,7 @@ const HIKAYE={
       [
        68,
        "23:42",
-       "“Impossible,” he says. “I’m the only one with a key to every door in this building.”\nYou both realize what he just said. At the same moment."
+       "{You}“Someone’s been in here.”\n{Mr. Halit, manager}“Impossible. I’m the only one with a key to every door in this building.”\nYou both realize what he just said. At the same moment."
       ],
       [
        69,
@@ -1234,7 +1506,7 @@ const HIKAYE={
       [
        1,
        "03:00",
-       "“Nar Building, number nine?” says the woman on the line. “You called us just a moment ago.”\nYou hang up. You drift off.\nWhen you open your eyes the room is dark. You don’t know what woke you."
+       "{Police}“Nar Building, number nine? You called us just a moment ago.”\nYou hang up. You drift off.\nWhen you open your eyes the room is dark. You don’t know what woke you."
       ],
       [
        74,
@@ -1282,56 +1554,6 @@ const HIKAYE={
      ]
     ]
    },
-   "2": {
-    "ad": "You answered",
-    "k": [
-     [
-      [
-       6,
-       "03:02",
-       "First, breathing.\nThen someone speaks. Word by word, in your voice:\n“Do not open the door.”"
-      ]
-     ],
-     [
-      [
-       7,
-       "03:03",
-       "“Who are you?”\n“The chain is off your door. Go and put it on.”\n[4=0]You step into the hall. The chain really is off, swinging loose.\n[4=1]You step into the hall. The chain you put on yourself is off, swinging loose."
-      ]
-     ],
-     [
-      [
-       8,
-       "03:04",
-       "You put the chain on. Your fingers are shaking.\n“Now there’ll be a knock,” says the voice. “Three times.”"
-      ]
-     ],
-     [
-      [
-       9,
-       "03:05",
-       "Knock.\nKnock.\nKnock."
-      ]
-     ],
-     [
-      [
-       10,
-       "03:06",
-       "You look through the peephole. The hallway is empty. On the doormat lies a phone, its screen lit.\n“You looked, didn’t you?” says the voice. Then silence. The line is still open."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Who killed Mr. Nihat?”",
-      "2b"
-     ],
-     [
-      "Stay quiet and listen",
-      "2b"
-     ]
-    ]
-   },
    "2b": {
     "ad": "The flashlight",
     "k": [
@@ -1339,7 +1561,7 @@ const HIKAYE={
       [
        75,
        "03:06",
-       "A long, long silence on the line.\n“The one who killed him,” says the voice, “is standing at that door right now.”"
+       "{You}“Who killed Mr. Nihat?”\nA long, long silence on the line.\n{Voice on the phone}“The one who killed him is standing at that door right now.”"
       ],
       [
        76,
@@ -1351,7 +1573,7 @@ const HIKAYE={
       [
        77,
        "03:07",
-       "A light on the stairs. Step, scrape. Step, scrape.\nMr. Halit is coming up with his flashlight.\n[3=0]“You said someone broke in,” he calls. “I came to check.”\n[3=1]“I know you’re home,” he calls."
+       "A light on the stairs. Step, scrape. Step, scrape.\nMr. Halit is coming up with his flashlight.\n[3=0]{Mr. Halit, manager}“You said someone broke in. I came to check.”\n[3=1]{Mr. Halit, manager}“I know you’re home.”"
       ]
      ],
      [
@@ -1365,14 +1587,14 @@ const HIKAYE={
       [
        79,
        "03:07",
-       "“It came like this last year too!” he shouts. “Nihat heard it and went up. Don’t open that door!”\nThe flashlight falls from his hand. He runs."
+       "{Mr. Halit, manager}“It came like this last year too! Nihat heard it and went up. Don’t open that door!”\nThe flashlight falls from his hand. He runs."
       ]
      ],
      [
       [
        80,
        "03:08",
-       "“You heard him,” says the voice on the phone. “Everyone’s telling you not to open it.”\nThere’s a small smile in that voice.\nYour hand is already on the chain."
+       "{Voice on the phone}“You heard him. Everyone’s telling you not to open it.”\nThere’s a small smile in that voice.\nYour hand is already on the chain."
       ]
      ]
     ],
@@ -1387,56 +1609,6 @@ const HIKAYE={
      ]
     ]
    },
-   "3": {
-    "ad": "You didn’t answer",
-    "k": [
-     [
-      [
-       11,
-       "03:03",
-       "You don’t answer. It rings seven times and stops.\nAt that moment the footsteps on the ceiling start again. This time they’re in a hurry."
-      ]
-     ],
-     [
-      [
-       12,
-       "03:04",
-       "The steps move toward the door. Upstairs, a door opens. A door closes.\nThen a low hum. The elevator that’s been broken for three weeks is running."
-      ]
-     ],
-     [
-      [
-       13,
-       "03:05",
-       "The elevator stops on your floor.\n[4=0]You put the chain on. At that very moment, a knock.\n[4=1]The chain you put on last night is off. You put it back. At that very moment, a knock."
-      ]
-     ],
-     [
-      [
-       14,
-       "03:06",
-       "“It’s me,” says someone outside. “Open up.”\nIt’s your voice."
-      ]
-     ],
-     [
-      [
-       15,
-       "03:07",
-       "Your shoulder hits the frame on the wall. A photo of you, taken the day you moved in.\nIn the photo the watch is on your left wrist.\n[2=0]Mr. Nihat’s ledger said left, too.\nYou always wear it on the right."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Tell me your name”",
-      "3b"
-     ],
-     [
-      "Look under the door",
-      "3b"
-     ]
-    ]
-   },
    "3b": {
     "ad": "The back of a head",
     "k": [
@@ -1444,7 +1616,7 @@ const HIKAYE={
       [
        81,
        "03:08",
-       "He says your name. Your last name, the street where you were born.\n“My turn,” he says. “What was your dog called when you were a kid?”\nYou open your mouth. Nothing comes."
+       "He says your name. Your last name, the street where you were born.\n{At the door}“My turn. What was your dog called when you were a kid?”\nYou open your mouth. Nothing comes."
       ],
       [
        82,
@@ -1463,21 +1635,21 @@ const HIKAYE={
       [
        84,
        "03:09",
-       "[3=0]“You said someone broke in, so I came,” says Mr. Halit.\n[3=1]“I thought you were out,” says Mr. Halit.\nThen his voice shakes: “Weren’t you… inside?”\nThe flashlight hits the floor. Footsteps flee down the stairs."
+       "[3=0]{Mr. Halit, manager}“You said someone broke in, so I came.”\n[3=1]{Mr. Halit, manager}“I thought you were out.”\nHe sees who is at the door. His voice shakes.\n{Mr. Halit, manager}“Weren’t you… inside?”\nThe flashlight hits the floor. Footsteps flee down the stairs."
       ]
      ],
      [
       [
        85,
        "03:09",
-       "“I won’t touch him,” says the one at the door. “I never touched Mr. Nihat either.”\nA sheet of paper slides under the door.\n[2=0]The missing page of the ledger.\n[2=1]Torn out of a ledger."
+       "{At the door}“I won’t touch him. I never touched Mr. Nihat either.”\nA sheet of paper slides under the door.\n[2=0]The missing page of the ledger.\n[2=1]Torn out of a ledger."
       ]
      ],
      [
       [
        86,
        "03:09",
-       "Mr. Nihat’s last entry: “A year ago tonight someone stood at number nine’s door. The very image of number nine. Only his watch was on the right.”\nYou look at the hand holding the page."
+       "{Mr. Nihat’s ledger}“A year ago tonight someone stood at number nine’s door. The very image of number nine. Only his watch was on the right.”\nYou look at the hand holding the page."
       ]
      ]
     ],
@@ -1492,56 +1664,6 @@ const HIKAYE={
      ]
     ]
    },
-   "4": {
-    "ad": "You opened the door",
-    "k": [
-     [
-      [
-       16,
-       "03:08",
-       "You take off the chain and open the door.\nNo one in the hallway. The phone on the doormat is just like yours. Even the crack in the screen is the same."
-      ]
-     ],
-     [
-      [
-       17,
-       "03:09",
-       "You bend down to pick it up. One foot outside.\n“I told you not to open it,” says the voice.\nNot from the phone. From right behind you."
-      ]
-     ],
-     [
-      [
-       18,
-       "03:09",
-       "The door closes. Inside, the chain slides on.\nYou are out here. He is in your home."
-      ]
-     ],
-     [
-      [
-       19,
-       "03:11",
-       "“I knew that if I said don’t, you would,” he says through the door. “Last year I opened it too.”\n“At four the elevator closes. Whoever lets go of the door stays up there, one more year.”"
-      ]
-     ],
-     [
-      [
-       20,
-       "03:51",
-       "You’ve been at the door for forty minutes. He’s gripping the handle from inside, as if he were afraid.\n“The spare key is upstairs,” he says. “In the kitchen drawer. The elevator is waiting for you.”\nIn the elevator, the button for six is lit. The building has five floors."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Did you push Mr. Nihat?”",
-      "4b"
-     ],
-     [
-      "Call out to Mr. Halit",
-      "4b"
-     ]
-    ]
-   },
    "4b": {
     "ad": "The loupe",
     "k": [
@@ -1549,12 +1671,12 @@ const HIKAYE={
       [
        87,
        "03:51",
-       "A long silence behind the door.\n“I was in the elevator,” he says. “I saw who pushed him.”\nThen, slowly: “You were there too.”"
+       "{You}“Did you push Mr. Nihat?”\nA long silence.\n{Inside}“I was in the elevator. I saw who pushed him. You were there too.”"
       ],
       [
        88,
        "03:51",
-       "You call down the stairwell. At the very bottom, a flashlight stirs.\n“You called out like that last year too!” shouts Mr. Halit. “That’s the voice Nihat went up for!”"
+       "You call down the stairwell. At the very bottom, a flashlight stirs.\n{Mr. Halit, manager}“You called out like that last year too! That’s the voice Nihat went up for!”"
       ]
      ],
      [
@@ -1575,14 +1697,14 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you.\nIt was describing you."
+       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
       ]
      ],
      [
       [
        92,
        "03:53",
-       "“You’re running out of time,” he says behind the door.\nYou suspected Mr. Halit. All he was hiding was a missing signature.\nThe elevator light begins to flicker."
+       "{Inside}“You’re running out of time.”\nYou suspected Mr. Halit. All he was hiding was a missing signature.\nThe elevator light begins to flicker."
       ]
      ]
     ],
@@ -1597,56 +1719,6 @@ const HIKAYE={
      ]
     ]
    },
-   "5": {
-    "ad": "Both sides of the door",
-    "k": [
-     [
-      [
-       21,
-       "03:10",
-       "You are on two sides of one door. Between you, a few inches of wood and a chain.\nThe one on the other side breathes when you breathe."
-      ]
-     ],
-     [
-      [
-       22,
-       "03:14",
-       "A key turns in the lock. He has one too.\nThe door opens until the chain pulls tight. An eye looks at you through the gap.\nYour eye."
-      ]
-     ],
-     [
-      [
-       23,
-       "03:20",
-       "“This building has a sixth floor,” he says. “One night a year, for one hour. I live there.”\nHe pauses.\n“You do, I mean.”"
-      ]
-     ],
-     [
-      [
-       24,
-       "03:35",
-       "“At four the elevator closes. Whoever lets go of the door stays up there, one more year.”\nHis fingers reach in through the gap. Ice cold."
-      ]
-     ],
-     [
-      [
-       25,
-       "03:52",
-       "“If you don’t take off the chain, I’ll understand. I wouldn’t either.”\nHis voice trembles.\n“But we’ve never tried both of us staying inside.”"
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “What happened to Mr. Nihat?”",
-      "5b"
-     ],
-     [
-      "Touch his fingers",
-      "5b"
-     ]
-    ]
-   },
    "5b": {
     "ad": "The witness",
     "k": [
@@ -1654,19 +1726,19 @@ const HIKAYE={
       [
        93,
        "03:52",
-       "His finger points at the elevator.\n“Mr. Nihat was holding it open so I could get off. It was one minute to four.”\n“Someone pushed him. Someone who came out of this apartment.”"
+       "{You}“What happened to Mr. Nihat?”\nHis finger points at the elevator.\n{At the door}“He was holding it open so I could get off. It was one minute to four. Someone pushed him. Someone who came out of this apartment.”"
       ],
       [
        94,
        "03:52",
-       "Ice cold. But the pulse beats exactly with yours.\n“His hand was cold too,” he says. “Mr. Nihat’s. He reached for me. I was too late.”"
+       "Ice cold. But the pulse beats exactly with yours.\n{At the door}“Mr. Nihat’s hand was cold too. He reached for me. I was too late.”"
       ]
      ],
      [
       [
        95,
        "03:53",
-       "He holds out his palm through the gap. In it, a watchmaker’s loupe, the glass cracked.\n“It fell into the elevator that night,” he says. “I’ve kept it for a year. Hold it to your wrist.”"
+       "He holds out his palm through the gap. In it, a watchmaker’s loupe, the glass cracked.\n{At the door}“It fell into the elevator that night. I’ve kept it for a year. Hold it to your wrist.”"
       ]
      ],
      [
@@ -1680,14 +1752,14 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you.\nIt was describing you."
+       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
       ]
      ],
      [
       [
        96,
        "03:54",
-       "He pushes a carnation in over the threshold.\n“It was by the elevator. Mr. Halit left it. All he’s guilty of is a missing signature. He searched your place for the other copy.”\n“The rest, you know by now.”"
+       "He pushes a carnation in over the threshold.\n{At the door}“It was by the elevator. Mr. Halit left it. All he’s guilty of is a missing signature. He searched your place for the other copy. The rest, you know by now.”"
       ]
      ]
     ],
@@ -1702,56 +1774,6 @@ const HIKAYE={
      ]
     ]
    },
-   "6": {
-    "ad": "You looked at the photo",
-    "k": [
-     [
-      [
-       26,
-       "03:10",
-       "You hold the frame under the lamp. The face is your face.\nBut the hair is parted on the other side. The scar is on the other eyebrow."
-      ]
-     ],
-     [
-      [
-       27,
-       "03:16",
-       "You run to the photos on the fridge. A vacation, a birthday, an office dinner.\nIn every one, the watch is on the left.\nIn every one, you’re the one who’s backwards."
-      ]
-     ],
-     [
-      [
-       28,
-       "03:24",
-       "You stand in front of the mirror. The one in the mirror is exactly the one in the photos.\nYou put your hand on your chest.\nYour heart is beating on the right."
-      ]
-     ],
-     [
-      [
-       29,
-       "03:33",
-       "“So you’ve noticed,” says the one at the door. “A year ago tonight, you were the one who knocked.”\n“I opened.”"
-      ]
-     ],
-     [
-      [
-       30,
-       "03:53",
-       "“You went in and I was left upstairs. Then you forgot. For a year, the steps on your ceiling were mine.”\nAt four the elevator will close.\nThe key is in your palm. This home isn’t yours."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Did I push Mr. Nihat?”",
-      "6b"
-     ],
-     [
-      "Go back to the mirror, remember",
-      "6b"
-     ]
-    ]
-   },
    "6b": {
     "ad": "The strap",
     "k": [
@@ -1759,12 +1781,12 @@ const HIKAYE={
       [
        97,
        "03:53",
-       "The one behind the door doesn’t answer.\nThat is answer enough."
+       "{You}“Did I push Mr. Nihat?”\nThe one behind the door doesn’t answer.\nThat is answer enough."
       ],
       [
        98,
        "03:53",
-       "The fog clears. What’s in the mirror isn’t tonight. It’s that night.\nBehind you an old man is holding the elevator door.\n“Let him come down,” he says. “You are not him.”"
+       "The fog clears. What’s in the mirror isn’t tonight. It’s that night.\nBehind you an old man is holding the elevator door.\n{Mr. Nihat}“Let him come down. You are not him.”"
       ]
      ],
      [
@@ -1778,14 +1800,14 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you.\nIt was describing you."
+       "Your hands remember before you do. A wool coat. An old shoulder. Then, all at once, no weight.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
       ]
      ],
      [
       [
        96,
        "03:54",
-       "A carnation is pushed in under the door.\n“Mr. Halit left it. He skipped the maintenance, so he thinks he killed Mr. Nihat himself.”\n“Who’s going to tell him the truth?”"
+       "A carnation is pushed in under the door.\n{At the door}“Mr. Halit left it. He skipped the maintenance, so he thinks he killed Mr. Nihat himself. Who’s going to tell him the truth?”"
       ]
      ],
      [
@@ -1835,14 +1857,14 @@ const HIKAYE={
       [
        34,
        "03:00",
-       "You never open the curtains. Every night you make one mark.\n[4=0]Once, you call the police. “Nar Building, number nine?” says the woman. “Please wait.” No one comes.\n[4=1]Every night, someone below puts the chain on and checks it twice.\nOn the three hundred and sixty-fifth night, it’s three o’clock."
+       "You never open the curtains. Every night you make one mark.\n[4=0]Once, you call the police.\n[4=0]{Police}“Nar Building, number nine? Please wait.”\n[4=0]No one comes.\n[4=1]Every night, someone below puts the chain on and checks it twice.\nOn the three hundred and sixty-fifth night, it’s three o’clock."
       ]
      ],
      [
       [
        35,
        "03:02",
-       "You pick up the phone. You dial your own number.\nA sleepy breath. Your voice.\nYou know exactly what you’re going to say:\n“Do not open the door.”"
+       "You pick up the phone. You dial your own number.\nA sleepy breath. Your voice. You know exactly what you’re going to say.\n{You}“Do not open the door.”"
       ]
      ]
     ],
@@ -1862,7 +1884,7 @@ const HIKAYE={
       [
        37,
        "03:59",
-       "“Let go,” he says in your voice. “We both know who pushed Mr. Nihat.”\nYou don’t let go."
+       "{The other side}“Let go. We both know who pushed Mr. Nihat.”\nThe voice is yours. You don’t let go."
       ]
      ],
      [
@@ -1883,7 +1905,7 @@ const HIKAYE={
       [
        40,
        "09:30",
-       "In the morning the elevator man shows you his log. “Broke down last year too. Reported at six minutes past four.”\nThe caller’s number is yours.\nBut they didn’t find Mr. Nihat until seven.\n[1=0]Mr. Halit, the crumpled note in his hand, is looking at your wrist.\n[1=1]The note is still in your pocket. Mr. Halit is looking at your wrist."
+       "In the morning the elevator man shows you his log.\n{Elevator man}“Broke down last year too. Reported at six minutes past four.”\nThe caller’s number is yours. But they didn’t find Mr. Nihat until seven.\n[1=0]Mr. Halit, the crumpled note in his hand, is looking at your wrist.\n[1=1]The note is still in your pocket. Mr. Halit is looking at your wrist."
       ]
      ]
     ],
@@ -1917,14 +1939,14 @@ const HIKAYE={
       [
        44,
        "08:00",
-       "One day you go to work, the next day he does.\n[1=0]Mr. Halit touches the note in his pocket and asks:\n[1=1]You burned the note together that night. Only Mr. Halit asks:\n“Are you left-handed on some days? I’m a lefty. I can tell.”"
+       "One day you go to work, the next day he does.\n[1=0]Mr. Halit touches the note in his pocket.\n[1=1]You burned the note together that night. Mr. Halit asks anyway.\n{Mr. Halit, manager}“Are you left-handed on some days? I’m a lefty. I can tell.”"
       ]
      ],
      [
       [
        45,
        "03:00",
-       "A year later you both wake at the same moment. Footsteps on the ceiling. Two people’s, this time.\n[2=0]Now and then a ticking, like a clock being wound.\n[2=1]Downstairs, every clock stops at once.\nThe phone rings. You look at each other: “Your call?”"
+       "A year later you both wake at the same moment. Footsteps on the ceiling. Two people’s, this time.\n[2=0]Now and then a ticking, like a clock being wound.\n[2=1]Downstairs, every clock stops at once.\nThe phone rings. You look at each other.\n{Both of you}“Your call?”"
       ]
      ]
     ],
@@ -1944,14 +1966,14 @@ const HIKAYE={
       [
        47,
        "03:57",
-       "For a moment you stand side by side on the threshold.\n“Are you angry?”\n“I was, for a long time,” he says. “Then I got used to the footsteps.”\n“And Mr. Nihat?” he says. You don’t answer."
+       "For a moment you stand side by side on the threshold.\n{You}“Are you angry?”\n{At the door}“I was, for a long time. Then I got used to the footsteps. And Mr. Nihat?”\nYou don’t answer."
       ]
      ],
      [
       [
        48,
        "03:59",
-       "You step into the elevator and press six. The light is on in your home. In his home.\nThe paper you left is on the table:\n“I pushed Mr. Nihat. Mr. Halit is not to blame.”"
+       "You step into the elevator and press six. The light is on in your home. In his home.\nThe paper you left is on the table.\n{Your note}“I pushed Mr. Nihat. Mr. Halit is not to blame.”"
       ]
      ],
      [
@@ -1971,6 +1993,28 @@ const HIKAYE={
     ],
     "son": 1
    }
+  },
+  "ozet": {
+   "A": [
+    "A year ago you came down from upstairs and took the owner’s place. You pushed Mr. Nihat down the elevator shaft, too. Then you forgot it all.",
+    "Tonight you got into the elevator. At four the way closed and you were left upstairs. The owner went home.",
+    "Now you are the one calling down. That was the phone call at the start of the story."
+   ],
+   "B": [
+    "The one at the door was the real owner. A year ago you took his place, and you pushed Mr. Nihat down the elevator shaft.",
+    "You didn’t let him have the door. At four he was left upstairs for one more year.",
+    "The home is yours. But the log shows it was you who called the elevator company that night. Now Mr. Halit suspects you."
+   ],
+   "C": [
+    "The one at the door was the real owner. A year ago you took his place, and you pushed Mr. Nihat down the elevator shaft.",
+    "You took off the chain and let him in. At four the way closed and you both stayed in this home.",
+    "To everyone else you look like one person. You both know about the crime, and you both keep silent."
+   ],
+   "D": [
+    "This home wasn’t yours. A year ago you came down from upstairs and took the owner’s place. You pushed Mr. Nihat down the elevator shaft, too.",
+    "You gave back the key. You left a written confession, and Mr. Halit was cleared.",
+    "He went home, and so did you: to your own place on the sixth floor."
+   ]
   }
  }
 };

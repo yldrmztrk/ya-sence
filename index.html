@@ -66,7 +66,6 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 <p><span id="k1"></span><br><span id="k2"></span></p><p class="kader t" data-t="kader"></p>
 <button id="go" data-t="basla"></button>
 <button id="cont" class="q" data-t="devamet" hidden></button>
-<button id="toAna" class="q" data-t="hikayeler"></button>
 </div></main>
 
 <main id="read" hidden>
@@ -77,7 +76,7 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 #pic,#pic2{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#pic2{opacity:0}#pic2.gel{opacity:1;transition:opacity .35s 2.2s}
 #sahne.gir #pic{animation:gir .5s both}@keyframes gir{from{opacity:0;transform:scale(1.025)}}
 #saat{position:absolute;z-index:1;left:14px;top:8px;font-size:24px;padding:5px 10px 3px;color:var(--lit)}
-#yazi{margin:-14px 14px 0;position:relative;padding:12px 15px;font-size:clamp(19px,5.1vw,22px);line-height:1.28;font-weight:600;cursor:pointer}#yazi p+p{margin-top:.4em}
+#yazi{margin:-14px 14px 0;position:relative;padding:12px 15px;font-size:clamp(19px,5.1vw,22px);line-height:1.28;font-weight:600;cursor:pointer}#yazi p+p{margin-top:.4em}#yazi b{color:var(--lit);font-weight:700}
 .alt2{display:flex;gap:10px;padding:16px 14px 0}.alt2 #next{flex:1}.alt2 .q{padding-inline:14px}
 </style>
 <div class="bar" id="bar" aria-hidden="true"></div>
@@ -99,27 +98,25 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 
 <main id="end" class="sayfa" hidden>
 <style>
-#end{position:relative}#eson{position:absolute;inset:0 0 auto;width:100%;aspect-ratio:4/5;object-fit:cover;opacity:.62;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent)}
+#end{position:relative}#eson{position:absolute;inset:0 0 auto;width:100%;aspect-ratio:4/5;object-fit:cover;opacity:.72;-webkit-mask-image:linear-gradient(#000 35%,transparent 92%);mask-image:linear-gradient(#000 35%,transparent 92%)}
 #end>*:not(#eson){position:relative}
-.bitti{display:grid;gap:8px;padding-top:min(62vw,370px);text-shadow:0 2px 10px #000,0 0 3px #000}.belki{font-size:24px}#eoz{font-size:20px;font-weight:600;max-width:40ch}
-.aklinda{padding:14px 16px}.aklinda b{display:block;color:var(--lit)}
-.ends{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.ends div{background:var(--deep);border-radius:5px;padding:14px;min-height:104px;display:flex;align-items:center;color:var(--soft)}
-.ends .f{align-items:flex-end;color:#fff;font-weight:700;font-size:21px;background:center 30%/cover;box-shadow:inset 0 0 0 2px var(--lit);text-shadow:0 1px 4px #000,0 0 10px #000}
+.bitti{display:grid;gap:8px;padding-top:min(56vw,330px);text-shadow:0 2px 10px #000,0 0 3px #000}.belki{font-size:19px;font-weight:600}
+.neoldu{padding:16px;display:grid;gap:10px}.neoldu h2{font-size:24px;color:var(--lit)}.neoldu .akl{border-top:1px solid #3b6a6b;padding-top:12px}.neoldu .akl b{color:var(--lit)}
 .kars{padding:16px;display:grid;gap:8px}.kars .t{font-size:24px}
-.sfa{background:#fff8e8;color:#2b1c08;border-radius:8px;padding:18px;display:grid;grid-template-columns:72px 1fr;gap:8px 14px;align-items:center}
-.sfa img{width:72px}.sfa .t{font-size:25px}.sfa .qr{grid-column:1/-1;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.sfa .qr>.btn{flex:1 1 170px;background:#6b3f12;color:#fff}
-.qr svg{display:block;width:132px;height:132px;background:#fff;border-radius:4px}
+#cnt{margin-top:10px;font-size:20px;font-weight:700}
+.ends{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ends div{display:grid;align-content:start;gap:6px;font-size:15px;line-height:1.15;color:var(--soft);text-align:center}
+.ends i{display:grid;place-items:center;aspect-ratio:3/4;border-radius:5px;background:var(--deep) center 30%/cover;font:800 30px/1 Archivo,Arial,sans-serif;color:#3b6a6b;box-shadow:inset 0 0 0 1px #24494b}
+.ends .f{color:var(--ink);font-weight:700}.ends .f i{box-shadow:inset 0 0 0 2px var(--cer)}.ends .bu{color:var(--lit)}.ends .bu i{box-shadow:inset 0 0 0 3px var(--lit)}
+#kutuN{font-size:16px;color:var(--soft);text-align:center}
 </style>
-<img id="eson" alt=""><div class="bitti"><p data-t="bitti"></p><h1 id="ename"></h1><p id="eoz"></p><p class="t belki" data-t="belki"></p></div>
-<p class="kutu aklinda"><b data-t="aklinda"></b><span id="ipucu"></span></p>
+<img id="eson" alt=""><div class="bitti"><p data-t="bitti"></p><h1 id="ename"></h1><p class="belki" data-t="belki"></p></div>
+<div class="kutu neoldu"><h2 data-t="neoldu"></h2><div id="eoz" style="display:grid;gap:10px"></div><p class="akl"><b data-t="aklinda"></b> <span id="ipucu"></span></p></div>
 <div class="kutu kars" id="kars" hidden></div>
-<p id="cnt"></p><div class="ends" id="ends"></div>
-<button id="kutuB"></button><button id="again" data-t="tekrar"></button>
+<button id="again" data-t="tekrar"></button>
 <div class="row"><button id="redo" class="q" data-t="sonkarar"></button><button id="ePay" class="q" data-t="oner"></button></div>
-<div class="row"><button id="eArs" class="q" data-t="sonlarim"></button><button id="ehome" class="q" data-t="kapak"></button></div>
-<div class="sfa"><img src="sfa.png" alt=""><div><p class="t">Sun Flower Apps</p><p data-t="sfa"></p></div>
-<div class="qr"><div id="qrS"></div><a class="btn" href="https://yldrmztrk.github.io/" target="_blank" rel="noopener" data-t="tani"></a></div></div>
+<p id="cnt"></p><div class="ends" id="ends"></div>
+<button id="kutuB" data-t="kutuA"></button><p id="kutuN" data-t="kutuK"></p>
 </main>
 
 <main id="kutu" class="sayfa" hidden>
@@ -130,12 +127,12 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 </style>
 <h1 data-t="kutu1"></h1><p id="kutu2"></p><p class="vur" data-t="kutu3"></p><div id="gEvren"></div>
 <h2 data-t="kutu4"></h2><p id="kutu5"></p><div id="gMetin"></div>
-<button id="gHome" data-t="kapak"></button><button id="gBack" class="q" data-t="sonlarim"></button></main>
+<button id="gHome" data-t="kapak"></button></main>
 
 <main id="ars" class="sayfa" hidden>
 <style>
 #arsH,#arsH section{display:grid;gap:12px}#arsH{gap:30px}.liste{display:grid;gap:8px;margin:0;padding:0;list-style:none}.liste>li{background:var(--deep);border-radius:5px;padding:12px 14px}
-.liste b{display:block;font-size:21px;color:var(--lit)}.liste summary{cursor:pointer;padding:10px 0 4px;color:var(--soft)}.liste ol{margin:4px 0 0;padding-left:26px}
+.liste b{display:block;font-size:21px;color:var(--lit)}.liste summary{cursor:pointer;padding:10px 0 4px;color:var(--soft)}.liste ol{margin:4px 0 0;padding-left:26px}.liste details p{margin:6px 0}.liste h3{margin:12px 0 0;font-size:17px;color:var(--lit)}
 .raf{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center}.raf img{width:96px;border:2px solid #000}
 </style>
 <h1 data-t="sonlarim"></h1>
@@ -153,7 +150,19 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 <label><span data-t="rumuz"></span><input id="nick2" maxlength="20" autocomplete="off" enterkeyhint="done"></label>
 <section><h2 id="dilb" data-t="dil"></h2><div id="dil" role="group" aria-labelledby="dilb"><button id="dtr" lang="tr">Türkçe</button><button id="den" lang="en">English</button></div></section>
 <button id="toPay" data-t="oner"></button>
+<button id="toHak" class="q" data-t="hak"></button>
 <p class="ver"><span data-t="dilad"></span> · <span data-t="surum"></span></p></main>
+
+<main id="hak" class="sayfa" hidden>
+<style>
+#hak>p{max-width:46ch}.sfa{background:#fff8e8;color:#2b1c08;border-radius:8px;padding:18px;display:grid;grid-template-columns:72px 1fr;gap:8px 14px;align-items:center}
+.sfa img{width:72px}.sfa .t{font-size:25px}.sfa .qr{grid-column:1/-1;display:flex;gap:14px;align-items:center;flex-wrap:wrap}.sfa .qr>.btn{flex:1 1 140px;background:#6b3f12;color:#fff}
+.qr svg{display:block;width:132px;height:132px;background:#fff;border-radius:4px}
+</style>
+<h1 data-t="hak"></h1><p data-t="hak1"></p><p data-t="hak2"></p>
+<div class="sfa"><img src="sfa.png" alt=""><div><p class="t">Sun Flower Apps</p><p data-t="sfa"></p></div>
+<div class="qr"><div id="qrS"></div><a class="btn" href="https://yldrmztrk.github.io/" target="_blank" rel="noopener" data-t="tani"></a></div></div>
+<button id="hGeri" class="q" data-t="ayarlar"></button></main>
 
 <main id="pay" class="sayfa" hidden>
 <style>#pay label{display:grid;gap:6px;font-weight:600}.mesaj{padding:14px}#pay .qr svg{width:220px;height:220px}#pay .qr{justify-self:center}</style>
@@ -172,7 +181,7 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 #menu button{display:grid;justify-items:center;gap:4px;min-height:58px;padding:9px 4px 8px;background:none;border-radius:0;color:var(--soft);font-size:15px;font-weight:600;line-height:1.1}
 #menu button[aria-current]{color:var(--lit)}#menu button:focus-visible{outline-offset:-4px}
 #menu svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-body.menulu :is(#ana,#ars,#ayar,#pay){padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+body.menulu :is(#ana,#cover,#end,#kutu,#ars,#ayar,#pay,#hak){padding-bottom:calc(74px + env(safe-area-inset-bottom))}
 </style>
 <div><button id="mAna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span data-t="hikayeler"></span></button>
 <button id="toArs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 4.500c4-2 7 2 12 0v9c-5 2-8-2-12 0"/></svg><span data-t="sonlarim"></span></button>
@@ -180,36 +189,36 @@ body.menulu :is(#ana,#ars,#ayar,#pay){padding-bottom:calc(74px + env(safe-area-i
 <script src="qr.js"></script><script src="hikaye.js"></script><script src="hikaye2.js"></script>
 <script>
 {
-const SURUM='0.9.11',SITE='https://yldrmztrk.github.io/ya-sence/';
+const SURUM='0.9.12',SITE='https://yldrmztrk.github.io/ya-sence/';
 // Her hikâyenin kaydı ayrı anahtarda durur. Üst Kat'ın anahtarı değişmedi, eski kayıtlar açılır. on: arkadaş linkinin başı.
 const HK={ust:{key:'sence-ust-kat-9',m:HIKAYE,en:EN_RESIM,yer:'',on:'a'},vapur:{key:'sence-son-vapur',m:HIKAYE2,en:EN_RESIM2,yer:'v/',on:'b'}},HS=Object.keys(HK),ORTAK='sence-ortak';
 const EKI=['','1’ini','2’sini','3’ünü'];
 const T={
-tr:{ozet1:'Gece üç. Telefonun çalıyor. Arayan sensin.',hikayeler:'Hikâyeler',ozet2:'Üç yolcu bindi. Sen dört kişi sayıyorsun.',kader:'Kader senin ellerinde.',basla:'Başla',devamet:'Kaldığım yerden devam et',sonlarim:'Sonlarım',ayarlar:'Ayarlar',dil:'Dil',dilad:'Türkçe',merhaba:a=>`Merhaba, ${a}`,adinne:'Merhaba, adın ne?',oner:'Arkadaşına öner',surum:'Sürüm '+SURUM,geri:'Geri',devam:'Devam',kapak:'Kapak',yasence:'Ya Sence?',sonkare:'Son kareye dön',
-bitti:'Hikâyen böyle bitti:',belki:'Belki de kader senin ellerindeydi.',aklinda:'Aklında kalsın',tekrar:'Hikâyeyi tekrar başlat',sonkarar:'Son karara dön',sfa:'İşletmenize özel iPhone uygulamaları',tani:'Bizi tanı',
+tr:{ozet1:'Gece üç. Telefonun çalıyor. Arayan sensin.',hikayeler:'Hikâyeler',ozet2:'Üç yolcu bindi. Sen dört kişi sayıyorsun.',kader:'Kader senin ellerinde.',basla:'Başla',devamet:'Kaldığım yerden devam et',sonlarim:'Sonlarım',ayarlar:'Ayarlar',neoldu:'Ne oldu?',hak:'Hakkımızda',hak1:'Ya Sence? okuyanın kararlarıyla değişen, resimli gerilim hikâyeleridir. Kahraman sensin, her şeyi kendi gözünden görürsün.',hak2:'Tek bir gerçek son yok. Her karar seni başka bir evrene götürür.',dil:'Dil',dilad:'Türkçe',merhaba:a=>`Merhaba, ${a}`,adinne:'Merhaba, adın ne?',oner:'Arkadaşına öner',surum:'Sürüm '+SURUM,geri:'Geri',devam:'Devam',kapak:'Kapak',yasence:'Ya Sence?',sonkare:'Son kareye dön',
+bitti:'Hikâyen böyle bitti:',belki:'Belki de kader senin ellerindeydi.',aklinda:'Aklında kalsın:',tekrar:'Hikâyeyi tekrar başlat',sonkarar:'Son karara dön',sfa:'İşletmenize özel iPhone uygulamaları',tani:'Bizi tanı',
 kutuK:'Kutu kapalı. 4 evreni de görünce açılır',kutuA:'Kutuyu aç',kutu1:'Kutuyu açtın',kutu3:'Dördü de oldu. Hiçbiri öbüründen daha gerçek değil.',kutu4:'Dört evrende de değişmeyen tek gece',getiren:x=>`Seni buraya getiren son karar: “${x}”`,
 yolda:'Yeni hikâyeler yolda.',bos:'Henüz bir son bulmadın. Hikâyeyi bitirince burada birikecek.',yedek:'Yedek linkini kopyala',yedekacik:'Kayıtların yalnız bu telefonda durur. Yedek linkini kendine gönder. Kayıtların silinirse ya da telefonun değişirse o linki açman yeter.',yedekok:'Yedek linki kopyalandı.',
 sil:'Kayıtlarımı sil',eminmi:'Emin misin? Silmek için bir daha dokun',rumuz:'Rumuzun ya da adın (istersen boş bırak)',rph:'Rumuz',payacik:'Arkadaşın önce kendi oynar. Bitirince ikinizin sonucu yan yana çıkar. Sonunu ona önceden söylemeyiz.',gonder:'Gönder',kopyala:'Mesajı kopyala',kopyaok:'Mesaj kopyalandı.',kopyayok:'Kopyalanamadı.',
-karar:n=>`${n}. karar`,son1:'✓ Geçen sefer bunu seçtin',son2:'✓ Bunu daha önce seçtin',yokk:'Henüz bulunmadı',goster:'Kararlarını göster',ark:'Arkadaşın',
+karar:n=>`${n}. karar`,son1:'✓ Geçen sefer bunu seçtin',son2:'✓ Bunu daha önce seçtin',yokk:'Henüz bulunmadı',goster:'Ne oldu, neyi seçtin?',karlar:'Kararların',ark:'Arkadaşın',
 cagri:a=>`${a} bu hikâyeyi bitirdi. Önce sen oyna, sonra karşılaştıralım.`,
 sayi:n=>n===4?'4 evrenin hepsini gördün.':n?`4 evrenden ${EKI[n]} gördün.`:'4 farklı son seni bekliyor.',obur:' Öbürlerinde ne oldu?',
 mesaj:(n,h)=>n===4?`“${h==='ust'?'Üst Kat”ta':'Son Vapur”da'} 4 evreni de gördüm. Ya sence?`:n?`“${h==='ust'?'Üst Kat”ta':'Son Vapur”da'} 4 evrenden ${EKI[n]} gördüm. Ya sence?`:'Bu hikâyede kararları sen veriyorsun, sonunu da sen. Ya sence?',
 senve:a=>`Sen ve ${a}`,sen:'Sen',ayni:'Bütün kararlarda aynı yolu seçtiniz. İkiniz bir olmayasınız?',ayri:(n,x,a,y)=>`Yollarınız ${n}. kararda ayrıldı. Sen “${x}” dedin, ${a} “${y}” dedi.`,
 h:{ust:{k1:'Gece üç. Telefonun çalıyor.',k2:'Arayan sensin.',kutu2:'Açana kadar kedi hem ölüydü hem diri. Sen de hem kapıyı açtın hem açmadın.',kutu5:'Geleceği sen seçtin. Bir yıl öncesini kimse seçemedi.',kalt:'Yağmurlu gece. Karanlık apartmanda tek pencere yanıyor, elindeki telefonda Ben arıyor yazıyor.'},
 vapur:{k1:'Yılın son vapuru. Üç yolcu bindi.',k2:'Sen dört kişi sayıyorsun.',kutu2:'Açana kadar kedi hem ölüydü hem diri. Sen de hem iskeleye indin hem vapurda kaldın.',kutu5:'Bu geceyi sen seçtin. Üç yıl öncesini kimse seçemedi.',kalt:'Sisli gece. Pencereleri ışıklı eski bir vapur, arka güvertesinde tek başına bir karaltı.'}}},
-en:{ozet1:'Three a.m. Your phone rings. The caller is you.',hikayeler:'Stories',ozet2:'Three passengers boarded. You count four.',kader:'Fate is in your hands.',basla:'Start',devamet:'Continue where I left off',sonlarim:'My endings',ayarlar:'Settings',dil:'Language',dilad:'English',merhaba:a=>`Hello, ${a}`,adinne:'Hello, your name?',oner:'Tell a friend',surum:'Version '+SURUM,geri:'Back',devam:'Next',kapak:'Cover',yasence:'Your call?',sonkare:'Back to the last panel',
-bitti:'This is how your story ended:',belki:'Maybe fate was in your hands.',aklinda:'Keep this in mind',tekrar:'Start the story again',sonkarar:'Back to the last choice',sfa:'Custom iPhone apps for your business',tani:'Meet us',
+en:{ozet1:'Three a.m. Your phone rings. The caller is you.',hikayeler:'Stories',ozet2:'Three passengers boarded. You count four.',kader:'Fate is in your hands.',basla:'Start',devamet:'Continue where I left off',sonlarim:'My endings',ayarlar:'Settings',neoldu:'What happened?',hak:'About us',hak1:'Ya Sence? is a collection of illustrated thrillers that change with your choices. You are the main character and see everything through your own eyes.',hak2:'There is no single true ending. Every choice takes you to another universe.',dil:'Language',dilad:'English',merhaba:a=>`Hello, ${a}`,adinne:'Hello, your name?',oner:'Tell a friend',surum:'Version '+SURUM,geri:'Back',devam:'Next',kapak:'Cover',yasence:'Your call?',sonkare:'Back to the last panel',
+bitti:'This is how your story ended:',belki:'Maybe fate was in your hands.',aklinda:'Keep this in mind:',tekrar:'Start the story again',sonkarar:'Back to the last choice',sfa:'Custom iPhone apps for your business',tani:'Meet us',
 kutuK:'The box is closed. See all 4 universes to open it',kutuA:'Open the box',kutu1:'You opened the box',kutu3:'All four happened. None is more real than the others.',kutu4:'The one night that never changes',getiren:x=>`The last choice that brought you here: “${x}”`,
 yolda:'New stories are on the way.',bos:'You haven’t found an ending yet. Finish the story and it will show up here.',yedek:'Copy my backup link',yedekacik:'Your endings are stored only on this phone. Send the backup link to yourself. If they are ever lost, or you change phones, just open that link.',yedekok:'Backup link copied.',
 sil:'Delete my endings',eminmi:'Are you sure? Tap again to delete',rumuz:'Your name or nickname (optional)',rph:'Nickname',payacik:'Your friend plays first. When they finish, your results appear side by side. We won’t give away your ending.',gonder:'Send',kopyala:'Copy message',kopyaok:'Message copied.',kopyayok:'Couldn’t copy.',
-karar:n=>`Choice ${n}`,son1:'✓ You chose this last time',son2:'✓ You’ve chosen this before',yokk:'Not found yet',goster:'Show my choices',ark:'Your friend',
+karar:n=>`Choice ${n}`,son1:'✓ You chose this last time',son2:'✓ You’ve chosen this before',yokk:'Not found yet',goster:'What happened, what did you choose?',karlar:'Your choices',ark:'Your friend',
 cagri:a=>`${a} has finished this story. Play it yourself first, then we’ll compare.`,
 sayi:n=>n===4?'You’ve seen all 4 universes.':n?`You’ve seen ${n} of 4 universes.`:'4 different endings are waiting for you.',obur:' What happened in the others?',
 mesaj:(n,h)=>n===4?`I’ve seen all 4 universes in “${HK[h].m.en.ad}”. Your call?`:n?`I’ve seen ${n} of 4 universes in “${HK[h].m.en.ad}”. Your call?`:'In this story you make every choice, and the ending is up to you. Your call?',
 senve:a=>`You and ${a==='Your friend'?'your friend':a}`,sen:'You',ayni:'You made the same choice every single time. Are you two the same person?',ayri:(n,x,a,y)=>`Your paths split at choice ${n}. You said “${x}”, ${a==='Your friend'?'your friend':a} said “${y}”.`,
 h:{ust:{k1:'Three in the morning. Your phone rings.',k2:'The caller is you.',kutu2:'Until you did, the cat was both dead and alive. You had both opened the door and left it shut.',kutu5:'You chose the future. No one got to choose what happened a year ago.',kalt:'A rainy night. One window is lit in a dark building. The phone in your hand is ringing, and the caller is you.'},
 vapur:{k1:'The last ferry of the year. Three passengers boarded.',k2:'You count four.',kutu2:'Until you did, the cat was both dead and alive. You had both stepped onto the pier and stayed on the ferry.',kutu5:'You chose tonight. No one got to choose what happened three years ago.',kalt:'A foggy night. An old ferry with lit windows, and one dark figure alone on the aft deck.'}}}};
-const $=i=>document.getElementById(i),EK=['ana','cover','read','ask','end','ars','ayar','pay','kutu'],MENU={ana:'mAna',ars:'toArs',ayar:'mAyar',pay:'mAyar'};
+const $=i=>document.getElementById(i),EK=['ana','cover','read','ask','end','ars','ayar','pay','hak','kutu'],MENU={ana:'mAna',cover:'mAna',end:'mAna',kutu:'mAna',ars:'toArs',ayar:'mAyar',pay:'mAyar',hak:'mAyar'};
 const ENDS=['A','B','C','D'],BOS=()=>({yol:'',i:0,found:[],runs:[],ark:null,sec:{}});
 // st: açık hikâyenin kaydı + ortak alanlar (v ekran, nick, dil, h hikâye). obur: kapalı hikâyelerin kayıtları.
 let AG=HIKAYE.tr.sahne,obur={};
@@ -273,12 +282,12 @@ function draw(){
   for(const i of new Set(Object.values(MENU)))if(MENU[st.v]===i)$(i).setAttribute('aria-current','page');else $(i).removeAttribute('aria-current');
   if(st.v==='ana'){const a=st.nick.trim();$('selam').className=a?'':'yok';$('selam').textContent=a?t.merhaba(a):t.adinne}
   if(st.v==='ayar'&&$('nick2').value!==st.nick)$('nick2').value=st.nick;
-  if(st.v==='cover'){$('cont').hidden=!st.yol&&!st.i;$('cagri').hidden=!st.ark;if(st.ark)$('cagri').textContent=t.cagri(st.ark.ad||t.ark)}
+  if(st.v==='cover'){const bit=!!c.son&&st.i===4;$('cont').hidden=!st.yol&&!st.i;$('cont').textContent=bit?t.sonkarar:t.devamet;$('cagri').hidden=!st.ark;if(st.ark)$('cagri').textContent=t.cagri(st.ark.ad||t.ark)}
   if(st.v==='read'){
     const[no,z,x]=kare(k,st.i),r=resim(no),g=st.h==='ust'&&no===51,p=$('pic2');
     $('pic').src=r;$('sahne').style.backgroundImage=`linear-gradient(#050d0fcc,#050d0fcc),url(${r})`;
     p.classList.remove('gel');p.hidden=!g;if(g){p.src='51b.jpg';void p.offsetWidth;p.classList.add('gel')}
-    $('saat').textContent=z;$('yazi').replaceChildren(...satir(x,st.yol).map(l=>el('p',l)));
+    $('saat').textContent=z;$('yazi').replaceChildren(...satir(x,st.yol).map(l=>{const m=/^\{(.+?)\}(.*)$/.exec(l);if(!m)return el('p',l);const p=el('p');p.append(el('b',m[1]+': '),m[2]);return p}));
     $('sahne').classList.remove('gir');void $('sahne').offsetWidth;$('sahne').classList.add('gir');
     $('bar').innerHTML=c.k.map((_,j)=>`<i class="${j<=st.i?'on':''}"></i>`).join('');
     $('back').style.visibility=st.i?'':'hidden';
@@ -287,9 +296,9 @@ function draw(){
   if(st.v==='ask'){$('kac').textContent=t.karar(st.yol.length+1);$('askbg').src=res(k,4);const m=st.sec[k];
     c.s.forEach((o,j)=>{const b=$('o'+j);b.replaceChildren(el('span',o[0]));if(m?.h.includes(j))b.append(el('small',m.s===j?t.son1:t.son2))})}
   if(st.v==='end'){
-    $('ename').textContent=c.ad;$('eoz').textContent=H.evren[k];$('eson').src=sonRes(k);$('ipucu').textContent=H.ipucu[k];$('cnt').textContent=t.sayi(n)+(n<4?t.obur:'');
-    $('kutuB').textContent=n===4?t.kutuA:t.kutuK;$('kutuB').disabled=n<4;$('kutuB').className=n===4?'':'q';
-    $('ends').replaceChildren(...ENDS.map(e=>{if(!st.found.includes(e))return el('div',t.yokk);const d=el('div',S[e].ad,'f');d.style.backgroundImage=`linear-gradient(#0000 20%,#000c),url(${sonRes(e)})`;return d}));
+    $('ename').textContent=c.ad;$('eoz').replaceChildren(...H.ozet[k].map(x=>el('p',x)));$('eson').src=sonRes(k);$('ipucu').textContent=H.ipucu[k];$('cnt').textContent=t.sayi(n)+(n<4?t.obur:'');
+    $('kutuB').hidden=n<4;$('kutuN').hidden=n===4;
+    $('ends').replaceChildren(...ENDS.map(e=>{const f=st.found.includes(e),d=el('div',null,f?(e===k?'f bu':'f'):''),i=el('i',f?'':'?');if(f)i.style.backgroundImage=`url(${sonRes(e)})`;d.append(i,el('span',f?S[e].ad:t.yokk));return d}));
     const a=st.ark;$('kars').hidden=!a;
     if(a){const ad=a.ad||t.ark;let j=0;while(j<9&&a.y[j]===st.yol[j])j++;
       const l=[el('p',t.senve(ad),'t'),el('p',`${t.sen}: ${c.ad}`),el('p',`${ad}: ${S[tam(a.y)].ad}`)];
@@ -302,7 +311,7 @@ function draw(){
   if(st.v==='ars'){let var_=false;$('yDurum').textContent='';
     $('arsH').replaceChildren(...HS.map(h=>{const d=kayit(h)||BOS(),M=HK[h].m[st.dil],A=HK[h].m.tr.sahne,se=el('section'),ra=el('div',null,'raf'),im=el('img'),di=el('div'),li=el('ul',null,'liste');
       var_=var_||d.runs.length>0;im.src=resim(0,h);im.alt='';di.append(el('h2',M.ad),el('p',d.runs.length?t.sayi(d.found.length):t.bos));ra.append(im,di);se.append(ra);
-      li.append(...d.runs.map(r=>{const g=gez(r.y,A),l=el('li'),de=el('details'),ol=el('ol');ol.append(...[...r.y].map((x,j)=>el('li',M.sahne[g[j]].s[x][0])));de.append(el('summary',t.goster),ol);
+      li.append(...d.runs.map(r=>{const g=gez(r.y,A),l=el('li'),de=el('details'),oz=M.ozet[tam(r.y,A)].map(x=>el('p',x)),ol=el('ol');ol.append(...[...r.y].map((x,j)=>el('li',M.sahne[g[j]].s[x][0])));de.append(el('summary',t.goster),...oz,el('h3',t.karlar),ol);
         l.append(el('b',M.sahne[tam(r.y,A)].ad),el('span',r.t?new Date(r.t).toLocaleString(st.dil==='tr'?'tr-TR':'en-US',{day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'}):''),de);return l}));
       if(d.runs.length)se.append(li);return se}));
     $('wipe').hidden=$('yedek').hidden=!var_}
@@ -319,15 +328,16 @@ const back=()=>{if(st.v==='read'&&st.i)go({i:st.i-1});else if(st.v==='ask')go({v
 const start=()=>go({v:'read',yol:'',i:0}),v=x=>()=>go({v:x});
 const pick=j=>{const k=cur(),m=st.sec[k]||{h:[]};st.sec={...st.sec,[k]:{h:[...new Set([...m.h,j])],s:j}};lock=Date.now()+400;go({v:'read',yol:st.yol+j,i:0})};
 $('dtr').onclick=()=>go({dil:'tr'});$('den').onclick=()=>go({dil:'en'});
-$('go').onclick=$('again').onclick=start;$('cont').onclick=()=>go({v:AG[cur()].son&&st.i===4?'end':'read'});
+$('go').onclick=$('again').onclick=start;const geriKarar=()=>go({v:'ask',yol:st.yol.slice(0,-1),i:4});
+$('cont').onclick=()=>AG[cur()].son&&st.i===4?geriKarar():go({v:'read'});
 $('next').onclick=$('sahne').onclick=$('yazi').onclick=next;$('back').onclick=$('askback').onclick=back;
-for(const i of['home','ehome','gHome'])$(i).onclick=v('cover');
-$('h1').onclick=()=>{gec('ust');go({v:'cover'})};$('h2').onclick=()=>{gec('vapur');go({v:'cover'})};$('mAna').onclick=$('toAna').onclick=v('ana');$('mAyar').onclick=v('ayar');$('selam').onclick=()=>{go({v:'ayar'});$('nick2').focus()};
-$('toArs').onclick=$('eArs').onclick=$('gBack').onclick=v('ars');$('ePay').onclick=v('pay');
+for(const i of['home','gHome'])$(i).onclick=v('cover');
+$('h1').onclick=()=>{gec('ust');go({v:'cover'})};$('h2').onclick=()=>{gec('vapur');go({v:'cover'})};$('mAna').onclick=v('ana');$('mAyar').onclick=$('hGeri').onclick=v('ayar');$('toHak').onclick=v('hak');$('selam').onclick=()=>{go({v:'ayar'});$('nick2').focus()};
+$('toArs').onclick=v('ars');$('ePay').onclick=v('pay');
 // ayarlardan paylaşırken son oynanan hikâye, o boşsa oynanmış olan
 $('toPay').onclick=()=>{if(!st.runs.length){const h=HS.find(h=>kayit(h)?.runs.length);if(h)gec(h)}go({v:'pay'})};$('kutuB').onclick=v('kutu');
 $('o0').onclick=()=>pick(0);$('o1').onclick=()=>pick(1);
-$('redo').onclick=()=>go({v:'ask',yol:st.yol.slice(0,-1),i:4});
+$('redo').onclick=geriKarar;
 $('wipe').onclick=()=>{const b=$('wipe');if(b.dataset.e){delete b.dataset.e;b.textContent=t.sil;for(const h of HS)obur[h]=BOS();go(BOS())}else{b.dataset.e=1;b.textContent=t.eminmi}};
 $('nick').oninput=e=>{st.nick=e.target.value;save();qr($('qrP'),link())};$('nick2').oninput=e=>{st.nick=e.target.value;save()};$('nick2').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing){e.preventDefault();e.target.blur();go({v:'ana'})}};
 const yaz=async(x,d,ok)=>{try{await navigator.clipboard.writeText(x);$(d).textContent=ok}catch{$(d).textContent=t.kopyayok}};

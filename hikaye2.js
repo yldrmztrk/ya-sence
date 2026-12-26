@@ -1,4 +1,4 @@
-// Ya Sence? - Son Vapur. Metinler: tr = Türkçe, en = İngilizce. Satır başındaki [k=d]: yalnız k. kararda d seçildiyse görünür. Resimler v/NN.jpg, İngilizce yazılı halleri v/en/NN.jpg.
+// Ya Sence? - Son Vapur. Metinler: tr = Türkçe, en = İngilizce. Satır başındaki [k=d]: yalnız k. kararda d seçildiyse görünür. {Ad}: o satırı kim söylüyor. Resimler v/NN.jpg, İngilizce yazılı halleri v/en/NN.jpg.
 const EN_RESIM2=[0,4,5,15,21,22,23,26,35,41,57,58,59,60,70,80,85,90,93,96];
 const HIKAYE2={
  "tr": {
@@ -9,10 +9,10 @@ const HIKAYE2={
    "Kader senin ellerinde."
   ],
   "ipucu": {
-   "A": "“Paltonu bana verme,” dedi. Seni kimden koruyordu?",
-   "B": "Kanıt sobada yandı. Peki o fişi bir kişi daha okumuştu. Kim?",
-   "C": "Arkaya iki bardak çay çıkmıştı. Bir bardak döndü. Öbürü nerede?",
-   "D": "Mualla Hanım her yıl iki bilet aldı. Bu gece vapurdan kaç kişi indi?"
+   "A": "Ya paltoyu ona vermeseydin?",
+   "B": "Ya pazarlığı kabul etmeseydin?",
+   "C": "Ya paltoyu atmasaydın?",
+   "D": "Ya Tarık’ı annesine götürmeseydin?"
   },
   "evren": {
    "A": "Bu evrende paltonu verdin. O indi. Sen kaldın.",
@@ -25,11 +25,261 @@ const HIKAYE2={
    "Çaycı numarayı bir fişin arkasına yazdı, sevinsin diye uzattı. Tarık fişi biletine katlayıp paltosunun astarına koydu.",
    "Sırada bir adam titriyordu. Tarık paltosunu ona verdi. “Birazdan alırım.”",
    "Annesini aramak için arka güverteye çıktı. Çaycı iki bardak çayla peşinden gitti. “Bilet nerede?” dedi. “Paltomda.”",
-   "Bir bardak geri döndü. Ama vapur yanaşmış, palto inmişti.",
+   "Çaycı onu denize itti, bileti almaya döndü. İki bardak götürmüştü, bir bardakla geldi. Ama vapur yanaşmış, palto inmişti.",
    "Adam gördüğünü sakladı. Çaycı “Onunla hiç konuşmadım,” dedi. Bir yıl sonra ikramiyenin süresi doldu. Tarık boşuna ölmüştü.",
    "Palto üç yıl bir ambarda bekledi. Sonra bit pazarında, senin elini tuttu."
   ],
   "sahne": {
+   "2": {
+    "ad": "Arka güverte",
+    "k": [
+     [
+      [
+       28,
+       "23.33",
+       "Kapı ağır. Soğuk yüzüne çarpıyor.\nSisin içinde yalnız bir ampul var.\nVe o."
+      ]
+     ],
+     [
+      [
+       29,
+       "23.34",
+       "Yirmi beşinde ancak. Gömleği sırılsıklam.\nYağmur yağmıyor."
+      ]
+     ],
+     [
+      [
+       30,
+       "23.35",
+       "Dönüp sana bakıyor. Sonra paltona.\n{Genç adam}“Nihayet.”"
+      ]
+     ],
+     [
+      [
+       31,
+       "23.36",
+       "Bir adım geri atıyorsun.\n{Genç adam}“Korkma. Ben yalnız bekliyorum.”\nAyaklarının altı kupkuru. Onun durduğu yerde su birikmiş."
+      ]
+     ],
+     [
+      [
+       32,
+       "23.37",
+       "{Genç adam}“Paltonu bana verme. Ne kadar istersem isteyeyim, verme.”\nDişleri birbirine vuruyor."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Adın ne?” de",
+      "2b"
+     ],
+     [
+      "Eldivenini uzat",
+      "2b"
+     ]
+    ]
+   },
+   "3": {
+    "ad": "İçeride",
+    "k": [
+     [
+      [
+       39,
+       "23.33",
+       "Çıkmıyorsun. Paltona sarılıyorsun.\nArka kapının camına bir el dayanıyor. Dışarıdan.\nAvucu sırılsıklam."
+      ]
+     ],
+     [
+      [
+       40,
+       "23.34",
+       "El çekiliyor. İzi camda kalıyor.\nİz içeride."
+      ]
+     ],
+     [
+      [
+       41,
+       "23.35",
+       "Paltonun yakasında kumaş bir etiket var. Dikişi sökülmüş, sen yeni fark ediyorsun.\n{Etiket}“Kayıp Eşya. 31 Aralık.”\nBiri bu paltoyu bir vapurda bırakmış."
+      ]
+     ],
+     [
+      [
+       42,
+       "23.36",
+       "Bavullu adam yanındaki sıraya geçmiş.\nBavulun kilidinden bir kumaş ucu sarkıyor.\nDeve tüyü. Senin paltonun rengi."
+      ]
+     ],
+     [
+      [
+       43,
+       "23.37",
+       "Işıklar bir an sönüyor. Geri geliyor.\nAdam yok. Bavul orada."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Bavulda ne var?” diye seslen",
+      "3b"
+     ],
+     [
+      "Bavulu kendin aç",
+      "3b"
+     ]
+    ]
+   },
+   "4": {
+    "ad": "Tarık",
+    "k": [
+     [
+      [
+       50,
+       "23.43",
+       "{Genç Tarık}“Annem içeride, örgü örüyor. Cihazını kapatmış, camı duymuyor. Seni de duymamıştır.”\nSen konuşunca ağzından buhar çıkıyor.\nOnunkinden çıkmıyor."
+      ]
+     ],
+     [
+      [
+       51,
+       "23.44",
+       "{Genç Tarık}“İçeride üşüyen bir adam vardı. Paltomu ona verdim, birazdan alırım dedim.”\nBaşıyla camdaki şapkalı gölgeyi gösteriyor.\n{Genç Tarık}“Her yıl geri vermeye geliyor.”"
+      ]
+     ],
+     [
+      [
+       52,
+       "23.45",
+       "{Genç Tarık}“Üç yıldır iskeleyi görüyorum. Bilet soruyorlar. Biletim paltomda.”\nGülüyor.\n{Genç Tarık}“Komik, değil mi?”"
+      ]
+     ],
+     [
+      [
+       53,
+       "23.46",
+       "{Sen}“Sen de benim gibi misin? Ben de öldüm mü?”\nTarık elini senin göğsüne koyuyor.\n{Genç Tarık}“Hayır. Seninki atıyor.”"
+      ]
+     ],
+     [
+      [
+       54,
+       "23.47",
+       "İçeriden bir ses geliyor. Yaklaşıyor.\nTın. Tın.\nTarık korkuluğa doğru geriliyor."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Seni kim itti?” de",
+      "4b"
+     ],
+     [
+      "“Paltonu istiyor musun?” de",
+      "4b"
+     ]
+    ]
+   },
+   "5": {
+    "ad": "Bavullu adam",
+    "k": [
+     [
+      [
+       61,
+       "23.43",
+       "Şapkasını dizine koyuyor. Adı Fikret.\n{Bavullu adam Fikret}“O gece bu vapurdaydım. Titriyordum. Bir genç paltosunu bana verdi.”\n[5=0]Bavulu açıyor. İçi palto dolu.\n[5=0]{Bavullu adam Fikret}“Üç yıldır geri vermek için arıyorum.”"
+      ]
+     ],
+     [
+      [
+       62,
+       "23.44",
+       "{Bavullu adam Fikret}“Isınınca uyumuşum. Uyandım, iskeledeyiz. İndim. Palto üstümde kalmış.”"
+      ]
+     ],
+     [
+      [
+       63,
+       "23.45",
+       "{Bavullu adam Fikret}“Ertesi gün gazetede okudum. Denize düşmüş, dediler. Paltoyu kayıp eşyaya bıraktım. Kaçtım.”"
+      ]
+     ],
+     [
+      [
+       64,
+       "23.46",
+       "Sesini alçaltıyor.\n{Bavullu adam Fikret}“Uyumadan önce bir şey gördüm. Çaycı arkaya iki bardak çay götürdü. Bir bardakla döndü.”"
+      ]
+     ],
+     [
+      [
+       65,
+       "23.47",
+       "Büfeye bakıyorsun. Kimse yok.\nDuvardaki personel fotoğrafı üç yıl öncesinin.\nÇaycı ortada, gülümsüyor. Hani iki yıldır buradaydı?"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Neden sustun?” de",
+      "5b"
+     ],
+     [
+      "Paltonun astarını yokla",
+      "5b"
+     ]
+    ]
+   },
+   "6": {
+    "ad": "Mualla Hanım",
+    "k": [
+     [
+      [
+       69,
+       "23.43",
+       "{Örgücü teyze Mualla}“Adım Mualla. Kusura bakma evladım. Cihaz kapalıyken dünyayı duymam.”\nDemek seni bu yüzden duymamış.\nRahat bir nefes alıyorsun."
+      ]
+     ],
+     [
+      [
+       70,
+       "23.44",
+       "{Örgücü teyze Mualla}“Her yılbaşı bu vapura binerim. Hep iki bilet alırım.”\nYanındaki boş yeri düzeltiyor.\n{Örgücü teyze Mualla}“Biri oğlum için.”"
+      ]
+     ],
+     [
+      [
+       73,
+       "23.45",
+       "{Örgücü teyze Mualla}“Son vapurdan beni aradı. ‘Anne, bir müjdem var,’ dedi. Sonra hat kesildi.”"
+      ]
+     ],
+     [
+      [
+       74,
+       "23.46",
+       "{Örgücü teyze Mualla}“Arkadan bir ses geliyordu. Üç yıldır kulağımda.”\nKaşığı alıp bardağına vuruyor.\nTın. Tın."
+      ]
+     ],
+     [
+      [
+       75,
+       "23.47",
+       "Büfedeki ses de tam o anda duruyor.\nMualla Hanım paltona bakıyor. Yüzü değişiyor.\n{Örgücü teyze Mualla}“O düğmeyi ben dikmiştim.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "“Oğlunuzun mu?” de",
+      "6b"
+     ],
+     [
+      "Paltoyu ona ver, baksın",
+      "6b"
+     ]
+    ]
+   },
    "G1": {
     "ad": "Son vapur",
     "k": [
@@ -65,7 +315,7 @@ const HIKAYE2={
       [
        5,
        "23.03",
-       "Çaycı tepsisini biletinin yanına bırakıyor.\n“Hoş geldin. Palton ıslanmış,” diyor. “Ver, sobanın yanında kurusun.”\nVermiyorsun. “Çay bari al.”"
+       "Çaycı tepsisini biletinin yanına bırakıyor.\n{Çaycı}“Hoş geldin. Palton ıslanmış. Ver, sobanın yanında kurusun.”\nVermiyorsun.\n{Çaycı}“Çay bari al.”"
       ]
      ]
     ],
@@ -92,7 +342,7 @@ const HIKAYE2={
       [
        7,
        "23.04",
-       "“Keyfin bilir,” diyor. Gülümsemesi yerinde duruyor.\nTepsiyi kaldırıp gidiyor.\nTın. Tın. Kaşık bardağa vuruyor."
+       "{Sen}“İstemem.”\n{Çaycı}“Keyfin bilir.”\nGülümsemesi yerinde duruyor. Tepsiyi kaldırıp gidiyor.\nTın. Tın. Kaşık bardağa vuruyor."
       ]
      ],
      [
@@ -113,7 +363,7 @@ const HIKAYE2={
       [
        10,
        "23.10",
-       "“İki yıldır bu vapurdayım,” diyor çaycı büfeden, “böyle sis görmedim.”\nArkasındaki duvarda küçük bir personel fotoğrafı var."
+       "{Çaycı}“İki yıldır bu vapurdayım, böyle sis görmedim.”\nArkasındaki duvarda küçük bir personel fotoğrafı var."
       ]
      ],
      [
@@ -142,7 +392,7 @@ const HIKAYE2={
       [
        12,
        "23.12",
-       "“Hayır,” diyor. Çok çabuk söylüyor.\n“O palto… nereden?”\nCevabı beklemeden geri dönüyor."
+       "{Sen}“Tanışıyor muyuz?”\n{Bavullu adam}“Hayır. O palto… nereden?”\nCevabı beklemeden geri dönüyor."
       ],
       [
        13,
@@ -197,7 +447,7 @@ const HIKAYE2={
       [
        18,
        "23.19",
-       "Kadın örgüsünü sayıyor: “Bir ters, bir düz.”\nSonra sana bakmadan: “Üç yıldır bitiremedim. Kolları hep kısa kalıyor.”"
+       "Sana bakmadan örgüsünü sayıyor.\n{Örgücü teyze}“Bir ters, bir düz. Üç yıldır bitiremedim. Kolları hep kısa kalıyor.”"
       ],
       [
        19,
@@ -230,7 +480,7 @@ const HIKAYE2={
       [
        23,
        "23.26",
-       "Büfenin yanında bir ilan asılı. Biri her yıl yenisini asıyor.\n“31 Aralık gecesi son vapurda kayboldu. Bileni varsa arasın.”\nFotoğrafın üstü ıslanıp akmış. Yalnız palto seçiliyor.\nSenin palton."
+       "Büfenin yanında bir ilan asılı. Biri her yıl yenisini asıyor.\n{İlan}“31 Aralık gecesi son vapurda kayboldu. Bileni varsa arasın.”\nFotoğrafın üstü ıslanıp akmış. Yalnız palto seçiliyor.\nSenin palton."
       ]
      ]
     ],
@@ -252,7 +502,7 @@ const HIKAYE2={
       [
        71,
        "23.28",
-       "Kaptan köşkünün kapısını vuruyorsun. Kaptan dönmüyor.\n“Biliyorum,” diyor. “Üç yıldır her yılbaşı aynı duyuruyu yapıyorum.”"
+       "Kaptan köşkünün kapısını vuruyorsun. Kaptan dönmüyor.\n{Kaptan}“Biliyorum. Üç yıldır her yılbaşı aynı duyuruyu yapıyorum.”"
       ],
       [
        72,
@@ -264,14 +514,14 @@ const HIKAYE2={
       [
        24,
        "23.30",
-       "Hoparlör cızırdıyor.\n“Turnikeden üç yolcu geçti. Vapurda dört yolcu var.”"
+       "Hoparlör cızırdıyor.\n{Kaptan (hoparlör)}“Turnikeden üç yolcu geçti. Vapurda dört yolcu var.”"
       ]
      ],
      [
       [
        25,
        "23.30",
-       "“Gece yarısı yanaşacağız. Herkes biletini göstersin.”\nCızırtı.\n“Bileti olmayan vapurda kalır.”"
+       "{Kaptan (hoparlör)}“Gece yarısı yanaşacağız. Herkes biletini göstersin.”\nCızırtı.\n{Kaptan (hoparlör)}“Bileti olmayan vapurda kalır.”"
       ]
      ],
      [
@@ -285,7 +535,7 @@ const HIKAYE2={
       [
        27,
        "23.32",
-       "“Arka güverteye çıkma,” diyor çaycı kulağının dibinde.\n“Kaygandır. Üç yıl önce biri düştü.”\nTın. Tın."
+       "Çaycı kulağının dibinde konuşuyor.\n{Çaycı}“Arka güverteye çıkma. Kaygandır. Üç yıl önce biri düştü.”\nTın. Tın."
       ]
      ]
     ],
@@ -300,56 +550,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "2": {
-    "ad": "Arka güverte",
-    "k": [
-     [
-      [
-       28,
-       "23.33",
-       "Kapı ağır. Soğuk yüzüne çarpıyor.\nSisin içinde yalnız bir ampul var.\nVe o."
-      ]
-     ],
-     [
-      [
-       29,
-       "23.34",
-       "Yirmi beşinde ancak. Gömleği sırılsıklam.\nYağmur yağmıyor."
-      ]
-     ],
-     [
-      [
-       30,
-       "23.35",
-       "Dönüp sana bakıyor. Sonra paltona.\n“Nihayet,” diyor."
-      ]
-     ],
-     [
-      [
-       31,
-       "23.36",
-       "Bir adım geri atıyorsun.\n“Korkma,” diyor. “Ben yalnız bekliyorum.”\nAyaklarının altı kupkuru. Onun durduğu yerde su birikmiş."
-      ]
-     ],
-     [
-      [
-       32,
-       "23.37",
-       "“Paltonu bana verme,” diyor.\n“Ne kadar istersem isteyeyim, verme.”\nDişleri birbirine vuruyor."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Adın ne?” de",
-      "2b"
-     ],
-     [
-      "Eldivenini uzat",
-      "2b"
-     ]
-    ]
-   },
    "2b": {
     "ad": "İki bardak",
     "k": [
@@ -357,33 +557,33 @@ const HIKAYE2={
       [
        33,
        "23.38",
-       "“Tarık,” diyor.\nSanki uzun zamandır kimse sormamış.\n“Senin biletin var mı?” diyor sonra."
+       "{Sen}“Adın ne?”\n{Genç Tarık}“Tarık.”\nSanki uzun zamandır kimse sormamış.\n{Genç Tarık}“Senin biletin var mı?”"
       ],
       [
        34,
        "23.38",
-       "Eldiveni alıyor. Bir an elin eline değiyor.\nBuz.\n“Adım Tarık,” diyor. “Senin biletin var mı?”"
+       "Eldiveni alıyor. Bir an elin eline değiyor. Buz.\n{Genç Tarık}“Adım Tarık. Senin biletin var mı?”"
       ]
      ],
      [
       [
        35,
        "23.39",
-       "Cebindekini gösteriyorsun.\n“O benim,” diyor. “Senin biletin başkasında.”"
+       "Cebindekini gösteriyorsun.\n{Genç Tarık}“O benim. Senin biletin başkasında.”"
       ]
      ],
      [
       [
        36,
        "23.40",
-       "Korkuluğun dibinde bir çay bardağı duruyor.\nİçine yosun tutmuş.\n“O gece iki taneydi,” diyor."
+       "Korkuluğun dibinde bir çay bardağı duruyor. İçine yosun tutmuş.\n{Genç Tarık}“O gece iki taneydi.”"
       ]
      ],
      [
       [
        37,
        "23.41",
-       "“Annemi arayacaktım. Müjdem vardı.”\nAvucunu açıyor. Boş.\n“Bilet paltomda dedim. Keşke demeseydim.”"
+       "{Genç Tarık}“Annemi arayacaktım. Müjdem vardı.”\nAvucunu açıyor. Boş.\n{Genç Tarık}“Bilet paltomda dedim. Keşke demeseydim.”"
       ]
      ],
      [
@@ -405,56 +605,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "3": {
-    "ad": "İçeride",
-    "k": [
-     [
-      [
-       39,
-       "23.33",
-       "Çıkmıyorsun. Paltona sarılıyorsun.\nArka kapının camına bir el dayanıyor. Dışarıdan.\nAvucu sırılsıklam."
-      ]
-     ],
-     [
-      [
-       40,
-       "23.34",
-       "El çekiliyor. İzi camda kalıyor.\nİz içeride."
-      ]
-     ],
-     [
-      [
-       41,
-       "23.35",
-       "Paltonun yakasında kumaş bir etiket var. Dikişi sökülmüş, sen yeni fark ediyorsun.\n“Kayıp Eşya. 31 Aralık.”\nBiri bu paltoyu bir vapurda bırakmış."
-      ]
-     ],
-     [
-      [
-       42,
-       "23.36",
-       "Bavullu adam yanındaki sıraya geçmiş.\nBavulun kilidinden bir kumaş ucu sarkıyor.\nDeve tüyü. Senin paltonun rengi."
-      ]
-     ],
-     [
-      [
-       43,
-       "23.37",
-       "Işıklar bir an sönüyor. Geri geliyor.\nAdam yok. Bavul orada."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Bavulda ne var?” diye seslen",
-      "3b"
-     ],
-     [
-      "Bavulu kendin aç",
-      "3b"
-     ]
-    ]
-   },
    "3b": {
     "ad": "Bavul",
     "k": [
@@ -462,12 +612,12 @@ const HIKAYE2={
       [
        44,
        "23.38",
-       "“Açma,” diyor arkandan. Sesi yalvarıyor.\nKilidi kendi açıyor. Elleri titriyor."
+       "{Sen}“Bavulda ne var?”\n{Bavullu adam}“Açma.”\nSesi yalvarıyor. Kilidi kendi açıyor. Elleri titriyor."
       ],
       [
        45,
        "23.38",
-       "Kilit kolay açılıyor. Kapağı kaldırıyorsun.\nBir el bileğini tutuyor.\n“Bana sorsaydın gösterirdim.”"
+       "Kilit kolay açılıyor. Kapağı kaldırıyorsun. Bir el bileğini tutuyor.\n{Bavullu adam}“Bana sorsaydın gösterirdim.”"
       ]
      ],
      [
@@ -481,7 +631,7 @@ const HIKAYE2={
       [
        47,
        "23.40",
-       "“Üç yıldır arıyorum,” diyor. “Pazarları, eskicileri…”\nYutkunuyor.\n“Doğrusu sendeymiş.”"
+       "{Bavullu adam}“Üç yıldır arıyorum. Pazarları, eskicileri…”\nYutkunuyor.\n{Bavullu adam}“Doğrusu sendeymiş.”"
       ]
      ],
      [
@@ -495,7 +645,7 @@ const HIKAYE2={
       [
        49,
        "23.42",
-       "Yaşlı kadın ilk kez başını kaldırıyor.\nKulağındaki cihazı düzeltiyor.\n“Radyoyu duyunca açarım,” diyor. “O geceden beri.”"
+       "Yaşlı kadın ilk kez başını kaldırıyor. Kulağındaki cihazı düzeltiyor.\n{Örgücü teyze}“Radyoyu duyunca açarım. O geceden beri.”"
       ]
      ]
     ],
@@ -510,56 +660,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "4": {
-    "ad": "Tarık",
-    "k": [
-     [
-      [
-       50,
-       "23.43",
-       "“Annem içeride,” diyor. “Cihazını kapatmış, camı duymuyor. Seni de duymamıştır.”\nSen konuşunca ağzından buhar çıkıyor.\nOnunkinden çıkmıyor."
-      ]
-     ],
-     [
-      [
-       51,
-       "23.44",
-       "“İçeride üşüyen bir adam vardı,” diyor. “Paltomu ona verdim, birazdan alırım dedim.”\nBaşıyla camdaki şapkalı gölgeyi gösteriyor. “Her yıl geri vermeye geliyor.”"
-      ]
-     ],
-     [
-      [
-       52,
-       "23.45",
-       "“Üç yıldır iskeleyi görüyorum. Bilet soruyorlar. Biletim paltomda.”\nGülüyor.\n“Komik, değil mi?”"
-      ]
-     ],
-     [
-      [
-       53,
-       "23.46",
-       "“Sen de benim gibi misin?” diye soruyorsun.\n“Ben de öldüm mü?”\nTarık elini senin göğsüne koyuyor. “Hayır,” diyor. “Seninki atıyor.”"
-      ]
-     ],
-     [
-      [
-       54,
-       "23.47",
-       "İçeriden bir ses geliyor. Yaklaşıyor.\nTın. Tın.\nTarık korkuluğa doğru geriliyor."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Seni kim itti?” de",
-      "4b"
-     ],
-     [
-      "“Paltonu istiyor musun?” de",
-      "4b"
-     ]
-    ]
-   },
    "4b": {
     "ad": "Tepsi",
     "k": [
@@ -567,12 +667,12 @@ const HIKAYE2={
       [
        55,
        "23.48",
-       "Cevap vermiyor.\nKapıya bakıyor.\nSen de onun baktığı yere bakıyorsun."
+       "{Sen}“Seni kim itti?”\nCevap vermiyor. Kapıya bakıyor.\nSen de onun baktığı yere bakıyorsun."
       ],
       [
        56,
        "23.48",
-       "“Çok,” diyor. “Ama verirsen ben inerim.”\n“Sen ne olursun, onu düşün.”"
+       "{Sen}“Paltonu istiyor musun?”\n{Genç Tarık}“Çok. Ama verirsen ben inerim. Sen ne olursun, onu düşün.”"
       ]
      ],
      [
@@ -586,14 +686,14 @@ const HIKAYE2={
       [
        58,
        "23.51",
-       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nO gece ona müjdeyi çaycı vermiş."
+       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nSabri, çaycının adı. O gece müjdeyi o vermiş. Peşinden de o çıkmış."
       ]
      ],
      [
       [
        59,
        "23.52",
-       "“Polise onunla hiç konuşmadım demiştim,” diyor çaycı.\nTepside tek bardak var, yanında senin biletin.\n“Paltoyu ver. Biletini al. İkimiz de evimize gidelim.”"
+       "{Çaycı Sabri}“Polise onunla hiç konuşmadım demiştim.”\nTepside tek bardak var, yanında senin biletin.\n{Çaycı Sabri}“Paltoyu ver. Biletini al. İkimiz de evimize gidelim.”"
       ]
      ],
      [
@@ -615,56 +715,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "5": {
-    "ad": "Bavullu adam",
-    "k": [
-     [
-      [
-       61,
-       "23.43",
-       "Adı Fikret. Şapkasını dizine koyuyor.\n“O gece bu vapurdaydım,” diyor. “Titriyordum. Bir genç paltosunu bana verdi.”\n[5=0]Bavulu açıyor. İçi palto dolu. “Üç yıldır geri vermek için arıyorum.”"
-      ]
-     ],
-     [
-      [
-       62,
-       "23.44",
-       "“Isınınca uyumuşum. Uyandım, iskeledeyiz. İndim.”\n“Palto üstümde kalmış.”"
-      ]
-     ],
-     [
-      [
-       63,
-       "23.45",
-       "“Ertesi gün gazetede okudum. Denize düşmüş, dediler.”\n“Paltoyu kayıp eşyaya bıraktım. Kaçtım.”"
-      ]
-     ],
-     [
-      [
-       64,
-       "23.46",
-       "“Uyumadan önce bir şey gördüm,” diyor.\nSesini alçaltıyor.\n“Arkaya iki bardak çay çıktı. Bir bardak döndü.”"
-      ]
-     ],
-     [
-      [
-       65,
-       "23.47",
-       "Büfeye bakıyorsun. Kimse yok.\nDuvardaki personel fotoğrafı üç yıl öncesinin.\nÇaycı ortada, gülümsüyor. Hani iki yıldır buradaydı?"
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Neden sustun?” de",
-      "5b"
-     ],
-     [
-      "Paltonun astarını yokla",
-      "5b"
-     ]
-    ]
-   },
    "5b": {
     "ad": "Fiş",
     "k": [
@@ -672,12 +722,12 @@ const HIKAYE2={
       [
        66,
        "23.48",
-       "“Palto bendeydi,” diyor. “Kim inanırdı?”\nBavulun kapağını okşuyor.\n“Her pazar bir palto aldım. Hiçbiri o değildi.”"
+       "{Sen}“Neden sustun?”\n{Bavullu adam Fikret}“Palto bendeydi. Kim inanırdı?”\nPaltoları okşuyor.\n{Bavullu adam Fikret}“Her pazar bir palto aldım. Hiçbiri o değildi.”"
       ],
       [
        67,
        "23.48",
-       "Parmağın bir sertliğe değiyor.\nFikret’in yüzü bembeyaz oluyor.\n“Ben onu bir gece giydim,” diyor. “Hiç fark etmedim.”"
+       "Parmağın bir sertliğe değiyor. Fikret’in yüzü bembeyaz oluyor.\n{Bavullu adam Fikret}“Ben onu bir gece giydim. Hiç fark etmedim.”"
       ]
      ],
      [
@@ -691,14 +741,14 @@ const HIKAYE2={
       [
        58,
        "23.51",
-       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nİkramiyenin süresi iki yıl önce dolmuş."
+       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nSabri, çaycının adı. İkramiyenin süresi iki yıl önce dolmuş."
       ]
      ],
      [
       [
        59,
        "23.52",
-       "Tın. Tın.\n“Para için değil,” diyor çaycı. “O yazı benim. Polise onunla hiç konuşmadım demiştim.”\nTepside senin biletin var. “Paltoyu ver. Biletini al.”"
+       "Tın. Tın.\n{Çaycı Sabri}“Para için değil. O yazı benim. Polise onunla hiç konuşmadım demiştim.”\nTepside senin biletin var.\n{Çaycı Sabri}“Paltoyu ver. Biletini al.”"
       ]
      ],
      [
@@ -720,56 +770,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "6": {
-    "ad": "Mualla Hanım",
-    "k": [
-     [
-      [
-       69,
-       "23.43",
-       "“Mualla,” diyor. “Kusura bakma evladım. Cihaz kapalıyken dünyayı duymam.”\nDemek seni bu yüzden duymamış.\nRahat bir nefes alıyorsun."
-      ]
-     ],
-     [
-      [
-       70,
-       "23.44",
-       "“Her yılbaşı bu vapura binerim. Hep iki bilet alırım.”\nYanındaki boş yeri düzeltiyor.\n“Biri yolcum için.”"
-      ]
-     ],
-     [
-      [
-       73,
-       "23.45",
-       "“Son vapurdan beni aradı. ‘Anne, bir müjdem var,’ dedi.”\n“Sonra hat kesildi.”"
-      ]
-     ],
-     [
-      [
-       74,
-       "23.46",
-       "“Arkadan bir ses geliyordu,” diyor. “Üç yıldır kulağımda.”\nKaşığı alıp bardağına vuruyor.\nTın. Tın."
-      ]
-     ],
-     [
-      [
-       75,
-       "23.47",
-       "Büfedeki ses de tam o anda duruyor.\nMualla Hanım paltona bakıyor. Yüzü değişiyor.\n“O düğmeyi ben dikmiştim,” diyor."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "“Oğlunuzun mu?” de",
-      "6b"
-     ],
-     [
-      "Paltoyu ona ver, baksın",
-      "6b"
-     ]
-    ]
-   },
    "6b": {
     "ad": "Kırmızı iplik",
     "k": [
@@ -777,12 +777,12 @@ const HIKAYE2={
       [
        76,
        "23.48",
-       "“Tarık’ımın,” diyor.\nArka kapının camına bakıyor. Uzun uzun.\n“Üşüyordur,” diyor."
+       "{Sen}“Oğlunuzun mu?”\n{Örgücü teyze Mualla}“Tarık’ımın.”\nArka kapının camına bakıyor. Uzun uzun.\n{Örgücü teyze Mualla}“Üşüyordur.”"
       ],
       [
        77,
        "23.48",
-       "Paltoyu kucağına alıyor, yüzünü gömüyor.\nSonra astarını yokluyor. Kaşları çatılıyor.\n“Benim dikişim değil bu,” diyor."
+       "Paltoyu kucağına alıyor, yüzünü gömüyor. Sonra astarını yokluyor. Kaşları çatılıyor.\n{Örgücü teyze Mualla}“Tarık’ımın paltosu. Ama bu dikiş benim değil.”"
       ]
      ],
      [
@@ -796,14 +796,14 @@ const HIKAYE2={
       [
        58,
        "23.51",
-       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\n“Müjde buymuş,” diyor Mualla Hanım."
+       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.” Sabri, çaycının adı.\n{Örgücü teyze Mualla}“Müjde buymuş.”"
       ]
      ],
      [
       [
        59,
        "23.52",
-       "Tın. Tın.\n“Teyzeyi üzme,” diyor çaycı. “O yazı benim. Polise onunla hiç konuşmadım demiştim.”\nTepside senin biletin var. “Paltoyu ver. Biletini al.”"
+       "Tın. Tın.\n{Çaycı Sabri}“Teyzeyi üzme. O yazı benim. Polise onunla hiç konuşmadım demiştim.”\nTepside senin biletin var.\n{Çaycı Sabri}“Paltoyu ver. Biletini al.”"
       ]
      ],
      [
@@ -832,21 +832,21 @@ const HIKAYE2={
       [
        79,
        "23.56",
-       "Paltoyu omuzlarına koyuyorsun. Kollarını geçiriyor.\nTitremesi duruyor.\n“Verme demiştim,” diyor. Ağzından buhar çıkıyor."
+       "Paltoyu omuzlarına koyuyorsun. Kollarını geçiriyor. Titremesi duruyor.\n{Genç Tarık}“Verme demiştim.”\nAğzından buhar çıkıyor."
       ]
      ],
      [
       [
        80,
        "23.58",
-       "Çaycı tepsiye bakıyor. Sonra senin biletine. Sonra sana.\nBiletini denize bırakıyor.\n“Sen seçtin,” diyor."
+       "Çaycı tepsiye bakıyor. Sonra senin biletine. Sonra sana.\nBiletini denize bırakıyor.\n{Çaycı Sabri}“Sen seçtin.”"
       ]
      ],
      [
       [
        81,
        "00.00",
-       "Vapur yanaşıyor. Tarık cebinden biletini çıkarıyor.\nBiletçi kenarını koparıyor. “Hoş geldiniz.”\nÜç yolcu iniyor."
+       "Vapur yanaşıyor. Tarık cebinden biletini çıkarıyor. Biletçi kenarını koparıyor.\n{Biletçi}“Hoş geldiniz.”\nÜç yolcu iniyor."
       ]
      ],
      [
@@ -881,7 +881,7 @@ const HIKAYE2={
       [
        85,
        "23.58",
-       "Paltoyu sırtına geçiriyor. “Yakıştı mı?”\nArkasında ıslak saçlı bir genç duruyor. Elinde sararmış biletiyle.\n“Paltoyu giyen yolcudur,” diyor. “Senin biletin nerede?”"
+       "Paltoyu sırtına geçiriyor.\n{Çaycı Sabri}“Yakıştı mı?”\nArkasında ıslak saçlı bir genç duruyor. Elinde sararmış biletiyle.\n{Genç adam}“Paltoyu giyen yolcudur. Senin biletin nerede?”"
       ]
      ],
      [
@@ -895,14 +895,14 @@ const HIKAYE2={
       [
        87,
        "00.04",
-       "İskelede arkana dönüyorsun. Vapur çaycıyla birlikte sise giriyor. Tın. Tın.\n“Anne,” diyor genç, yaşlı kadına. Kadının cihazı kapalı. Duymuyor.\n[2=0]Fikret ağzını açıyor, kapatıyor. Yine sustu.\n[2=1]Fikret boş avucuna bakıyor. Yine sustu.\nSen de susuyorsun."
+       "İskelede arkana dönüyorsun. Vapur çaycıyla birlikte sise giriyor. Tın. Tın.\nGenç adam örgücü teyzeye sesleniyor.\n{Genç adam}“Anne.”\nTeyzenin cihazı kapalı. Duymuyor.\n[2=0]Bavullu adam ağzını açıyor, kapatıyor. Yine sustu. Sen de.\n[2=1]Bavullu adam boş avucuna bakıyor. Yine sustu. Sen de."
       ]
      ],
      [
       [
        88,
        "09.10",
-       "Sabah gazetesi: “Son vapurun çaycısı kayıp.” Kimse nedenini bilmeyecek.\n[3=0]Mualla Hanım kazağın kollarını yine söküyor.\n[3=1]Mualla Hanım gelecek yıla iki bilet almış.\nKapının önünde bir bardak çay duruyor. Buz gibi."
+       "Sabah gazetesi: “Son vapurun çaycısı kayıp.” Kimse nedenini bilmeyecek.\n[3=0]Örgücü teyze kazağın kollarını yine söküyor.\n[3=1]Örgücü teyze gelecek yıla yine iki bilet almış.\nKapının önünde bir bardak çay duruyor. Buz gibi."
       ]
      ]
     ],
@@ -923,7 +923,7 @@ const HIKAYE2={
       [
        90,
        "23.57",
-       "Çaycı uzun uzun denize bakıyor. Omuzları gevşiyor.\nBiletini avucuna koyuyor.\n“Aferin,” diyor. “Şimdi hepimiz unuturuz.”"
+       "Çaycı uzun uzun denize bakıyor. Omuzları gevşiyor. Biletini avucuna koyuyor.\n{Çaycı Sabri}“Aferin. Şimdi hepimiz unuturuz.”"
       ]
      ],
      [
@@ -937,7 +937,7 @@ const HIKAYE2={
       [
        92,
        "00.03",
-       "“Seneye görüşürüz,” diyor çaycı.\n[4=0]Hoparlör cızırdıyor: “Üç yıl oldu dört,” diyor kaptan, yavaşça.\n[4=1]Kimseye söylemedin. Söylemek artık daha da zor.\nTın. Tın."
+       "{Çaycı Sabri}“Seneye görüşürüz.”\n[4=0]Hoparlör cızırdıyor.\n[4=0]{Kaptan (hoparlör)}“Üç yıl oldu dört.”\n[4=1]Kimseye söylemedin. Söylemek artık daha da zor.\nTın. Tın."
       ]
      ],
      [
@@ -958,28 +958,28 @@ const HIKAYE2={
       [
        94,
        "23.55",
-       "Kapıyı açıyorsun. Sis salona doluyor.\n“Tarık,” diyorsun. “Annen burada.”\nÇaycının tepsisi elinden düşüyor."
+       "Kapıyı açıyorsun. Sis salona doluyor.\n{Sen}“Tarık. Annen burada.”\nÇaycının tepsisi elinden düşüyor."
       ]
      ],
      [
       [
        95,
        "23.56",
-       "Mualla Hanım ayağa kalkıyor. Kazağı başından geçiriyor.\nKolları tam geliyor.\n“Anne,” diyor Tarık. “Bir müjdem vardı.”\n“Söyledin ya evladım.”"
+       "Mualla Hanım ayağa kalkıyor. Kazağı başından geçiriyor. Kolları tam geliyor.\n{Genç Tarık}“Anne. Bir müjdem vardı.”\n{Örgücü teyze Mualla}“Söyledin ya evladım.”"
       ]
      ],
      [
       [
        96,
        "23.58",
-       "Paltonun cebinden eski bileti alıp Tarık’a veriyorsun.\nMualla Hanım ikinci biletini senin avucuna koyuyor.\n“Onunki varmış,” diyor. “Bu senin.”"
+       "Paltonun cebinden eski bileti alıp Tarık’a veriyorsun.\nMualla Hanım ikinci biletini senin avucuna koyuyor.\n{Örgücü teyze Mualla}“Onunki varmış. Bu senin.”"
       ]
      ],
      [
       [
        97,
        "00.00",
-       "Kaptan telsizle haber vermiş. İskelede iki polis var. Fişi uzatıyorsun.\n[2=0]“Ben de gördüm,” diyor Fikret. “O gün sorduğunda söyleyemedim.”\n[2=1]“Ben de gördüm,” diyor Fikret. Bu kez susmuyor.\nÇaycı ilk kez gülümsemiyor."
+       "Kaptan telsizle haber vermiş. İskelede iki polis var. Fişi uzatıyorsun.\n[2=0]{Bavullu adam}“Ben de gördüm. O gün sorduğunda söyleyemedim.”\n[2=1]{Bavullu adam}“Ben de gördüm. Bu kez susmayacağım.”\nÇaycı ilk kez gülümsemiyor."
       ]
      ],
      [
@@ -993,6 +993,28 @@ const HIKAYE2={
     "s": null,
     "son": 1
    }
+  },
+  "ozet": {
+   "A": [
+    "Güvertedeki genç adam Tarık’tı. Üç yıl önce büyük ikramiyeyi kazandı, çaycı Sabri bileti almak için onu denize itti.",
+    "Bu vapurda paltoyu giyen ve bileti olan iner. Paltoyu ona verdin, bileti de cebindeydi. Üç yıl sonra ilk kez o indi.",
+    "Çaycı senin biletini denize attı. Tarık’ın yerine vapurda artık sen bekliyorsun."
+   ],
+   "B": [
+    "Paltonun sahibi genç adam Tarık’tı. Üç yıl önce büyük ikramiyeyi kazandı, çaycı Sabri bileti almak için onu denize itti.",
+    "Paltoyu çaycıya verdin, o da kanıtı yaktı. Ama palto artık onun üstündeydi ve bileti yoktu. Bu yüzden vapurda o kaldı.",
+    "Tarık sonunda indi. Annesi, örgücü teyzeydi. Onu duymadı. Sen de bavullu adam da gerçeği kimseye söylemediniz."
+   ],
+   "C": [
+    "Paltonun sahibi genç adam Tarık’tı. Üç yıl önce büyük ikramiyeyi kazandı, çaycı Sabri bileti almak için onu denize itti.",
+    "Paltoyu denize atınca kanıt da gitti, Tarık’ın bileti de. Çaycı kurtuldu, Tarık vapurda kaldı.",
+    "Ama palto evine geri geldi. Cebinde gelecek yılın bileti var. Gerçeği bilip sustuğun için yolculuk artık senin."
+   ],
+   "D": [
+    "Paltonun sahibi Tarık’tı. Üç yıl önce büyük ikramiyeyi kazandı, çaycı Sabri bileti almak için onu denize itti.",
+    "Fişi polise verdin, çaycı yakalandı. Tarık üç yıl sonra annesine, örgücü teyzeye kavuştu.",
+    "Mualla Hanım o gece vapurda uykusunda öldü. Oğluyla kol kola yürüyen onun ruhuydu. Yerde yalnız senin ayak izin bu yüzden vardı."
+   ]
   }
  },
  "en": {
@@ -1003,10 +1025,10 @@ const HIKAYE2={
    "Fate is in your hands."
   ],
   "ipucu": {
-   "A": "“Don’t give me the coat,” he said. Who was he protecting you from?",
-   "B": "The proof burned in the stove. But one other person had read that receipt. Who?",
-   "C": "Two glasses of tea went out to the back. One came back. Where is the other?",
-   "D": "Mrs. Mualla bought two tickets every year. How many people got off the ferry tonight?"
+   "A": "What if you hadn’t given him the coat?",
+   "B": "What if you had refused the deal?",
+   "C": "What if you hadn’t thrown the coat away?",
+   "D": "What if you hadn’t brought Tarık to his mother?"
   },
   "evren": {
    "A": "In this universe you gave away your coat. He got off. You stayed.",
@@ -1019,11 +1041,261 @@ const HIKAYE2={
    "The tea man wrote the number on the back of a receipt and handed it to him, to share the joy. Tarık folded it around his ticket and tucked it into the lining of his coat.",
    "On a bench, a man was shivering. Tarık gave him the coat. “I’ll be back for it in a minute.”",
    "He went out on the aft deck to call his mother. The tea man followed with two glasses of tea. “Where’s the ticket?” he said. “In my coat.”",
-   "One glass came back. But the ferry had docked, and the coat had already gone ashore.",
+   "The tea man pushed him into the sea and went back for the ticket. He had taken two glasses out. He came back with one. But the ferry had docked, and the coat had already gone ashore.",
    "The man kept what he saw to himself. The tea man said, “I never spoke to him.” A year later the prize expired. Tarık had died for nothing.",
    "For three years the coat waited in a storeroom. Then, at a flea market, it took your hand."
   ],
   "sahne": {
+   "2": {
+    "ad": "The aft deck",
+    "k": [
+     [
+      [
+       28,
+       "23:33",
+       "The door is heavy. The cold hits your face.\nIn the fog there is one bare bulb.\nAnd him."
+      ]
+     ],
+     [
+      [
+       29,
+       "23:34",
+       "He can’t be more than twenty-five. His shirt is soaked through.\nIt isn’t raining."
+      ]
+     ],
+     [
+      [
+       30,
+       "23:35",
+       "He turns and looks at you. Then at the coat.\n{Young man}“At last.”"
+      ]
+     ],
+     [
+      [
+       31,
+       "23:36",
+       "You take a step back.\n{Young man}“Don’t be afraid. I’m only waiting.”\nThe boards under your feet are dry. Where he stands, there’s a pool of water."
+      ]
+     ],
+     [
+      [
+       32,
+       "23:37",
+       "{Young man}“Don’t give me the coat. However much I ask for it, don’t.”\nHis teeth are chattering."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “What’s your name?”",
+      "2b"
+     ],
+     [
+      "Offer him your glove",
+      "2b"
+     ]
+    ]
+   },
+   "3": {
+    "ad": "Inside",
+    "k": [
+     [
+      [
+       39,
+       "23:33",
+       "You stay in. You pull the coat tight around you.\nA hand presses against the glass of the back door. From outside.\nThe palm is dripping wet."
+      ]
+     ],
+     [
+      [
+       40,
+       "23:34",
+       "The hand is gone. The print stays on the glass.\nThe print is on the inside."
+      ]
+     ],
+     [
+      [
+       41,
+       "23:35",
+       "There’s a cloth label inside the collar. The stitching has come loose. You’ve only just noticed it.\n{Label}“Lost Property. December 31.”\nSomeone left this coat on a ferry."
+      ]
+     ],
+     [
+      [
+       42,
+       "23:36",
+       "The man with the suitcase has moved to the bench beside you.\nA bit of cloth is sticking out by the lock.\nCamel. The color of your coat."
+      ]
+     ],
+     [
+      [
+       43,
+       "23:37",
+       "For a second the lights go out. They come back.\nThe man is gone. The suitcase is still there."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Call out “What’s in the suitcase?”",
+      "3b"
+     ],
+     [
+      "Open the suitcase yourself",
+      "3b"
+     ]
+    ]
+   },
+   "4": {
+    "ad": "Tarık",
+    "k": [
+     [
+      [
+       50,
+       "23:43",
+       "{Young Tarık}“My mother’s inside, knitting. Her hearing aid is off. She can’t hear me at the window. She won’t have heard you, either.”\nWhen you speak, your breath turns to mist.\nHis doesn’t."
+      ]
+     ],
+     [
+      [
+       51,
+       "23:44",
+       "{Young Tarık}“There was a man inside, freezing. I gave him my coat. I said I’d be back for it in a minute.”\nHe nods at the shadow in the hat.\n{Young Tarık}“He comes every year to give it back.”"
+      ]
+     ],
+     [
+      [
+       52,
+       "23:45",
+       "{Young Tarık}“For three years I’ve seen the pier. They ask for my ticket. My ticket’s in my coat.”\nHe laughs.\n{Young Tarık}“Funny, isn’t it?”"
+      ]
+     ],
+     [
+      [
+       53,
+       "23:46",
+       "{You}“Are you like me? Am I dead, too?”\nTarık lays his hand on your chest.\n{Young Tarık}“No. Yours is beating.”"
+      ]
+     ],
+     [
+      [
+       54,
+       "23:47",
+       "A sound from inside. Coming closer.\nClink. Clink.\nTarık backs away toward the railing."
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Who pushed you?”",
+      "4b"
+     ],
+     [
+      "Say “Do you want your coat?”",
+      "4b"
+     ]
+    ]
+   },
+   "5": {
+    "ad": "The man with the suitcase",
+    "k": [
+     [
+      [
+       61,
+       "23:43",
+       "He puts his hat on his knee. His name is Fikret.\n{Suitcase man Fikret}“I was on this ferry that night. I was shivering. A young man gave me his coat.”\n[5=0]He opens the suitcase. It’s full of coats.\n[5=0]{Suitcase man Fikret}“I’ve been searching for three years, to give it back.”"
+      ]
+     ],
+     [
+      [
+       62,
+       "23:44",
+       "{Suitcase man Fikret}“Once I was warm, I fell asleep. I woke up and we were at the pier. I got off with the coat still on.”"
+      ]
+     ],
+     [
+      [
+       63,
+       "23:45",
+       "{Suitcase man Fikret}“I read it in the paper the next day. Fell overboard, they said. I left the coat at lost property. And I ran.”"
+      ]
+     ],
+     [
+      [
+       64,
+       "23:46",
+       "He lowers his voice.\n{Suitcase man Fikret}“Before I fell asleep, I saw something. The tea man took two glasses of tea out to the back. He came back with one.”"
+      ]
+     ],
+     [
+      [
+       65,
+       "23:47",
+       "You look at the counter. No one there.\nThe crew photo on the wall is three years old.\nThere’s the tea man in the middle, smiling. Two years on this ferry, didn’t he say?"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Why did you keep silent?”",
+      "5b"
+     ],
+     [
+      "Feel the lining of the coat",
+      "5b"
+     ]
+    ]
+   },
+   "6": {
+    "ad": "Mrs. Mualla",
+    "k": [
+     [
+      [
+       69,
+       "23:43",
+       "{Knitting lady Mualla}“I’m Mualla. Forgive me, dear. With my hearing aid off, the world goes silent.”\nSo that’s why she didn’t hear you.\nYou breathe out."
+      ]
+     ],
+     [
+      [
+       70,
+       "23:44",
+       "{Knitting lady Mualla}“I take this ferry every New Year’s Eve. I always buy two tickets.”\nShe smooths the empty seat beside her.\n{Knitting lady Mualla}“One is for my son.”"
+      ]
+     ],
+     [
+      [
+       73,
+       "23:45",
+       "{Knitting lady Mualla}“He called me from the last ferry. ‘Mom, I have good news,’ he said. Then the line went dead.”"
+      ]
+     ],
+     [
+      [
+       74,
+       "23:46",
+       "{Knitting lady Mualla}“There was a sound behind him. I’ve been hearing it for three years.”\nShe picks up her spoon and taps the glass.\nClink. Clink."
+      ]
+     ],
+     [
+      [
+       75,
+       "23:47",
+       "At that very moment, the sound at the counter stops.\nMrs. Mualla looks at your coat. Her face changes.\n{Knitting lady Mualla}“I sewed that button on.”"
+      ]
+     ]
+    ],
+    "s": [
+     [
+      "Say “Is it your son’s?”",
+      "6b"
+     ],
+     [
+      "Give her the coat, let her look",
+      "6b"
+     ]
+    ]
+   },
    "G1": {
     "ad": "The last ferry",
     "k": [
@@ -1059,7 +1331,7 @@ const HIKAYE2={
       [
        5,
        "23:03",
-       "The tea man sets his tray down next to your ticket.\n“Welcome aboard. Your coat’s wet,” he says. “Give it here, I’ll dry it by the stove.”\nYou don’t. “Some tea, at least.”"
+       "The tea man sets his tray down next to your ticket.\n{Tea man}“Welcome aboard. Your coat’s wet. Give it here, I’ll dry it by the stove.”\nYou don’t.\n{Tea man}“Some tea, at least.”"
       ]
      ]
     ],
@@ -1086,7 +1358,7 @@ const HIKAYE2={
       [
        7,
        "23:04",
-       "“Suit yourself,” he says. His smile stays where it is.\nHe picks up his tray and goes.\nClink. Clink. A spoon against a glass."
+       "{You}“No, thanks.”\n{Tea man}“Suit yourself.”\nHis smile stays where it is. He picks up his tray and goes.\nClink. Clink. A spoon against a glass."
       ]
      ],
      [
@@ -1107,7 +1379,7 @@ const HIKAYE2={
       [
        10,
        "23:10",
-       "“Two years I’ve worked this ferry,” the tea man says from his counter, “and I’ve never seen fog like this.”\nOn the wall behind him hangs a small photo of the crew."
+       "{Tea man}“Two years I’ve worked this ferry, and I’ve never seen fog like this.”\nOn the wall behind him hangs a small photo of the crew."
       ]
      ],
      [
@@ -1136,7 +1408,7 @@ const HIKAYE2={
       [
        12,
        "23:12",
-       "“No,” he says. Much too quickly.\n“That coat… where did you get it?”\nHe turns back before you can answer."
+       "{You}“Do we know each other?”\n{Suitcase man}“No. That coat… where did you get it?”\nHe turns back before you can answer."
       ],
       [
        13,
@@ -1191,7 +1463,7 @@ const HIKAYE2={
       [
        18,
        "23:19",
-       "She’s counting stitches. “Knit one, purl one.”\nThen, without looking at you: “Three years and I can’t finish it. The sleeves always come out short.”"
+       "She counts her stitches without looking at you.\n{Knitting lady}“Knit one, purl one. Three years and I can’t finish it. The sleeves always come out short.”"
       ],
       [
        19,
@@ -1224,7 +1496,7 @@ const HIKAYE2={
       [
        23,
        "23:26",
-       "There’s a notice beside the counter. Someone puts up a new one every year.\n“Missing since the last ferry on December 31. If you know anything, please call.”\nThe photo has run in the damp. Only the coat is clear.\nYour coat."
+       "There’s a notice beside the counter. Someone puts up a new one every year.\n{Notice}“Missing since the last ferry on December 31. If you know anything, please call.”\nThe photo has run in the damp. Only the coat is clear.\nYour coat."
       ]
      ]
     ],
@@ -1246,7 +1518,7 @@ const HIKAYE2={
       [
        71,
        "23:28",
-       "You knock at the wheelhouse door. The captain doesn’t turn around.\n“I know,” he says. “Three years now, every New Year’s Eve, I make the same announcement.”"
+       "You knock at the wheelhouse door. The captain doesn’t turn around.\n{Captain}“I know. Three years now, every New Year’s Eve, I make the same announcement.”"
       ],
       [
        72,
@@ -1258,14 +1530,14 @@ const HIKAYE2={
       [
        24,
        "23:30",
-       "The loudspeaker crackles.\n“Three passengers came through the turnstile. There are four on board.”"
+       "The loudspeaker crackles.\n{Captain (loudspeaker)}“Three passengers came through the turnstile. There are four on board.”"
       ]
      ],
      [
       [
        25,
        "23:30",
-       "“We dock at midnight. Have your tickets ready.”\nA crackle.\n“Anyone without a ticket stays on the ferry.”"
+       "{Captain (loudspeaker)}“We dock at midnight. Have your tickets ready.”\nA crackle.\n{Captain (loudspeaker)}“Anyone without a ticket stays on the ferry.”"
       ]
      ],
      [
@@ -1279,7 +1551,7 @@ const HIKAYE2={
       [
        27,
        "23:32",
-       "“Don’t go out on the aft deck,” says the tea man, right by your ear.\n“It’s slippery. A man fell, three years ago.”\nClink. Clink."
+       "The tea man speaks right by your ear.\n{Tea man}“Don’t go out on the aft deck. It’s slippery. A man fell, three years ago.”\nClink. Clink."
       ]
      ]
     ],
@@ -1294,56 +1566,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "2": {
-    "ad": "The aft deck",
-    "k": [
-     [
-      [
-       28,
-       "23:33",
-       "The door is heavy. The cold hits your face.\nIn the fog there is one bare bulb.\nAnd him."
-      ]
-     ],
-     [
-      [
-       29,
-       "23:34",
-       "He can’t be more than twenty-five. His shirt is soaked through.\nIt isn’t raining."
-      ]
-     ],
-     [
-      [
-       30,
-       "23:35",
-       "He turns and looks at you. Then at the coat.\n“At last,” he says."
-      ]
-     ],
-     [
-      [
-       31,
-       "23:36",
-       "You take a step back.\n“Don’t be afraid,” he says. “I’m only waiting.”\nThe boards under your feet are dry. Where he stands, there’s a pool of water."
-      ]
-     ],
-     [
-      [
-       32,
-       "23:37",
-       "“Don’t give me the coat,” he says.\n“However much I ask for it, don’t.”\nHis teeth are chattering."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “What’s your name?”",
-      "2b"
-     ],
-     [
-      "Offer him your glove",
-      "2b"
-     ]
-    ]
-   },
    "2b": {
     "ad": "Two glasses",
     "k": [
@@ -1351,33 +1573,33 @@ const HIKAYE2={
       [
        33,
        "23:38",
-       "“Tarık,” he says.\nAs if no one had asked in a long time.\nThen: “Do you have your ticket?”"
+       "{You}“What’s your name?”\n{Young Tarık}“Tarık.”\nAs if no one had asked in a long time.\n{Young Tarık}“Do you have your ticket?”"
       ],
       [
        34,
        "23:38",
-       "He takes the glove. For a moment his hand touches yours.\nIce.\n“I’m Tarık,” he says. “Do you have your ticket?”"
+       "He takes the glove. For a moment his hand touches yours. Ice.\n{Young Tarık}“I’m Tarık. Do you have your ticket?”"
       ]
      ],
      [
       [
        35,
        "23:39",
-       "You show him the one from your pocket.\n“That one’s mine,” he says. “Someone else has yours.”"
+       "You show him the one from your pocket.\n{Young Tarık}“That one’s mine. Someone else has yours.”"
       ]
      ],
      [
       [
        36,
        "23:40",
-       "At the foot of the railing there’s a tea glass.\nMoss has grown inside it.\n“There were two of them that night,” he says."
+       "At the foot of the railing there’s a tea glass. Moss has grown inside it.\n{Young Tarık}“There were two of them that night.”"
       ]
      ],
      [
       [
        37,
        "23:41",
-       "“I was going to call my mother. I had good news.”\nHe opens his hand. It’s empty.\n“I said the ticket was in my coat. I wish I hadn’t.”"
+       "{Young Tarık}“I was going to call my mother. I had good news.”\nHe opens his hand. It’s empty.\n{Young Tarık}“I said the ticket was in my coat. I wish I hadn’t.”"
       ]
      ],
      [
@@ -1399,56 +1621,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "3": {
-    "ad": "Inside",
-    "k": [
-     [
-      [
-       39,
-       "23:33",
-       "You stay in. You pull the coat tight around you.\nA hand presses against the glass of the back door. From outside.\nThe palm is dripping wet."
-      ]
-     ],
-     [
-      [
-       40,
-       "23:34",
-       "The hand is gone. The print stays on the glass.\nThe print is on the inside."
-      ]
-     ],
-     [
-      [
-       41,
-       "23:35",
-       "There’s a cloth label inside the collar. The stitching has come loose. You’ve only just noticed it.\n“Lost Property. December 31.”\nSomeone left this coat on a ferry."
-      ]
-     ],
-     [
-      [
-       42,
-       "23:36",
-       "The man with the suitcase has moved to the bench beside you.\nA bit of cloth is sticking out by the lock.\nCamel. The color of your coat."
-      ]
-     ],
-     [
-      [
-       43,
-       "23:37",
-       "For a second the lights go out. They come back.\nThe man is gone. The suitcase is still there."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Call out “What’s in the suitcase?”",
-      "3b"
-     ],
-     [
-      "Open the suitcase yourself",
-      "3b"
-     ]
-    ]
-   },
    "3b": {
     "ad": "The suitcase",
     "k": [
@@ -1456,12 +1628,12 @@ const HIKAYE2={
       [
        44,
        "23:38",
-       "“Don’t,” he says behind you. He’s almost pleading.\nHe opens the lock himself. His hands are shaking."
+       "{You}“What’s in the suitcase?”\n{Suitcase man}“Don’t open it.”\nHe’s almost pleading. He opens the lock himself. His hands are shaking."
       ],
       [
        45,
        "23:38",
-       "The lock opens easily. You lift the lid.\nA hand closes around your wrist.\n“If you’d asked, I would have shown you.”"
+       "The lock opens easily. You lift the lid. A hand closes around your wrist.\n{Suitcase man}“If you’d asked, I would have shown you.”"
       ]
      ],
      [
@@ -1475,7 +1647,7 @@ const HIKAYE2={
       [
        47,
        "23:40",
-       "“Three years I’ve been searching,” he says. “The markets, the junk shops…”\nHe swallows.\n“And you had the right one.”"
+       "{Suitcase man}“Three years I’ve been searching. The markets, the junk shops…”\nHe swallows.\n{Suitcase man}“And you had the right one.”"
       ]
      ],
      [
@@ -1489,7 +1661,7 @@ const HIKAYE2={
       [
        49,
        "23:42",
-       "For the first time, the old woman lifts her head.\nShe adjusts the hearing aid in her ear.\n“I turn it on when the radio starts,” she says. “Ever since that night.”"
+       "For the first time, the old woman lifts her head. She adjusts the hearing aid in her ear.\n{Knitting lady}“I turn it on when the radio starts. Ever since that night.”"
       ]
      ]
     ],
@@ -1504,56 +1676,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "4": {
-    "ad": "Tarık",
-    "k": [
-     [
-      [
-       50,
-       "23:43",
-       "“My mother’s inside,” he says. “Her hearing aid is off. She can’t hear me at the window. She won’t have heard you, either.”\nWhen you speak, your breath turns to mist.\nHis doesn’t."
-      ]
-     ],
-     [
-      [
-       51,
-       "23:44",
-       "“There was a man inside, freezing,” he says. “I gave him my coat. I said I’d be back for it in a minute.”\nHe nods at the shadow in the hat. “He comes every year to give it back.”"
-      ]
-     ],
-     [
-      [
-       52,
-       "23:45",
-       "“For three years I’ve seen the pier. They ask for my ticket. My ticket’s in my coat.”\nHe laughs.\n“Funny, isn’t it?”"
-      ]
-     ],
-     [
-      [
-       53,
-       "23:46",
-       "“Are you like me?” you ask.\n“Am I dead, too?”\nTarık lays his hand on your chest. “No,” he says. “Yours is beating.”"
-      ]
-     ],
-     [
-      [
-       54,
-       "23:47",
-       "A sound from inside. Coming closer.\nClink. Clink.\nTarık backs away toward the railing."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Who pushed you?”",
-      "4b"
-     ],
-     [
-      "Say “Do you want your coat?”",
-      "4b"
-     ]
-    ]
-   },
    "4b": {
     "ad": "The tray",
     "k": [
@@ -1561,12 +1683,12 @@ const HIKAYE2={
       [
        55,
        "23:48",
-       "He doesn’t answer.\nHe’s looking at the door.\nYou look where he is looking."
+       "{You}“Who pushed you?”\nHe doesn’t answer. He’s looking at the door.\nYou look where he is looking."
       ],
       [
        56,
        "23:48",
-       "“So much,” he says. “But if you give it to me, I’m the one who gets off.”\n“Think about what happens to you.”"
+       "{You}“Do you want your coat?”\n{Young Tarık}“So much. But if you give it to me, I’m the one who gets off. Think about what happens to you.”"
       ]
      ],
      [
@@ -1580,14 +1702,14 @@ const HIKAYE2={
       [
        58,
        "23:51",
-       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSo it was the tea man who gave him the good news that night."
+       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSabri is the tea man’s name. He brought the good news that night. And he followed him out."
       ]
      ],
      [
       [
        59,
        "23:52",
-       "“I told the police I never spoke to him,” says the tea man.\nOne glass on the tray. Beside it, your ticket.\n“Give me the coat. Take your ticket. We both go home.”"
+       "{Tea man Sabri}“I told the police I never spoke to him.”\nOne glass on the tray. Beside it, your ticket.\n{Tea man Sabri}“Give me the coat. Take your ticket. We both go home.”"
       ]
      ],
      [
@@ -1609,56 +1731,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "5": {
-    "ad": "The man with the suitcase",
-    "k": [
-     [
-      [
-       61,
-       "23:43",
-       "His name is Fikret. He puts his hat on his knee.\n“I was on this ferry that night,” he says. “I was shivering. A young man gave me his coat.”\n[5=0]He opens the suitcase. It’s full of coats. “I’ve been searching for three years, to give it back.”"
-      ]
-     ],
-     [
-      [
-       62,
-       "23:44",
-       "“Once I was warm, I fell asleep. I woke up and we were at the pier. I got off.”\n“I still had the coat on.”"
-      ]
-     ],
-     [
-      [
-       63,
-       "23:45",
-       "“I read it in the paper the next day. Fell overboard, they said.”\n“I left the coat at lost property. And I ran.”"
-      ]
-     ],
-     [
-      [
-       64,
-       "23:46",
-       "“Before I fell asleep, I saw something,” he says.\nHe lowers his voice.\n“Two glasses of tea went out to the back. One glass came back.”"
-      ]
-     ],
-     [
-      [
-       65,
-       "23:47",
-       "You look at the counter. No one there.\nThe crew photo on the wall is three years old.\nThere’s the tea man in the middle, smiling. Two years on this ferry, didn’t he say?"
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Why did you keep silent?”",
-      "5b"
-     ],
-     [
-      "Feel the lining of the coat",
-      "5b"
-     ]
-    ]
-   },
    "5b": {
     "ad": "The receipt",
     "k": [
@@ -1666,12 +1738,12 @@ const HIKAYE2={
       [
        66,
        "23:48",
-       "“I had the coat,” he says. “Who would have believed me?”\nHe strokes the coats in the suitcase.\n“Every Sunday I bought another one. It was never the right one.”"
+       "{You}“Why did you keep silent?”\n{Suitcase man Fikret}“I had the coat. Who would have believed me?”\nHe strokes the coats.\n{Suitcase man Fikret}“Every Sunday I bought another one. It was never the right one.”"
       ],
       [
        67,
        "23:48",
-       "Your finger finds something stiff.\nFikret turns white.\n“I wore it for a whole night,” he says. “I never noticed.”"
+       "Your finger finds something stiff. Fikret turns white.\n{Suitcase man Fikret}“I wore it for a whole night. I never noticed.”"
       ]
      ],
      [
@@ -1685,14 +1757,14 @@ const HIKAYE2={
       [
        58,
        "23:51",
-       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nThe prize expired two years ago."
+       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSabri is the tea man’s name. The prize expired two years ago."
       ]
      ],
      [
       [
        59,
        "23:52",
-       "Clink. Clink.\n“It’s not about the money,” says the tea man. “That’s my handwriting. I told the police I never spoke to him.”\nYour ticket is on his tray. “Give me the coat. Take your ticket.”"
+       "Clink. Clink.\n{Tea man Sabri}“It’s not about the money. That’s my handwriting. I told the police I never spoke to him.”\nYour ticket is on his tray.\n{Tea man Sabri}“Give me the coat. Take your ticket.”"
       ]
      ],
      [
@@ -1714,56 +1786,6 @@ const HIKAYE2={
      ]
     ]
    },
-   "6": {
-    "ad": "Mrs. Mualla",
-    "k": [
-     [
-      [
-       69,
-       "23:43",
-       "“Mualla,” she says. “Forgive me, dear. With my hearing aid off, the world goes silent.”\nSo that’s why she didn’t hear you.\nYou breathe out."
-      ]
-     ],
-     [
-      [
-       70,
-       "23:44",
-       "“I take this ferry every New Year’s Eve. I always buy two tickets.”\nShe smooths the empty seat beside her.\n“One is for my passenger.”"
-      ]
-     ],
-     [
-      [
-       73,
-       "23:45",
-       "“He called me from the last ferry. ‘Mom, I have good news,’ he said.”\n“Then the line went dead.”"
-      ]
-     ],
-     [
-      [
-       74,
-       "23:46",
-       "“There was a sound behind him,” she says. “I’ve been hearing it for three years.”\nShe picks up her spoon and taps the glass.\nClink. Clink."
-      ]
-     ],
-     [
-      [
-       75,
-       "23:47",
-       "At that very moment, the sound at the counter stops.\nMrs. Mualla looks at your coat. Her face changes.\n“I sewed that button on,” she says."
-      ]
-     ]
-    ],
-    "s": [
-     [
-      "Say “Is it your son’s?”",
-      "6b"
-     ],
-     [
-      "Give her the coat, let her look",
-      "6b"
-     ]
-    ]
-   },
    "6b": {
     "ad": "Red thread",
     "k": [
@@ -1771,12 +1793,12 @@ const HIKAYE2={
       [
        76,
        "23:48",
-       "“My Tarık’s,” she says.\nShe looks at the glass in the back door. For a long, long time.\n“He must be so cold,” she says."
+       "{You}“Is it your son’s?”\n{Knitting lady Mualla}“My Tarık’s.”\nShe looks at the glass in the back door. For a long, long time.\n{Knitting lady Mualla}“He must be so cold.”"
       ],
       [
        77,
        "23:48",
-       "She takes the coat in her lap and buries her face in it.\nThen she feels along the lining. She frowns.\n“This isn’t my stitching,” she says."
+       "She takes the coat in her lap and buries her face in it. Then she feels along the lining. She frowns.\n{Knitting lady Mualla}“This is my Tarık’s coat. But this isn’t my stitching.”"
       ]
      ],
      [
@@ -1790,14 +1812,14 @@ const HIKAYE2={
       [
        58,
        "23:51",
-       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\n“So that was the good news,” says Mrs. Mualla."
+       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.” Sabri is the tea man’s name.\n{Knitting lady Mualla}“So that was the good news.”"
       ]
      ],
      [
       [
        59,
        "23:52",
-       "Clink. Clink.\n“Don’t upset the lady,” says the tea man. “That’s my handwriting. I told the police I never spoke to him.”\nYour ticket is on his tray. “Give me the coat. Take your ticket.”"
+       "Clink. Clink.\n{Tea man Sabri}“Don’t upset the lady. That’s my handwriting. I told the police I never spoke to him.”\nYour ticket is on his tray.\n{Tea man Sabri}“Give me the coat. Take your ticket.”"
       ]
      ],
      [
@@ -1826,21 +1848,21 @@ const HIKAYE2={
       [
        79,
        "23:56",
-       "You put the coat around his shoulders. You guide his arms into the sleeves.\nThe shivering stops.\n“I told you not to,” he says. His breath turns to mist."
+       "You put the coat around his shoulders. You guide his arms into the sleeves. The shivering stops.\n{Young Tarık}“I told you not to.”\nHis breath turns to mist."
       ]
      ],
      [
       [
        80,
        "23:58",
-       "The tea man looks at the tray. At your ticket. At you.\nHe drops your ticket into the sea.\n“You chose,” he says."
+       "The tea man looks at the tray. At your ticket. At you.\nHe drops your ticket into the sea.\n{Tea man Sabri}“You chose.”"
       ]
      ],
      [
       [
        81,
        "00:00",
-       "The ferry docks. Tarık takes his ticket out of his pocket.\nThe ticket man tears off the stub. “Welcome.”\nThree passengers get off."
+       "The ferry docks. Tarık takes his ticket out of his pocket. The ticket man tears off the stub.\n{Ticket man}“Welcome.”\nThree passengers get off."
       ]
      ],
      [
@@ -1875,7 +1897,7 @@ const HIKAYE2={
       [
        85,
        "23:58",
-       "He slips the coat on. “Does it suit me?”\nBehind him stands a young man with wet hair, holding a yellowed ticket.\n“Whoever wears the coat is the passenger,” he says. “Where’s your ticket?”"
+       "He slips the coat on.\n{Tea man Sabri}“Does it suit me?”\nBehind him stands a young man with wet hair, holding a yellowed ticket.\n{Young man}“Whoever wears the coat is the passenger. Where’s your ticket?”"
       ]
      ],
      [
@@ -1889,14 +1911,14 @@ const HIKAYE2={
       [
        87,
        "00:04",
-       "On the pier you look back. The ferry slips into the fog, and the tea man with it. Clink. Clink.\n“Mom,” the young man says to the old woman. Her hearing aid is off. She doesn’t hear.\n[2=0]Fikret opens his mouth and closes it. Silent again.\n[2=1]Fikret looks at his empty palm. Silent again.\nYou are silent, too."
+       "On the pier you look back. The ferry slips into the fog, and the tea man with it. Clink. Clink.\nThe young man calls out to the knitting lady.\n{Young man}“Mom.”\nHer hearing aid is off. She doesn’t hear.\n[2=0]The man with the suitcase opens his mouth and closes it. Silent again. So are you.\n[2=1]The man with the suitcase looks at his empty palm. Silent again. So are you."
       ]
      ],
      [
       [
        88,
        "09:10",
-       "The morning paper: “Tea man missing from last ferry.” No one will ever know why.\n[3=0]Mrs. Mualla is unpicking the sleeves again.\n[3=1]Mrs. Mualla has bought two tickets for next year.\nOutside your door stands a glass of tea. Ice cold."
+       "The morning paper: “Tea man missing from last ferry.” No one will ever know why.\n[3=0]The knitting lady is unpicking the sleeves again.\n[3=1]The knitting lady has bought two tickets for next year again.\nOutside your door stands a glass of tea. Ice cold."
       ]
      ]
     ],
@@ -1917,7 +1939,7 @@ const HIKAYE2={
       [
        90,
        "23:57",
-       "The tea man looks at the sea for a long time. His shoulders drop.\nHe puts your ticket in your palm.\n“Good,” he says. “Now we can all forget.”"
+       "The tea man looks at the sea for a long time. His shoulders drop. He puts your ticket in your palm.\n{Tea man Sabri}“Good. Now we can all forget.”"
       ]
      ],
      [
@@ -1931,7 +1953,7 @@ const HIKAYE2={
       [
        92,
        "00:03",
-       "“See you next year,” says the tea man.\n[4=0]The loudspeaker crackles. “Three years, now four,” says the captain, slowly.\n[4=1]You told no one. Now it’s even harder to tell.\nClink. Clink."
+       "{Tea man Sabri}“See you next year.”\n[4=0]The loudspeaker crackles.\n[4=0]{Captain (loudspeaker)}“Three years, now four.”\n[4=1]You told no one. Now it’s even harder to tell.\nClink. Clink."
       ]
      ],
      [
@@ -1952,28 +1974,28 @@ const HIKAYE2={
       [
        94,
        "23:55",
-       "You open the door. Fog pours into the cabin.\n“Tarık,” you say. “Your mother is here.”\nThe tea man’s tray falls from his hand."
+       "You open the door. Fog pours into the cabin.\n{You}“Tarık. Your mother is here.”\nThe tea man’s tray falls from his hand."
       ]
      ],
      [
       [
        95,
        "23:56",
-       "Mrs. Mualla gets to her feet. She pulls the sweater over his head.\nThe sleeves are just right.\n“Mom,” says Tarık. “I had good news.”\n“You told me, dear.”"
+       "Mrs. Mualla gets to her feet. She pulls the sweater over his head. The sleeves are just right.\n{Young Tarık}“Mom. I had good news.”\n{Knitting lady Mualla}“You told me, dear.”"
       ]
      ],
      [
       [
        96,
        "23:58",
-       "You take the old ticket out of the coat pocket and give it to Tarık.\nMrs. Mualla puts her second ticket in your palm.\n“He had his all along,” she says. “This one is yours.”"
+       "You take the old ticket out of the coat pocket and give it to Tarık.\nMrs. Mualla puts her second ticket in your palm.\n{Knitting lady Mualla}“He had his all along. This one is yours.”"
       ]
      ],
      [
       [
        97,
        "00:00",
-       "The captain has radioed ahead. Two police officers are waiting on the pier. You hand them the receipt.\n[2=0]“I saw it, too,” says Fikret. “When you asked me earlier, I couldn’t say it.”\n[2=1]“I saw it, too,” says Fikret. This time he doesn’t stay silent.\nFor the first time, the tea man isn’t smiling."
+       "The captain has radioed ahead. Two police officers are waiting on the pier. You hand them the receipt.\n[2=0]{Suitcase man}“I saw it, too. When you asked me earlier, I couldn’t say it.”\n[2=1]{Suitcase man}“I saw it, too. This time I won’t stay silent.”\nFor the first time, the tea man isn’t smiling."
       ]
      ],
      [
@@ -1987,6 +2009,28 @@ const HIKAYE2={
     "s": null,
     "son": 1
    }
+  },
+  "ozet": {
+   "A": [
+    "The young man on the deck was Tarık. Three years ago he won the jackpot, and Sabri the tea man pushed him into the sea to get the ticket.",
+    "On this ferry, whoever has the coat and a ticket gets off. You gave him the coat, with his ticket in the pocket. After three years, he finally got off.",
+    "The tea man threw your ticket into the sea. Now you are waiting on the ferry in Tarık’s place."
+   ],
+   "B": [
+    "The coat belonged to the young man, Tarık. Three years ago he won the jackpot, and Sabri the tea man pushed him into the sea to get the ticket.",
+    "You gave the tea man the coat and he burned the proof. But now he was wearing the coat, and he had no ticket. So he was the one who stayed on the ferry.",
+    "Tarık got off at last. His mother was the knitting lady. She didn’t hear him. You and the man with the suitcase never told anyone the truth."
+   ],
+   "C": [
+    "The coat belonged to the young man, Tarık. Three years ago he won the jackpot, and Sabri the tea man pushed him into the sea to get the ticket.",
+    "When you threw away the coat, the proof was gone, and so was Tarık’s ticket. The tea man got away. Tarık stayed on the ferry.",
+    "But the coat came back to your home, with next year’s ticket in the pocket. You knew the truth and kept silent, so the journey is yours now."
+   ],
+   "D": [
+    "The coat belonged to Tarık. Three years ago he won the jackpot, and Sabri the tea man pushed him into the sea to get the ticket.",
+    "You gave the receipt to the police and the tea man was caught. After three years, Tarık was back with his mother, the knitting lady.",
+    "Mrs. Mualla died in her sleep on the ferry that night. It was her spirit walking arm in arm with her son. That’s why the only footprints were yours."
+   ]
   }
  }
 };
