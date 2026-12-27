@@ -202,7 +202,7 @@ body.menulu :is(#ana,#cover,#end,#kutu,#ars,#ayar,#pay,#hak){padding-bottom:calc
 <script src="qr.js"></script><script src="hikaye.js"></script><script src="hikaye2.js"></script><script src="ses.js"></script>
 <script>
 {
-const SURUM='0.9.17',SITE='https://yldrmztrk.github.io/ya-sence/';
+const SURUM='0.9.18',SITE='https://yldrmztrk.github.io/ya-sence/';
 // Her hikâyenin kaydı ayrı anahtarda durur. Üst Kat'ın anahtarı değişmedi, eski kayıtlar açılır. pay: sonucunu bilerek paylaşanın linki. on: 0.9.13 ve öncesinin linki, artık yalnız hikâyeyi açar, sonucu göstermez.
 const HK={ust:{key:'sence-ust-kat-9',m:HIKAYE,en:EN_RESIM,yer:'',on:'a',pay:'p'},vapur:{key:'sence-son-vapur',m:HIKAYE2,en:EN_RESIM2,yer:'v/',on:'b',pay:'r'}},HS=Object.keys(HK),ORTAK='sence-ortak';
 const EKI=['','1’ini','2’sini','3’ünü'];
@@ -280,27 +280,33 @@ const go=o=>{Object.assign(st,o);save();draw();scrollTo(0,0)};
 const el=(g,x,c)=>{const e=document.createElement(g);if(x!=null)e.textContent=x;if(c)e.className=c;return e};
 const qr=(e,x)=>{const q=qrcode(0,'M');q.addData(x);q.make();e.innerHTML=q.createSvgTag({cellSize:4,margin:12,scalable:true})};
 const on=s=>{if(s){const g=new Image;g.src=s}};
-// --- ses. ses.js: SES[hikâye][dil] = hazır seslerin numaraları, dosyalar ses/<hikâye>/<dil>/<numara>.mp3. Boşsa yalnız okuma vardır.
+// --- ses. ses.js: SES[hikâye][dil] = {numara:[paket,başlangıç,uzunluk]}. Bir sahnenin sesleri tek dosyada art arda durur: ses/<hikâye>/<dil>/<paket>.mp3. Boşsa yalnız okuma vardır.
 // numara satırın kendisinden çıkar: metin değişirse eski ses çalmaz.
 const no8=x=>{let h=2166136261;for(let i=0;i<x.length;i++){h^=x.charCodeAt(i);h=Math.imul(h,16777619)}return(h>>>0).toString(16).padStart(8,'0')};
-const sesli=()=>!!SES[st.h]?.[st.dil]?.length,kip=()=>sesli()?st.kip:'oku';
+const sesli=()=>Object.keys(SES[st.h]?.[st.dil]||{}).length>0,kip=()=>sesli()?st.kip:'oku';
 const ses=new Audio;ses.preload='auto';ses.setAttribute('playsinline','');
 let tur=0,duruyor=false,zaman=0,surdur=null,calinan='';
 const SI={dur:'M7 5h4v14H7zM13 5h4v14h-4z',cal:'M8 5l11 7-11 7z'};
-const sesYol=x=>`ses/${st.h}/${st.dil}/${no8(x)}.mp3`,varMi=x=>SES[st.h][st.dil].includes(no8(x));
+const varMi=x=>no8(x) in SES[st.h][st.dil],paketler={};
+const paket=p=>{const y=`ses/${st.h}/${st.dil}/${p}.mp3`;return paketler[y]||(paketler[y]=fetch(y).then(r=>{if(!r.ok)throw Error(y);return r.arrayBuffer()}).catch(e=>{delete paketler[y];throw e}))};
+const sesAl=async x=>{const[p,o,n]=SES[st.h][st.dil][no8(x)];return new Blob([(await paket(p)).slice(o,o+n)],{type:'audio/mpeg'})};
+// iPhone sesi ancak dokunuş anında açar: paket inerken kısa bir sessizlik çalınır, asıl ses arkasından gelir.
+const SESSIZ='data:audio/wav;base64,UklGRkQDAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YSADAACAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgA==';let acildi=false,sonUrl='';
 const sesUI=()=>{$('sesB').hidden=kip()==='oku';$('sesI').setAttribute('d',duruyor?SI.cal:SI.dur);$('sesB').setAttribute('aria-label',duruyor?t.sesCal:t.sesDur)};
 const sus=()=>{tur++;clearTimeout(zaman);surdur=null;ses.onended=ses.onerror=null;ses.pause()};
 function cal(k,c){
   const ne=['read','ask','end'].includes(st.v)&&kip()!=='oku'?[st.v,st.h,st.yol,st.i,st.dil,st.kip].join():'';
   if(!ne){calinan='';sesUI();return sus()}if(ne===calinan)return;calinan=ne;sus();duruyor=false;sesUI();
   const L=st.v==='read'?satir(kare(k,st.i)[2],st.yol):st.v==='ask'?[...(H.kisa[k]?[H.kisa[k]]:[]),t.yasence,...c.s.map(o=>o[0])]:H.ozet[k],P=st.v==='read'?[...$('yazi').children]:[],b=tur,izle=st.v==='read'&&kip()==='izle';let i=0;
+  if(!acildi){acildi=true;ses.src=SESSIZ;ses.play().catch(()=>{})}
+  if(st.v==='ask')for(const o of c.s){const y=satir(kare(o[1],0)[2],st.yol).find(varMi);if(y)paket(SES[st.h][st.dil][no8(y)][0]).catch(()=>{})}
   const bekle=(ms,f)=>{const g=()=>{zaman=setTimeout(()=>{if(b===tur){surdur=null;f()}},ms)};surdur=g;g()};
   const adim=()=>{if(b!==tur)return;P.forEach((p,j)=>{if(izle)p.hidden=j!==Math.min(i,L.length-1);else p.classList.toggle('sus',i<L.length&&j!==i)});
     if(i>=L.length){if(izle)bekle(700,next);return}
     const x=L[i++],bos=()=>bekle(900+x.length*55,adim);if(!varMi(x))return bos();
-    if(i<L.length&&varMi(L[i]))fetch(sesYol(L[i])).catch(()=>{});
-    ses.onended=()=>{if(b===tur)bekle(280,adim)};ses.onerror=()=>{if(b===tur)bos()};ses.src=sesYol(x);surdur=()=>ses.play().catch(()=>{});
-    ses.play().catch(e=>{if(b===tur&&e.name==='NotAllowedError'){duruyor=true;sesUI()}})};
+    const oynat=()=>ses.play().catch(e=>{if(b===tur&&e.name==='NotAllowedError'){duruyor=true;sesUI()}});surdur=()=>{};
+    sesAl(x).then(d=>{if(b!==tur)return;if(sonUrl)URL.revokeObjectURL(sonUrl);ses.onended=()=>{if(b===tur)bekle(280,adim)};ses.onerror=()=>{if(b===tur)bos()};
+      ses.src=sonUrl=URL.createObjectURL(d);surdur=oynat;if(!duruyor)oynat()},()=>{if(b===tur)bos()})};
   adim()}
 const durCal=d=>{if(duruyor===d)return;duruyor=d;if(d){clearTimeout(zaman);ses.pause()}else surdur?.();sesUI()};
 let yazilan='';
