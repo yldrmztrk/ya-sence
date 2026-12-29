@@ -39,11 +39,11 @@ const HIKAYE2={
  "2b": "Gencin adı Tarık. Palto eskiden onunmuş. O gece biri ona biletini sormuş.",
  "3b": "Bavullu adam üç yıldır senin üstündeki paltoyu arıyor.",
  "4": "Tarık üç yıl önce ölmüş. Bileti paltosunda kaldığı için vapurdan inemiyor. Örgücü teyze onun annesi.",
- "5": "Üç yıl önce bir genç bu paltoyu bavullu adama vermiş, sonra denize düşmüş. Çaycı o gece peşinden gitmiş.",
+ "5": "Arka güvertedeki genç üç yıl önce öldü. Bileti senin paltonda, bu yüzden inemiyor. O gece çaycı peşinden gitmiş.",
  "6": "Palto, örgücü teyzenin oğlunun. Oğlu üç yıl önce bu vapurda kaybolmuş.",
- "4b": "Tarık’ın peşinden giden çaycıymış. Kanıtı paltonun içindeki fiş. Çaycı bu yüzden paltoyu istiyor.",
- "5b": "Gencin peşinden giden çaycıymış. Kanıtı paltonun içindeki fiş. Çaycı bu yüzden paltoyu istiyor.",
- "6b": "Tarık’a müjdeyi veren çaycıymış, polise yalan söylemiş. Kanıtı paltonun içindeki fiş. Çaycı bu yüzden paltoyu istiyor."
+ "4b": "Tarık’ı bileti için denize iten çaycıymış. Kanıtı paltonun içindeki fiş. Çaycı bu yüzden paltoyu istiyor.",
+ "5b": "Genci bileti için denize iten çaycıymış. Kanıtı paltonun içindeki fiş. Çaycı bu yüzden paltoyu istiyor.",
+ "6b": "Arka güvertedeki Tarık. Onu bileti için denize iten çaycıymış. Kanıtı paltonun içindeki fiş. Çaycı bu yüzden paltoyu istiyor."
 },
   "sahne": {
    "2": {
@@ -217,7 +217,7 @@ const HIKAYE2={
       [
        63,
        "23.45",
-       "{Bavullu adam}“Ertesi gün gazetede okudum. Denize düşmüş, dediler. Paltoyu kayıp eşyaya bıraktım. Kaçtım.”"
+       "{Bavullu adam}“Ertesi gün gazetede okudum. Denize düşmüş, dediler. Paltoyu kayıp eşyaya bıraktım. Kaçtım.”\n{Bavullu adam}“Şimdi her yılbaşı arka güvertede bekliyor. Bileti bu paltoda kaldı. Biletsiz inemiyor.”"
       ]
      ],
      [
@@ -702,7 +702,7 @@ const HIKAYE2={
       [
        58,
        "23.51",
-       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nSabri, çaycının adı. O gece müjdeyi o vermiş. Peşinden de o çıkmış."
+       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nSabri, çaycının adı. Tarık’ın kazandığını bir tek o biliyormuş. Bileti almak için onu denize itmiş."
       ]
      ],
      [
@@ -757,7 +757,7 @@ const HIKAYE2={
       [
        58,
        "23.51",
-       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nSabri, çaycının adı."
+       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.”\nSabri, çaycının adı. Gencin kazandığını bir tek o biliyormuş. Bileti almak için onu denize itmiş."
       ]
      ],
      [
@@ -812,7 +812,7 @@ const HIKAYE2={
       [
        58,
        "23.51",
-       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.” Sabri, çaycının adı.\n{Örgücü teyze}“Müjde buymuş.”"
+       "Fişin arkasında aceleyle yazılmış bir numara. Biletteki numaranın aynısı.\nAltında: “Büyük ikramiye! Sabri.” Sabri, çaycının adı.\n{Örgücü teyze}“Müjde buymuş.”\n{Örgücü teyze}“Bunu bir tek o biliyordu. Oğlumu o itti.”"
       ]
      ],
      [
@@ -826,7 +826,7 @@ const HIKAYE2={
       [
        78,
        "23.54",
-       "Paltoyu geri alıp giyiyorsun.\nÖrgücü teyze kazağın son ilmeğini atıyor. Kolları bu kez tam.\nArka kapının camında ıslak bir avuç izi var."
+       "Paltoyu geri alıp giyiyorsun.\nÖrgücü teyze kazağın son ilmeğini atıyor. Kolları bu kez tam.\nArka kapının camında ıslak bir avuç izi var.\nDışarıda bekleyen, Tarık. Bileti üç yıldır bu paltoda. Biletsiz inemiyor."
       ]
      ]
     ],
@@ -1071,11 +1071,11 @@ const HIKAYE2={
  "2b": "The young man is Tarık. The coat used to be his. That night, someone asked him for his ticket.",
  "3b": "For three years, the man with the suitcase has been looking for the coat you’re wearing.",
  "4": "Tarık died three years ago. His ticket was left in his coat, so he can’t get off. The knitting lady is his mother.",
- "5": "Three years ago a young man gave this coat to the man with the suitcase, then went overboard. The tea man had followed him out.",
+ "5": "The young man on the aft deck died three years ago. His ticket is in your coat, so he can’t get off. The tea man had followed him out that night.",
  "6": "The coat belongs to the knitting lady’s son. He went missing on this ferry three years ago.",
- "4b": "It was the tea man who followed Tarık. The receipt in the coat proves it. That’s why he wants the coat.",
- "5b": "It was the tea man who followed the young man. The receipt in the coat proves it. That’s why he wants the coat.",
- "6b": "The tea man gave Tarık the good news, then lied to the police. The receipt in the coat proves it, so he wants the coat."
+ "4b": "The tea man pushed Tarık into the sea for his ticket. The receipt in the coat proves it. That’s why he wants the coat.",
+ "5b": "The tea man pushed the young man into the sea for his ticket. The receipt in the coat proves it. That’s why he wants the coat.",
+ "6b": "The one on the aft deck is Tarık. The tea man pushed him into the sea for his ticket. The receipt in the coat proves it, so he wants the coat."
 },
   "sahne": {
    "2": {
@@ -1249,7 +1249,7 @@ const HIKAYE2={
       [
        63,
        "23:45",
-       "{Suitcase man}“I read it in the paper the next day. Fell overboard, they said. I left the coat at lost property. And I ran.”"
+       "{Suitcase man}“I read it in the paper the next day. Fell overboard, they said. I left the coat at lost property. And I ran.”\n{Suitcase man}“Now he waits on the aft deck every New Year’s Eve. His ticket was in this coat. He can’t get off without it.”"
       ]
      ],
      [
@@ -1734,7 +1734,7 @@ const HIKAYE2={
       [
        58,
        "23:51",
-       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSabri is the tea man’s name. He brought the good news that night. And he followed him out."
+       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSabri is the tea man’s name. He was the only one who knew Tarık had won. He pushed him into the sea to get the ticket."
       ]
      ],
      [
@@ -1789,7 +1789,7 @@ const HIKAYE2={
       [
        58,
        "23:51",
-       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSabri is the tea man’s name."
+       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.”\nSabri is the tea man’s name. He was the only one who knew the young man had won. He pushed him into the sea to get the ticket."
       ]
      ],
      [
@@ -1844,7 +1844,7 @@ const HIKAYE2={
       [
        58,
        "23:51",
-       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.” Sabri is the tea man’s name.\n{Knitting lady}“So that was the good news.”"
+       "On the back of the receipt, a number in a hurried hand. The same number as the ticket.\nBelow it: “Jackpot! Sabri.” Sabri is the tea man’s name.\n{Knitting lady}“So that was the good news.”\n{Knitting lady}“He was the only one who knew. He pushed my son.”"
       ]
      ],
      [
@@ -1858,7 +1858,7 @@ const HIKAYE2={
       [
        78,
        "23:54",
-       "You take the coat back and put it on.\nThe knitting lady ties off the last stitch. This time the sleeves are long enough.\nOn the glass of the back door there’s a wet handprint."
+       "You take the coat back and put it on.\nThe knitting lady ties off the last stitch. This time the sleeves are long enough.\nOn the glass of the back door there’s a wet handprint.\nThe one waiting outside is Tarık. His ticket has been in this coat for three years. He can’t get off without it."
       ]
      ]
     ],

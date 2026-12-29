@@ -36,8 +36,8 @@ const HIKAYE={
  "3": "Kapıdaki, senin sesinle konuşuyor.",
  "2b": "Halit Bey asansörden korkup kaçtı. Aradığın kişi o olmayabilir.",
  "3b": "Halit Bey kaçtı. Kapıdaki sana tıpatıp benziyor.",
- "4": "İçeride sana tıpatıp benzeyen biri var. Saat dörtte kapıyı tutan evde, bırakan yukarıda kalacak.",
- "5": "Kapıdaki sana tıpatıp benziyor. Saat dörtte kapıyı tutan evde, bırakan yukarıda kalacak.",
+ "4": "İçerideki, evin asıl sahibi. Geçen yıl onun yerine sen geçtin. Saat dörtte kapıyı tutan evde, bırakan yukarıda kalacak.",
+ "5": "Kapıdaki, evin asıl sahibi. Geçen yıl onun yerine sen geçtin. Saat dörtte kapıyı tutan evde, bırakan yukarıda kalacak.",
  "6": "Bu ev kapıdakinin. Geçen yıl onun yerine geçen sensin.",
  "4b": "Nihat Bey’i iten sendin. Saat dörtte ya sen yukarıda kalacaksın ya o.",
  "5b": "Nihat Bey’i iten sendin. Saat dörtte kapıyı tutan evde, bırakan yukarıda kalacak.",
@@ -172,7 +172,7 @@ const HIKAYE={
       [
        19,
        "03.11",
-       "{İçerideki}“Açma dersem açacağını biliyordum. Geçen yıl ben de açmıştım.”\n{İçerideki}“Asansör saat dörtte kapanır. O anda bu kapıyı tutan evde kalır. Bırakan bir yıl yukarıda kalır.”"
+       "{İçerideki}“Açma dersem açacağını biliyordum. Geçen yıl kapımı sen çaldın, ben açtım. Evim sana kaldı, ben yukarıda kaldım. Sen unuttun.”\n{İçerideki}“Asansör saat dörtte kapanır. O anda bu kapıyı tutan evde kalır. Bırakan bir yıl yukarıda kalır.”"
       ]
      ],
      [
@@ -215,7 +215,7 @@ const HIKAYE={
       [
        23,
        "03.20",
-       "{Kapıdaki}“Bu binanın bir de altıncı katı var. Yılda bir gece, bir saat açılır. Ben orada yaşıyorum.”\nDuruyor.\n{Kapıdaki}“Ben de senim.”"
+       "{Kapıdaki}“Bu binanın bir de altıncı katı var. Yılda bir gece, bir saat açılır. Ben orada yaşıyorum.”\n{Kapıdaki}“Ben de senim.”\n{Kapıdaki}“Geçen yıl oradan inen sendin. Kapımı çaldın, açtım. Evim sana kaldı. Sonra hepsini unuttun.”"
       ]
      ],
      [
@@ -707,14 +707,14 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
+       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nEv sahibi inemesin diye onu iten sendin."
       ]
      ],
      [
       [
        92,
        "03.53",
-       "{İçerideki}“Vaktin azalıyor.”\nHalit Bey’den şüphelenmiştin. Onun tek suçu, asansörün bakımını atlayıp bunu saklamaktı.\nAsansörün ışığı titremeye başlıyor."
+       "{İçerideki}“Vaktin azalıyor.”\nHalit Bey’den şüphelenmiştin. Onun tek suçu, asansörün bakımını atlayıp bunu saklamaktı. Evine de o bakım kağıdını bulmak için girmişti.\nAsansörün ışığı titremeye başlıyor."
       ]
      ]
     ],
@@ -762,14 +762,14 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
+       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nEv sahibi inemesin diye onu iten sendin."
       ]
      ],
      [
       [
        96,
        "03.54",
-       "Eşikten içeri bir karanfil itiyor.\n{Kapıdaki}“Bunu asansörün önüne Halit Bey koymuş. Onun tek suçu asansörün bakımını atlamak. Senin evinde aradığı da o bakım kağıdıydı.”"
+       "Eşikten içeri bir karanfil itiyor.\n{Kapıdaki}“Bunu asansörün önüne Halit Bey koymuş. Onun tek suçu asansörün bakımını atlamak. Senin evine de o bakım kağıdını bulmak için girdi.”"
       ]
      ]
     ],
@@ -810,7 +810,7 @@ const HIKAYE={
       [
        91,
        "03.53",
-       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nOnu iten sendin."
+       "Ellerin o geceyi hatırlıyor: Nihat Bey’in paltosu, omzu, sonra boşluk.\nNihat Bey’in notu seni uyarmıyordu. Seni anlatıyordu.\nEv sahibi inemesin diye onu iten sendin."
       ]
      ],
      [
@@ -1060,8 +1060,8 @@ const HIKAYE={
  "3": "The one at the door is speaking with your voice.",
  "2b": "Mr. Halit saw the elevator and ran. He may not be the one you’re looking for.",
  "3b": "Mr. Halit ran. The one at the door looks exactly like you.",
- "4": "Someone who looks exactly like you is inside. At four, whoever holds the door keeps the home. Whoever lets go stays upstairs.",
- "5": "The one at the door looks exactly like you. At four, whoever holds the door keeps the home. Whoever lets go stays upstairs.",
+ "4": "The one inside is the real owner. Last year you took their place. At four, whoever holds the door keeps the home. Whoever lets go stays upstairs.",
+ "5": "The one at the door is the real owner. Last year you took their place. At four, whoever holds the door keeps the home. Whoever lets go stays upstairs.",
  "6": "This home belongs to the one at the door. Last year you took their place.",
  "4b": "You were the one who pushed Mr. Nihat. At four, one of you will be left upstairs.",
  "5b": "You were the one who pushed Mr. Nihat. At four, whoever holds the door keeps the home. Whoever lets go stays upstairs.",
@@ -1196,7 +1196,7 @@ const HIKAYE={
       [
        19,
        "03:11",
-       "{Inside}“I knew that if I said don’t, you would. Last year I opened it too.”\n{Inside}“The elevator closes at four. Whoever is holding this door then stays home. Whoever lets go is stuck upstairs for a year.”"
+       "{Inside}“I knew that if I said don’t, you would. Last year you knocked, and I opened. You got my home, and I was left upstairs. You forgot.”\n{Inside}“The elevator closes at four. Whoever is holding this door then stays home. Whoever lets go is stuck upstairs for a year.”"
       ]
      ],
      [
@@ -1239,7 +1239,7 @@ const HIKAYE={
       [
        23,
        "03:20",
-       "{At the door}“This building has a sixth floor, too. It opens one night a year, for one hour. I live there.”\nHe pauses.\n{At the door}“And I am you.”"
+       "{At the door}“This building has a sixth floor, too. It opens one night a year, for one hour. I live there.”\n{At the door}“And I am you.”\n{At the door}“Last year you came down from there. You knocked, and I opened. You got my home. Then you forgot it all.”"
       ]
      ],
      [
@@ -1731,14 +1731,14 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
+       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him so the owner couldn’t come home."
       ]
      ],
      [
       [
        92,
        "03:53",
-       "{Inside}“You’re running out of time.”\nYou suspected Mr. Halit. All he did was skip the elevator’s maintenance and hide it.\nThe elevator light begins to flicker."
+       "{Inside}“You’re running out of time.”\nYou suspected Mr. Halit. All he did was skip the elevator’s maintenance and hide it. He broke into your place to find that record.\nThe elevator light begins to flicker."
       ]
      ]
     ],
@@ -1786,14 +1786,14 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
+       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him so the owner couldn’t come home."
       ]
      ],
      [
       [
        96,
        "03:54",
-       "He pushes a carnation in over the threshold.\n{At the door}“Mr. Halit left this by the elevator. All he’s guilty of is skipping the maintenance. The paper he searched your place for was that record.”"
+       "He pushes a carnation in over the threshold.\n{At the door}“Mr. Halit left this by the elevator. All he’s guilty of is skipping the maintenance. He broke into your place to find that record.”"
       ]
      ]
     ],
@@ -1834,7 +1834,7 @@ const HIKAYE={
       [
        91,
        "03:53",
-       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him."
+       "Your hands remember that night: Mr. Nihat’s coat, his shoulder, then nothing.\nMr. Nihat’s note wasn’t warning you. It was describing you.\nYou pushed him so the owner couldn’t come home."
       ]
      ],
      [
