@@ -205,7 +205,7 @@ body.menulu :is(#ana,#cover,#end,#kutu,#ars,#ayar,#pay,#hak){padding-bottom:calc
 <script src="qr.js"></script><script src="hikaye.js"></script><script src="hikaye2.js"></script><script src="ses.js"></script>
 <script>
 {
-const SURUM='0.9.19',SITE='https://yldrmztrk.github.io/ya-sence/';
+const SURUM='0.9.20',SITE='https://yldrmztrk.github.io/ya-sence/';
 // Her hikâyenin kaydı ayrı anahtarda durur. Üst Kat'ın anahtarı değişmedi, eski kayıtlar açılır. pay: sonucunu bilerek paylaşanın linki. on: 0.9.13 ve öncesinin linki, artık yalnız hikâyeyi açar, sonucu göstermez.
 const HK={ust:{key:'sence-ust-kat-9',m:HIKAYE,en:EN_RESIM,yer:'',on:'a',pay:'p'},vapur:{key:'sence-son-vapur',m:HIKAYE2,en:EN_RESIM2,yer:'v/',on:'b',pay:'r'}},HS=Object.keys(HK),ORTAK='sence-ortak';
 const EKI=['','1’ini','2’sini','3’ünü'];
@@ -312,17 +312,17 @@ function cal(k,c){
       ses.src=sonUrl=URL.createObjectURL(d);surdur=oynat;if(!duruyor)oynat()},()=>{if(b===tur)bos()})};
   adim()}
 const durCal=d=>{if(duruyor===d)return;duruyor=d;if(d){clearTimeout(zaman);ses.pause()}else surdur?.();sesUI()};
-// --- gerilim sesi. muzik/*.mp3 kodla üretildi. Katmanlar (uğultu, yaylı, tiz, kalp, mekân) hikâye ilerledikçe açılır, karar ekranında yaylılar susar, yalnız kalp kalır.
+// --- gerilim sesi. muzik/*.mp3 kodla üretildi. Omurga davul: baştan seyrek, gerilim artınca yürüyen ikinci davul ve çello girer. Karar ekranında yalnız kalp kalır. Hışırtılı ses yok.
 // OLAY: resim numarasına bağlı tek seferlik sesler. sus = o karede her şey kesilir.
-const OLAY={ust:{51:['vurus',2.3],54:['nefes'],58:['adim'],61:['vurus'],63:['sus'],66:['adim'],67:['kapi'],69:['nefes'],73:['vurus'],3:['adim'],4:['titresim'],5:['vurus',.5],6:['nefes'],9:['kapi'],10:['nefes'],12:['tirman'],14:['vurus',.4],17:['vurus',.6],18:['kapi'],22:['tirman'],24:['nefes'],28:['vurus',.6],33:['sus','vurus',.8],35:['titresim'],38:['sus','vurus',.5],39:['sus'],45:['adim'],76:['nefes'],78:['tirman'],83:['nefes'],84:['vurus',.8],91:['sus','vurus',.9]},
-vapur:{1:['duduk'],4:['duduk'],6:['tin',.6],7:['tin',.6],16:['nefes'],17:['vurus',.5],19:['nefes'],25:['vurus',.6],27:['tin',1],30:['vurus',.5],31:['nefes'],39:['vurus',.5],40:['nefes'],43:['sus','vurus',1.2],54:['tin',.5],58:['vurus',.8],59:['tin',.3],65:['vurus',.8],74:['tin',.8],81:['duduk'],82:['sus','vurus',.8],83:['vurus',.8],85:['nefes'],87:['duduk'],92:['tin',1],93:['vurus',.8],98:['sus']}};
-const KATMAN=['ugultu','yayli','tiz','kalp','yer'];let ac=null,ana=null,kis=null,kat={},tamp={},sonKare='',calanYer='';
-const tampon=a=>tamp[a]||(tamp[a]=fetch(`muzik/${a}.mp3`).then(r=>{if(!r.ok)throw Error(a);return r.arrayBuffer()}).then(b=>new Promise((o,h)=>ac.decodeAudioData(b,o,h))).catch(e=>{delete tamp[a];throw e}));
+const OLAY={ust:{51:['vurus',2.3],54:['nefes'],58:['adim'],61:['vurus'],63:['sus'],66:['adim'],67:['kapi'],69:['nefes'],73:['vurus'],3:['adim'],4:['titresim'],5:['vurus',.5],6:['nefes'],9:['kapi'],10:['nefes'],12:['tirman'],14:['vurus',.4],17:['vurus',.6],18:['kapi'],22:['kosan'],24:['nefes'],28:['vurus',.6],33:['sus','vurus',.8],35:['titresim'],38:['sus','vurus',.5],39:['sus'],45:['adim'],76:['nefes'],78:['kosan'],83:['nefes'],84:['vurus',.8],91:['sus','vurus',.9]},
+vapur:{1:['duduk'],4:['duduk'],6:['tin',.6],7:['tin',.6],16:['nefes'],17:['vurus',.5],19:['nefes'],25:['vurus',.6],27:['tin',1],30:['vurus',.5],31:['nefes'],39:['vurus',.5],40:['nefes'],43:['sus','vurus',1.2],60:['kosan'],68:['kosan'],78:['kosan'],54:['tin',.5],58:['vurus',.8],59:['tin',.3],65:['vurus',.8],74:['tin',.8],81:['duduk'],82:['sus','vurus',.8],83:['vurus',.8],85:['nefes'],87:['duduk'],92:['tin',1],93:['vurus',.8],98:['sus']}};
+const KATMAN=['ugultu','yayli','tiz','kalp','yer','davul','davul2','nabiz'];let ac=null,ana=null,kis=null,kat={},tamp={},sonKare='',bas0=null;
+const tampon=a=>tamp[a]||(tamp[a]=fetch(`muzik/${a}.mp3?s=${SURUM}`).then(r=>{if(!r.ok)throw Error(a);return r.arrayBuffer()}).then(b=>new Promise((o,h)=>ac.decodeAudioData(b,o,h))).catch(e=>{delete tamp[a];throw e}));
 const kur=()=>{if(ac)return true;const A=window.AudioContext||window.webkitAudioContext;if(!A)return false;try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}
   ac=new A;const si=ac.createDynamicsCompressor();si.threshold.value=-10;si.ratio.value=6;ana=ac.createGain();ana.gain.value=0;kis=ac.createGain();ana.connect(kis);kis.connect(si);si.connect(ac.destination);
   for(const k of KATMAN){kat[k]=ac.createGain();kat[k].gain.value=0;kat[k].connect(ana)}return true};
 const cek=(g,v,s)=>{const n=ac.currentTime;g.cancelScheduledValues(n);g.setValueAtTime(g.value,n);g.setTargetAtTime(v,n,s)};
-const dongu=(k,a)=>tampon(a).then(b=>{if(kat[k].calan===a)return;try{kat[k].src?.stop()}catch{}const s=ac.createBufferSource();s.buffer=b;s.loop=true;s.loopStart=.5;s.loopEnd=24.5;s.connect(kat[k]);s.start(0,.5+Math.random()*20);kat[k].src=s;kat[k].calan=a}).catch(()=>{});
+const dongu=(k,a)=>tampon(a).then(b=>{if(kat[k].calan===a)return;try{kat[k].src?.stop()}catch{}const s=ac.createBufferSource();s.buffer=b;s.loop=true;s.loopStart=.5;s.loopEnd=24.5;s.connect(kat[k]);const n=ac.currentTime+.03;bas0??=n;s.start(n,.5+(n-bas0)%24);kat[k].src=s;kat[k].calan=a}).catch(()=>{});
 const tekSes=(a,ge,g)=>{const b=sonKare,z=ac.currentTime;tampon(a).then(d=>{if(b!==sonKare||!st.muz)return;const s=ac.createBufferSource(),v=ac.createGain();v.gain.value=g;s.buffer=d;s.connect(v);v.connect(ana);s.start(Math.max(ac.currentTime,z+ge))}).catch(()=>{})};
 const kisil=()=>{if(ac)cek(kis.gain,!ses.paused&&ses.src!==SESSIZ?.42:1,.18)};ses.addEventListener('playing',kisil);ses.addEventListener('pause',kisil);ses.addEventListener('ended',kisil);
 function muzUI(){for(const i of['muzB','muzA'])$(i).setAttribute('aria-pressed',st.muz);$('muzB').setAttribute('aria-label',t.muz);$('muzA').textContent=st.muz?t.muzA:t.muzK}
@@ -331,8 +331,8 @@ function gerilim(k){muzUI();const v=st.v,oyun=['read','ask','end'].includes(v);
   if(!kur())return;if(ac.state!=='running')ac.resume().catch(()=>{});cek(ana.gain,1,.5);
   for(const x of KATMAN)dongu(x,x==='yer'?'yer_'+st.h:x);
   const p=Math.min(1,(st.yol.length*5+st.i)/49),c=x=>Math.max(0,Math.min(1,x)),h=v==='read'?p*.8+st.i*.05:p,no=v==='read'?kare(k,st.i)[0]:-1,o=OLAY[st.h][no]||[],sus_=o[0]==='sus';
-  const G=v==='ask'?{ugultu:.22,yayli:0,tiz:0,kalp:.95,yer:.12}:v==='end'?{ugultu:.5,yayli:.28,tiz:.1,kalp:0,yer:.5}:sus_?{ugultu:0,yayli:0,tiz:0,kalp:0,yer:.1}:{ugultu:.45+.4*h,yayli:.12+.75*c(h*1.15-.08),tiz:.9*c(h*1.7-.6),kalp:.75*c(h*1.5-.35),yer:.85-.35*h};
-  for(const x of KATMAN)cek(kat[x].gain,G[x],sus_||v==='ask'?.12:1.1);
+  const G=v==='ask'?{ugultu:.2,kalp:.95,yer:.2}:v==='end'?{ugultu:.45,yayli:.22,davul:.35}:sus_?{}:{ugultu:.38+.25*h,davul:.7+.3*h,davul2:.8*c(h*1.7-.72),nabiz:.75*c(h*1.6-.3),yayli:.6*c(h*1.15-.12),tiz:.45*c(h*2-1.1),yer:.55-.2*h};
+  for(const x of KATMAN)cek(kat[x].gain,G[x]||0,sus_||v==='ask'?.12:1.1);
   const q=[v,st.h,st.yol,st.i].join();if(q===sonKare)return;sonKare=q;
   if(v==='read'){const a=o.filter(x=>typeof x==='string'&&x!=='sus')[0],ge=o.find(x=>typeof x==='number')||0;if(a&&!(a==='tin'&&kip()!=='oku'))tekSes(a,ge,kip()==='oku'?.9:.55);
     if(st.i===4)tampon('vurus').catch(()=>{})}
