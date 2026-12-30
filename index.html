@@ -76,7 +76,7 @@ html[lang=en] #raf #h2{background-image:linear-gradient(#0000 46%,#050d0f 72%),u
 #read{height:100vh;height:100dvh;display:flex;flex-direction:column;padding-bottom:12px;user-select:none;-webkit-user-select:none}
 .bar{display:flex;gap:5px;padding:8px 14px}.bar i{flex:1;height:4px;border-radius:2px;background:#24494b}.bar i.on{background:var(--lit)}
 #sahne{flex:1 1 0;min-height:0;position:relative;cursor:pointer;overflow:hidden;background:#050d0f center/cover}
-#pic,#pic2{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#pic2{opacity:0}#pic2.gel{opacity:1;transition:opacity .35s 2.2s}
+#pic,#pic2{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}#pic2{opacity:0}#pic2.gel{opacity:1;transition:opacity .35s 2.2s}#pic2.gel.soz{transition-delay:.9s}
 #sahne.gir #pic{animation:gir .5s both}@keyframes gir{from{opacity:0;transform:scale(1.025)}}
 #saat{position:absolute;z-index:1;left:14px;top:8px;height:48px;display:flex;align-items:center;font-size:24px;padding:2px 10px 0;color:var(--lit);border-radius:5px}
 #sesB{position:absolute;z-index:2;right:14px;top:8px;width:48px;min-height:48px;padding:10px;color:var(--lit)}#sesB svg{display:block;width:100%;fill:currentColor}
@@ -207,10 +207,10 @@ body.menulu :is(#ana,#cover,#end,#kutu,#ars,#ayar,#pay,#hak){padding-bottom:calc
 <div><button id="mAna"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 5v13.5c3.500-.5 6.500 0 8.500 1.500 2-1.500 5-2 8.500-1.500V5C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span data-t="hikayeler"></span></button>
 <button id="toArs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4M6 4.500c4-2 7 2 12 0v9c-5 2-8-2-12 0"/></svg><span data-t="sonlarim"></span></button>
 <button id="mAyar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg><span data-t="ayarlar"></span></button></div></nav>
-<script src="qr.js?s=0924"></script><script src="hikaye.js?s=0924"></script><script src="hikaye2.js?s=0924"></script><script src="ses.js?s=0924"></script>
+<script src="qr.js?s=0925"></script><script src="hikaye.js?s=0925"></script><script src="hikaye2.js?s=0925"></script><script src="ses.js?s=0925"></script>
 <script>
 {
-const SURUM='0.9.24',SITE='https://yldrmztrk.github.io/ya-sence/';
+const SURUM='0.9.25',SITE='https://yldrmztrk.github.io/ya-sence/';
 // Her hikâyenin kaydı ayrı anahtarda durur. Üst Kat'ın anahtarı değişmedi, eski kayıtlar açılır. pay: sonucunu bilerek paylaşanın linki. on: 0.9.13 ve öncesinin linki, artık yalnız hikâyeyi açar, sonucu göstermez.
 const HK={ust:{key:'sence-ust-kat-9',m:HIKAYE,en:EN_RESIM,yer:'',on:'a',pay:'p'},vapur:{key:'sence-son-vapur',m:HIKAYE2,en:EN_RESIM2,yer:'v/',on:'b',pay:'r'}},HS=Object.keys(HK),ORTAK='sence-ortak';
 const EKI=['','1’ini','2’sini','3’ünü'];
@@ -311,10 +311,11 @@ function cal(k,c){
   const bekle=(ms,f)=>{const g=()=>{zaman=setTimeout(()=>{if(b===tur){surdur=null;f()}},ms)};surdur=g;g()};
   // gerilim durakları: karenin son sözünden önce ve "Ya Sence?"den sonra daha uzun susulur, araya davul girer
   const durak=x=>i>=L.length?300:/^Ya Sence\?$/.test(x)?950:st.v==='read'&&i===L.length-1&&L.length>1?900:/[…?][”"]?$/.test(x)?750:500;
+  const isik=()=>{const p=$('pic2');if(st.v==='read'&&!p.hidden&&i===L.length&&!p.classList.contains('gel')){p.classList.add('soz','gel');if(st.muz&&ac&&ac.state==='running')tekSes('vurus',1,.55)}};
   const adim=()=>{if(b!==tur)return;P.forEach((p,j)=>{if(izle)p.hidden=j!==Math.min(i,L.length-1);else p.classList.toggle('sus',i<L.length&&j!==i)});
     if(i>=L.length){if(izle)bekle(1100,next);return}
-    const x=L[i++],bos=()=>bekle(900+x.length*55,adim);if(!varMi(x))return bos();
-    const oynat=()=>ses.play().catch(e=>{if(b===tur&&e.name==='NotAllowedError'){duruyor=true;sesUI()}});surdur=()=>{};
+    const x=L[i++],bos=()=>{isik();bekle(900+x.length*55,adim)};if(!varMi(x))return bos();
+    const oynat=()=>ses.play().then(()=>{if(b===tur)isik()}).catch(e=>{if(b===tur&&e.name==='NotAllowedError'){duruyor=true;sesUI()}});surdur=()=>{};
     sesAl(x).then(d=>{if(b!==tur)return;if(sonUrl)URL.revokeObjectURL(sonUrl);ses.onended=()=>{if(b===tur)bekle(durak(x),adim)};ses.onerror=()=>{if(b===tur)bos()};
       ses.src=sonUrl=URL.createObjectURL(d);surdur=oynat;if(!duruyor)oynat()},()=>{if(b===tur)bos()})};
   adim()}
@@ -346,7 +347,7 @@ function gerilim(k){muzUI();const v=st.v,oyun=['read','ask','end'].includes(v);
   const G=v==='ask'?{ugultu:.2,kalp:.95,yer:.2}:v==='end'?{ugultu:.45,yayli:.22,davul:.35}:sus_?{}:{ugultu:.38+.25*h,davul:.7+.3*h,davul2:.8*c(h*1.7-.72),nabiz:.75*c(h*1.6-.3),yayli:.6*c(h*1.15-.12),tiz:.45*c(h*2-1.1),yer:.55-.2*h};
   for(const x of KATMAN)cek(kat[x].gain,G[x]||0,sus_||v==='ask'?.12:1.1);
   const q=[v,st.h,st.yol,st.i].join();if(q===sonKare)return;sonKare=q;
-  if(v==='read'){const a=o.filter(x=>typeof x==='string'&&x!=='sus')[0],ge=o.find(x=>typeof x==='number')||0;if(a&&!(a==='tin'&&kip()!=='oku'))tekSes(a,ge,kip()==='oku'?.9:.55);
+  if(v==='read'){const a=o.filter(x=>typeof x==='string'&&x!=='sus')[0],ge=o.find(x=>typeof x==='number')||0;if(a&&!((a==='tin'||no===51&&st.h==='ust')&&kip()!=='oku'))tekSes(a,ge,kip()==='oku'?.9:.55);
     if(st.i===4)tampon('vurus').catch(()=>{})}
   else if(v==='end')tekSes('vurus',.1,.8)}
 const muzDegis=e=>{e.stopPropagation();st.muz=!st.muz;save();gerilim(cur())};
@@ -369,7 +370,7 @@ function draw(){
   if(st.v==='read'){
     const[no,z,x]=kare(k,st.i),r=resim(no),g=st.h==='ust'&&no===51,p=$('pic2');
     $('pic').src=r;$('sahne').style.backgroundImage=`linear-gradient(#050d0fcc,#050d0fcc),url(${r})`;
-    p.classList.remove('gel');p.hidden=!g;if(g){p.src='51b.jpg';void p.offsetWidth;p.classList.add('gel')}
+    p.classList.remove('gel','soz');p.hidden=!g;if(g){p.src='51b.jpg';void p.offsetWidth;if(kip()==='oku')p.classList.add('gel')}
     $('saat').textContent=z;$('yazi').replaceChildren(...satir(x,st.yol).map(l=>{const m=/^\{(.+?)\}(.*)$/.exec(l);if(!m)return el('p',l);const p=el('p');p.append(el('b',m[1]+': '),m[2]);return p}));
     $('read').classList.toggle('izle',kip()==='izle');$('sahne').className='k'+no%3;void $('sahne').offsetWidth;$('sahne').classList.add('gir');
     $('bar').innerHTML=c.k.map((_,j)=>`<i class="${j<=st.i?'on':''}"></i>`).join('');
